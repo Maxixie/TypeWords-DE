@@ -35,6 +35,7 @@ export interface SettingState {
   showNearWord: boolean // 显示上/下一个词
   ignoreCase: boolean // 忽略大小写
   looseUmlaut: boolean // 德语：允许用 a/o/u/s 代替 ä/ö/ü/ß
+  showUmlautKeys: boolean // 德语：练习时显示可点击的变音字母
   //@deprecated 没有意义
   allowWordTip: boolean // 默写时时否允许查看提示
   waitTimeForChangeWord: number // 切下一个词的等待时间（自动模式）
@@ -111,6 +112,7 @@ export const getDefaultSettingState = (): SettingState => ({
   showNearWord: true,
   ignoreCase: true,
   looseUmlaut: true,
+  showUmlautKeys: true,
   allowWordTip: true,
   waitTimeForChangeWord: 300,
   spaceCooldownTime: 0,

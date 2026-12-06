@@ -817,5 +817,7 @@
 	"at_accent": "奥地利（de-AT）",
 	"ch_accent": "瑞士（de-CH）",
 	"loose_umlaut": "变音字母宽松匹配",
-	"loose_umlaut_desc": "开启后，没有德语键盘也能练习：可以用 a / o / u / s 代替 ä / ö / ü / ß，界面上仍显示正确的字母。使用德语键盘或 macOS 的 Option+U 也可以直接输入变音字母"
+	"loose_umlaut_desc": "开启后，没有德语键盘也能练习：可以用 a / o / u / s 代替 ä / ö / ü / ß，界面上仍显示正确的字母。使用德语键盘或 macOS 的 Option+U 也可以直接输入变音字母",
+	"show_umlaut_keys": "显示变音字母按钮",
+	"show_umlaut_keys_desc": "练习时在输入区下方显示 ä ö ü ß Ä Ö Ü 按钮，点击即可输入"
 }

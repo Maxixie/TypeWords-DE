@@ -30,6 +30,7 @@ import { openWordCollectPicker } from '@/core/hooks/useWordCollectPicker.ts'
 import WordTypingCore from './WordTypingCore.vue'
 import WordIdentifyPanel from './WordIdentifyPanel.vue'
 import WordMetaPanel from './WordMetaPanel.vue'
+import UmlautKeys from '@/components/german/UmlautKeys.vue'
 import { useOnKeyboardEventListener } from '@/core/hooks/event.ts'
 import { _nextTick, throttle } from '@/core'
 import { usePracticeTypeWordController } from '@/core/composables/practice-words/usePracticeTypeWordController.ts'
@@ -439,6 +440,12 @@ useEvents([
           @close="settingStore.showUsageTips = false"
         />
       </div>
+
+      <!-- 德语版：可点击输入的变音字母 -->
+      <UmlautKeys
+        v-if="settingStore.showUmlautKeys && isTypingWord && !editingNote && practiceType !== WordPracticeType.Identify"
+        class="mt-3"
+      />
 
       <!-- 自测 UI -->
       <WordIdentifyPanel

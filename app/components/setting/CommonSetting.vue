@@ -28,6 +28,10 @@ const simpleWords = $computed({
       <Switch v-model="settingStore.looseUmlaut" />
     </SettingItem>
 
+    <SettingItem :title="$t('show_umlaut_keys')" :desc="$t('show_umlaut_keys_desc')">
+      <Switch v-model="settingStore.showUmlautKeys" />
+    </SettingItem>
+
     <div class="line"></div>
     <SettingItem :title="$t('simple_word_filter')" :desc="$t('simple_word_filter_desc')">
       <Switch v-model="settingStore.ignoreSimpleWord" />

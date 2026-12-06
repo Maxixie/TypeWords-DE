@@ -817,5 +817,7 @@
 	"at_accent": "Austria (de-AT)",
 	"ch_accent": "Switzerland (de-CH)",
 	"loose_umlaut": "Lenient umlaut matching",
-	"loose_umlaut_desc": "When enabled you can type a / o / u / s instead of ä / ö / ü / ß, so no German keyboard is required. The correct letter is still displayed."
+	"loose_umlaut_desc": "When enabled you can type a / o / u / s instead of ä / ö / ü / ß, so no German keyboard is required. The correct letter is still displayed.",
+	"show_umlaut_keys": "Show umlaut buttons",
+	"show_umlaut_keys_desc": "Show clickable ä ö ü ß Ä Ö Ü buttons below the typing area while practicing."
 }

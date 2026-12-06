@@ -817,5 +817,7 @@
 	"at_accent": "Österreich (de-AT)",
 	"ch_accent": "Schweiz (de-CH)",
 	"loose_umlaut": "Umlaute tolerant prüfen",
-	"loose_umlaut_desc": "Wenn aktiviert, kannst du a / o / u / s statt ä / ö / ü / ß tippen – ganz ohne deutsche Tastatur."
+	"loose_umlaut_desc": "Wenn aktiviert, kannst du a / o / u / s statt ä / ö / ü / ß tippen – ganz ohne deutsche Tastatur.",
+	"show_umlaut_keys": "Umlaut-Tasten anzeigen",
+	"show_umlaut_keys_desc": "Zeigt beim Üben anklickbare Tasten für ä ö ü ß Ä Ö Ü unter dem Eingabebereich."
 }
