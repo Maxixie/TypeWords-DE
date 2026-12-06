@@ -53,7 +53,7 @@ export function parseSentence(sentence: string) {
     }
 
     // 4) 单词（包含撇号/连字符和德语变音字母，如 gibt's, E-Mail, Straße, Mädchen）
-    m = rest.match(/^[\p{L}\p{M}0-9]+(?:[\'\-][\p{L}\p{M}0-9]+)*/u)
+    m = rest.match(/^[\p{L}\p{M}0-9]+(?:['\-][\p{L}\p{M}0-9]+)*/u)
     if (m) {
       tokens.push({ word: m[0], start: i, end: i + m[0].length, type: PracticeArticleWordType.Word })
       i += m[0].length
