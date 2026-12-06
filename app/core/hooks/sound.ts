@@ -1,3 +1,4 @@
+import { withAppBaseURL } from "@/core/utils/base-url"
 import { onMounted, watchEffect } from 'vue'
 import { useSettingStore } from '../stores/setting'
 import { ref } from 'vue'
@@ -58,7 +59,7 @@ export function useSound(audioSrcList?: string[], audioFileLength?: number) {
     if (audioFileLength2) audioLength.value = audioFileLength2
     audioList.value = []
     for (let i = 0; i < audioLength.value; i++) {
-      audioSrcList2.map(src => audioList.value.push(new Audio(ENV.RESOURCE_URL + src)))
+      audioSrcList2.map(src => audioList.value.push(new Audio(withAppBaseURL(ENV.RESOURCE_URL + src))))
     }
     index.value = 0
   }
@@ -291,7 +292,7 @@ export function getGermanTtsLang(soundType?: string) {
 }
 
 export function usePlayAudio(url: string) {
-  void new Audio(url).play().catch(() => {})
+  void new Audio(withAppBaseURL(url)).play().catch(() => {})
 }
 
 export function getAudioFileUrl(name: string) {
