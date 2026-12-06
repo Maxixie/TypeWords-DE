@@ -5,7 +5,7 @@ import SettingItem from './SettingItem.vue'
 import SoundMasterControl from './SoundMasterControl.vue'
 import { useSettingStore } from '@/core/stores/setting.ts'
 import { ENV, SoundFileOptions } from '@/core/config/env.ts'
-import { getBrowserKey, getAudioFileUrl, getGermanTtsLang, usePlayAudio } from '@/core/hooks/sound.ts'
+import { getBrowserKey, getAudioFileUrl, getGermanTtsLang, scoreGermanVoice, usePlayAudio } from '@/core/hooks/sound.ts'
 import {
   useSoundMasterSettings,
   SOUND_VOLUME_ITEMS,
@@ -39,7 +39,7 @@ onMounted(() => {
     ttsVoiceList.value = speechSynthesis
       .getVoices()
       .filter(v => v.lang.toLowerCase().startsWith('de'))
-      .sort((a, b) => (b.localService ? 0 : 1) - (a.localService ? 0 : 1))
+      .sort((a, b) => scoreGermanVoice(b) - scoreGermanVoice(a))
     ttsSelectKey.value++
   }
   load()
@@ -144,15 +144,20 @@ function previewTtsVoice(voiceName: string) {
       >
         <Option v-for="voice in ttsVoiceList" :key="voice.name" :label="voice.name" :value="voice.name">
           <div class="flex justify-between items-center w-full">
-            <span class="truncate">{{
-              voice.name + `（${voice.localService ? $t('tts_local_voice') : $t('tts_network_voice')}）`
-            }}</span>
+            <span class="truncate">
+              <span v-if="scoreGermanVoice(voice) >= 50" class="color-green mr-1">★推荐</span>
+              {{ voice.name + `（${voice.localService ? $t('tts_local_voice') : $t('tts_network_voice')}）` }}
+            </span>
             <VolumeIcon :time="100" @click="previewTtsVoice(voice.name)" />
           </div>
         </Option>
       </Select>
     </SettingItem>
     <div>{{ $t('tts_voice_preview_sentence') }}{{ exampleText }}</div>
+    <div class="text-sm color-gray mt-1">
+      想要更像真人的发音：用 <b>Edge 浏览器</b>，选带 “Natural” 的声音（如 Katja / Conrad Online (Natural)）效果最好；
+      Chrome 可以选 “Google Deutsch”；Mac 用户可以在「系统设置 → 辅助功能 → 朗读内容 → 系统声音 → 管理声音」里下载德语 Anna（高级/Premium）。
+    </div>
     <div v-if="!currentTtsVoice" class="text-sm text-orange-500 mt-1 mb-2">
       {{ $t('tts_no_voice_warning') }}
     </div>

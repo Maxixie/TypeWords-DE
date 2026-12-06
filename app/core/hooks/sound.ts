@@ -275,14 +275,36 @@ export function useTTsPlayAudio() {
       let voiceList = voices.filter(v => norm(v.lang) === wanted)
       if (!voiceList.length) voiceList = voices.filter(v => norm(v.lang).startsWith('de'))
       if (voiceList && voiceList.length) {
-        msg.voice =
-          voiceList.find(v => /Google|Anna|Katja|Conrad|Petra|Markus|Hedda|Helena/.test(v.name)) ?? voiceList[0]
+        msg.voice = pickBestGermanVoice(voiceList) ?? voiceList[0]
       }
       speechSynthesis.speak(msg)
     })
   }
 
   return play
+}
+
+/**
+ * 德语版：给浏览器的德语声音打分，越像真人分越高。
+ * Edge 的 “Online (Natural)” 神经网络声音最好，其次是 macOS 的 Premium / Enhanced（增强）声音和 Google 网络声音。
+ * macOS 自带的趣味声音（Grandma、Rocko 等）听起来很机械，排在最后。
+ */
+export function scoreGermanVoice(v: Pick<SpeechSynthesisVoice, 'name' | 'localService'>) {
+  const n = v.name
+  let score = 0
+  if (/Natural/i.test(n)) score += 100
+  if (/Premium/i.test(n)) score += 80
+  if (/Enhanced|Verbessert|增强|優化/i.test(n)) score += 60
+  if (/Google/i.test(n)) score += 50
+  if (/Online/i.test(n)) score += 30
+  if (/Katja|Conrad|Amala|Florian|Seraphina|Killian|Anna|Petra|Markus|Helena|Yannick/i.test(n)) score += 10
+  if (/Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Albert|Fred|Junior|Kathy|Ralph/i.test(n))
+    score -= 100
+  return score
+}
+
+export function pickBestGermanVoice<T extends Pick<SpeechSynthesisVoice, 'name' | 'localService'>>(voices: T[]) {
+  return [...voices].sort((a, b) => scoreGermanVoice(b) - scoreGermanVoice(a))[0]
 }
 
 export function getGermanTtsLang(soundType?: string) {
