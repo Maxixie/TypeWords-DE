@@ -13,6 +13,49 @@ Wie ist Ihr Familienname? | 您姓什么？
 Lin. Ich buchstabiere: L – I – N. | 林。我拼一下：L-I-N。
 Vielen Dank! Auf Wiedersehen! | 非常感谢！再见！
 
+### 1b · Im Deutschkurs | 在德语课上
+Hallo! Ich heiße Ali. Und wie heißt du? | 你好！我叫阿里。你叫什么？
+Ich heiße Ana. | 我叫安娜。
+Woher kommst du, Ana? | 安娜，你来自哪里？
+Ich komme aus Spanien. Und du? | 我来自西班牙。你呢？
+Ich komme aus der Türkei. | 我来自土耳其。
+
+Sprichst du Englisch? | 你会说英语吗？
+Ja, und ein bisschen Deutsch. | 会，还会一点德语。
+Ich spreche Türkisch, Englisch und ein bisschen Deutsch. | 我会说土耳其语、英语和一点德语。
+
+Guten Morgen! Ich bin Frau Becker, die Lehrerin. | 早上好！我是贝克尔女士，你们的老师。
+Herzlich willkommen im Kurs! | 欢迎来上课！
+
+### 1c · Die Anmeldung | 报名表
+Anmeldung – Deutschkurs A1 | 报名表——德语课 A1
+Familienname: Novak | 姓：诺瓦克
+Vorname: Petra | 名：佩特拉
+Land: Ungarn | 国家：匈牙利
+Sprachen: Ungarisch, Englisch | 语言：匈牙利语、英语
+Straße: Gartenstraße 12 | 街道：花园街12号
+Postleitzahl und Stadt: 80331 München | 邮编和城市：80331 慕尼黑
+Telefon: 0176 4498 1203 | 电话：0176 4498 1203
+E-Mail: petra.novak@web.de | 电子邮箱：petra.novak@web.de
+
+Entschuldigung, wie ist Ihr Familienname? | 对不起，您姓什么？
+Novak. Ich buchstabiere: N – O – V – A – K. | 诺瓦克。我拼一下：N-O-V-Á-K。
+Vielen Dank, Frau Novak! | 非常感谢，诺瓦克女士！
+
+### 1d · Am Telefon | 打电话
+Firma Lange, guten Tag! | 朗格公司，您好！
+Guten Tag, hier ist Tom Weber. | 您好，我是汤姆·韦伯。
+Wie bitte? Wer ist da? | 什么？请问是谁？
+Tom Weber. W – E – B – E – R. | 汤姆·韦伯。W-E-B-E-R。
+
+Ah, Herr Weber! Wie ist Ihre Adresse? | 啊，韦伯先生！您的地址是？
+Bergstraße 5, in Salzburg, in Österreich. | 山街5号，在萨尔茨堡，在奥地利。
+Und Ihre E-Mail? | 那您的电子邮箱呢？
+tom.weber@mail.at | tom.weber@mail.at
+
+Danke, Herr Weber. Auf Wiederhören! | 谢谢，韦伯先生。再见！
+Auf Wiederhören! | 再见！
+
 ### 2 · Meine Familie | 我的家庭
 Das ist meine Familie. | 这是我的家人。
 Mein Vater heißt Jonas, meine Mutter heißt Sara. | 我爸爸叫约纳斯，我妈妈叫萨拉。
