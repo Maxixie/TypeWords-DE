@@ -1,24 +1,50 @@
 [
   {
-    "id": 1,
-    "enName": "cet4",
-    "name": "CET-4",
-    "description": "大学英语四级词库",
+    "id": "spn-a11",
+    "enName": "spn-a11",
+    "name": "Schritte plus Neu A1.1（全册）",
+    "description": "Schritte plus Neu A1.1 Lektion 1–7 学习词汇（Lernwortschatz），共 496 词，按课次排列",
     "categoryId": 1,
-    "url": "CET4_T.json",
-    "length": 2607,
-    "language": "en",
+    "url": "spn-a11.json",
+    "length": 496,
+    "language": "de",
     "translateLanguage": "zh_CN",
     "version": 1,
     "type": "word",
     "isDefault": false,
     "recommended": true,
-    "userId": "00000000-0000-0000-0000-000000000001",
-    "createdAt": "2026-05-10 03:10:19.294875",
-    "updatedAt": "2026-06-03 15:27:15.113708",
+    "userId": "",
+    "createdAt": "2026-12-06 00:00:00",
+    "updatedAt": "2026-12-06 00:00:00",
     "cover": null,
     "hidden": false,
-    "category": "中国考试",
-    "tags": ["大学英语"]
+    "category": "Schritte plus Neu",
+    "tags": [
+      "A1.1"
+    ]
+  },
+  {
+    "id": "spn-a12",
+    "enName": "spn-a12",
+    "name": "Schritte plus Neu A1.2（全册）",
+    "description": "Schritte plus Neu A1.2 Lektion 8–14 学习词汇（Lernwortschatz），共 547 词，按课次排列",
+    "categoryId": 1,
+    "url": "spn-a12.json",
+    "length": 547,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "userId": "",
+    "createdAt": "2026-12-06 00:00:00",
+    "updatedAt": "2026-12-06 00:00:00",
+    "cover": null,
+    "hidden": false,
+    "category": "Schritte plus Neu",
+    "tags": [
+      "A1.2"
+    ]
   }
 ]

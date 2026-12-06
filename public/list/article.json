@@ -1,24 +1,50 @@
 [
   {
-    "id": 246,
-    "enName": "nce1",
-    "name": "新概念英语1",
-    "description": "第一册《英语初阶》讲练基本语音、语调、语法、词法、句法及句型结构，是练好英语基本功的关键。",
+    "id": "de-text-a11",
+    "enName": "de-text-a11",
+    "name": "德语短文 A1.1",
+    "description": "原创德语短文（中德对照），配合 Schritte plus Neu A1.1 第 1–7 课的主题和词汇，共 7 篇",
     "categoryId": 4,
-    "url": "NCE_1.json",
-    "length": 72,
-    "language": "en",
+    "url": "de-text-a11.json",
+    "length": 7,
+    "language": "de",
     "translateLanguage": "zh_CN",
     "version": 1,
     "type": "article",
     "isDefault": false,
     "recommended": true,
-    "userId": "00000000-0000-0000-0000-000000000001",
-    "createdAt": "2026-05-12 02:04:50.831091",
-    "updatedAt": "2026-06-03 15:27:15.113708",
-    "cover": "\/imgs\/covers\/nce-1.png",
+    "userId": "",
+    "createdAt": "2026-12-06 00:00:00",
+    "updatedAt": "2026-12-06 00:00:00",
+    "cover": null,
     "hidden": false,
     "category": "文章学习",
-    "tags": ["新概念英语"]
+    "tags": [
+      "A1.1"
+    ]
+  },
+  {
+    "id": "de-text-a12",
+    "enName": "de-text-a12",
+    "name": "德语短文 A1.2",
+    "description": "原创德语短文（中德对照），配合 Schritte plus Neu A1.2 第 8–14 课的主题和词汇，共 7 篇",
+    "categoryId": 4,
+    "url": "de-text-a12.json",
+    "length": 7,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "userId": "",
+    "createdAt": "2026-12-06 00:00:00",
+    "updatedAt": "2026-12-06 00:00:00",
+    "cover": null,
+    "hidden": false,
+    "category": "文章学习",
+    "tags": [
+      "A1.2"
+    ]
   }
 ]
