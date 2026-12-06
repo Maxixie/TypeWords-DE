@@ -36,6 +36,7 @@ export interface SettingState {
   ignoreCase: boolean // 忽略大小写
   looseUmlaut: boolean // 德语：允许用 a/o/u/s 代替 ä/ö/ü/ß
   showUmlautKeys: boolean // 德语：练习时显示可点击的变音字母
+  aiVoice: boolean // 德语：优先使用预先生成的 AI 语音文件
   //@deprecated 没有意义
   allowWordTip: boolean // 默写时时否允许查看提示
   waitTimeForChangeWord: number // 切下一个词的等待时间（自动模式）
@@ -113,6 +114,7 @@ export const getDefaultSettingState = (): SettingState => ({
   ignoreCase: false,
   looseUmlaut: false,
   showUmlautKeys: true,
+  aiVoice: true,
   allowWordTip: true,
   waitTimeForChangeWord: 300,
   spaceCooldownTime: 0,

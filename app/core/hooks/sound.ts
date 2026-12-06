@@ -164,6 +164,7 @@ function getCachedWordAudio(): HTMLAudioElement | null {
 export function cancelWordPracticeAudio() {
   wordPlaybackGeneration++
   ttsPlaybackGeneration++
+  stopAiAudio()
   if (typeof speechSynthesis !== 'undefined') {
     speechSynthesis.pause()
     speechSynthesis.cancel()
@@ -242,11 +243,74 @@ export interface TTsPlayOptions {
   onEnd?: () => void
 }
 
+// ============ 德语版：预先生成的 AI 语音文件（Piper / Thorsten） ============
+// 文件放在 /sound/de/tts/<hash>.mp3，index.json 是所有已生成文本的 hash 列表。
+// hash 规则需与 scripts/gen_audio.py 保持一致：去掉首尾空白、合并连续空白后做 FNV-1a 32 位。
+export function normalizeTtsText(text: string) {
+  return text.replace(/\s+/g, ' ').trim()
+}
+
+export function ttsTextHash(text: string) {
+  let h = 0x811c9dc5
+  const bytes = new TextEncoder().encode(normalizeTtsText(text))
+  for (const b of bytes) {
+    h ^= b
+    h = Math.imul(h, 0x01000193) >>> 0
+  }
+  return h.toString(16).padStart(8, '0')
+}
+
+let aiAudioIndex: Set<string> | null = null
+let aiAudioIndexLoading: Promise<void> | null = null
+let aiAudio: HTMLAudioElement | null = null
+
+export function loadAiAudioIndex() {
+  if (aiAudioIndex || aiAudioIndexLoading || typeof fetch === 'undefined') return aiAudioIndexLoading
+  aiAudioIndexLoading = fetch(withAppBaseURL('/sound/de/tts/index.json'))
+    .then(r => (r.ok ? r.json() : []))
+    .then((list: string[]) => {
+      aiAudioIndex = new Set(list)
+    })
+    .catch(() => {
+      aiAudioIndex = new Set()
+    })
+  return aiAudioIndexLoading
+}
+
+export function hasAiAudio(text: string) {
+  return !!aiAudioIndex?.has(ttsTextHash(text))
+}
+
+export function stopAiAudio() {
+  if (!aiAudio) return
+  aiAudio.onended = null
+  aiAudio.onerror = null
+  aiAudio.pause()
+}
+
 export function useTTsPlayAudio() {
   const settingStore = useSettingStore()
+  loadAiAudioIndex()
 
   function play(text: string, options: TTsPlayOptions = {}) {
-    if (!text || typeof speechSynthesis === 'undefined') return
+    if (!text) return
+    stopAiAudio()
+    if (settingStore.aiVoice !== false && hasAiAudio(text) && typeof Audio !== 'undefined') {
+      const generation = ++ttsPlaybackGeneration
+      if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel()
+      aiAudio = aiAudio ?? new Audio()
+      aiAudio.src = withAppBaseURL(`/sound/de/tts/${ttsTextHash(text)}.mp3`)
+      aiAudio.playbackRate = options.rate ?? settingStore.wordSoundSpeed
+      aiAudio.volume = Math.min(1, Math.max(0, options.volume ?? settingStore.wordSoundVolume / 100))
+      const done = () => {
+        if (generation === ttsPlaybackGeneration) options.onEnd?.()
+      }
+      aiAudio.onended = done
+      aiAudio.onerror = done
+      void aiAudio.play().catch(done)
+      return
+    }
+    if (typeof speechSynthesis === 'undefined') return
     const generation = ++ttsPlaybackGeneration
     speechSynthesis.cancel() // 防止 Chrome 队列卡死
     let msg = new SpeechSynthesisUtterance(text)

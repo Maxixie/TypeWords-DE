@@ -135,6 +135,9 @@ function previewTtsVoice(voiceName: string) {
     <SettingItem v-if="showSpeedSubsInSections" :title="$t('sentence_speed')">
       <Slider v-model="settingStore.sentenceSoundSpeed" :step="0.1" :min="0.5" :max="3" showText showValue />
     </SettingItem>
+    <SettingItem title="AI 真人感语音" desc="开启后，单词、例句和文章优先使用预先生成的德语 AI 语音（Piper · Thorsten），更接近真人；没有生成过的内容仍使用下面的浏览器声音">
+      <Switch v-model="settingStore.aiVoice" />
+    </SettingItem>
     <SettingItem :title="$t('tts_voice_setting_title')" :desc="$t('tts_voice_setting_desc')">
       <Select
         :key="ttsSelectKey"
