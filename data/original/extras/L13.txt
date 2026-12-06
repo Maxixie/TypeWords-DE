@@ -1,0 +1,70 @@
+@ | 上衣 | das Hemd/die Bluse/das T-Shirt/der Pullover/die Jacke/der Mantel/der Anzug
+@ | 下装和裙子 | die Hose/die Jeans/der Rock/das Kleid
+@ | 鞋袜 | der Schuh/der Stiefel/die Socke/der Strumpf
+@ | 配饰 | die Brille/das Tuch/der Gürtel/der Schmuck/der Regenschirm
+@ | 风景 | der Berg/der Wald/das Dorf/der Strand/das Meer/der Hafen
+@ | 比较级和最高级 | besser/am besten/am liebsten/am meisten
+@ | 百货商店楼层 | das Erdgeschoss/das Obergeschoss/das Untergeschoss/der Eingang/der Ausgang
+@ | 洗漱用品 | die Seife/die Zahnbürste/die Zahnpasta/die Drogerie
+@ | 买衣服 | die Größe/anprobieren/anziehen/passen/stehen
+die Jacke | s | Die Jacke ist zu dünn für den Winter. | 这件夹克冬天穿太薄了。
+dünn | s | Der Pullover ist sehr dünn. | 这件毛衣很薄。
+passen | s | Die Hose passt mir nicht. | 这条裤子我穿不合身。
+weit | s | Das Kleid ist mir zu weit. | 这条连衣裙我穿太宽了。
+die Kleidung | s | Ich kaufe gern Kleidung im Internet. | 我喜欢在网上买衣服。
+die Bluse | s | Die weiße Bluse ist sehr schön. | 那件白衬衫很好看。
+das T-Shirt | s | Im Sommer trage ich oft ein T-Shirt. | 夏天我常穿T恤。
+der Schuh | s | Die Schuhe sind zu klein. | 这双鞋太小了。
+die Hose | s | Ich suche eine Hose in Größe 40. | 我在找一条40码的裤子。
+der Rock | s | Der Rock ist zu kurz. | 这条裙子太短了。
+das Kleid | s | Das rote Kleid steht dir gut! | 你穿这条红裙子很好看！
+der Pullover | s | Zieh einen Pullover an, es ist kalt. | 穿件毛衣吧，天冷。
+die Socke | s | Wo sind meine Socken? | 我的袜子在哪儿？
+die Jeans | s | Die Jeans ist günstig. | 这条牛仔裤很便宜。
+der Mantel | s | Im Winter brauche ich einen warmen Mantel. | 冬天我需要一件暖和的大衣。
+das Hemd | s | Er trägt ein blaues Hemd. | 他穿着一件蓝衬衫。
+der Anzug | s | Für die Hochzeit kauft er einen Anzug. | 他为婚礼买了一套西装。
+die Brille | s | Ich finde meine Brille nicht. | 我找不到我的眼镜。
+langweilig | s | Die Farbe ist ein bisschen langweilig. | 这颜色有点单调。
+der Regenschirm | s | Nimm einen Regenschirm mit! | 带把伞！
+günstig | s | Der Mantel ist heute sehr günstig. | 这件大衣今天很实惠。
+perfekt | s | Die Größe ist perfekt. | 尺码正合适。
+stehen | s | Die Farbe steht Ihnen sehr gut. | 这个颜色很适合您。
+die Bratwurst | s | Eine Bratwurst mit Brot, bitte. | 请来一根烤香肠配面包。
+die Landschaft | s | Die Landschaft hier ist wunderschön. | 这里的风景美极了。
+der Berg | s | Im Urlaub fahren wir in die Berge. | 假期我们去山里。
+das Dorf | s | Meine Großeltern wohnen in einem kleinen Dorf. | 我的祖父母住在一个小村子里。
+der Wald | s | Am Sonntag gehen wir im Wald spazieren. | 星期天我们去森林散步。
+der Strand | s | Die Kinder spielen am Strand. | 孩子们在海滩上玩。
+das Meer | s | Ich fahre lieber ans Meer als in die Berge. | 比起去山里我更喜欢去海边。
+der Hafen | s | Im Hafen sind viele Schiffe. | 港口里有很多船。
+nie | s | Ich trage nie Röcke. | 我从不穿裙子。
+besser | s | Die blaue Jacke gefällt mir besser. | 我更喜欢那件蓝夹克。
+am besten | s | Was gefällt dir am besten? | 你最喜欢哪个？
+schwer | s | Der Koffer ist sehr schwer. | 这个箱子很重。
+der Musiker | s | Der Musiker spielt in der Fußgängerzone. | 那位音乐家在步行街上演奏。
+trainieren | s | Ich trainiere dreimal pro Woche. | 我每周训练三次。
+Rad fahren | s | Ich fahre jeden Tag Rad. | 我每天骑自行车。
+am liebsten | s | Am liebsten trage ich Jeans. | 我最喜欢穿牛仔裤。
+zufrieden | s | Sind Sie zufrieden? | 您满意吗？
+der Witz | s | Er erzählt gern Witze. | 他喜欢讲笑话。
+dieser | s | Dieser Mantel ist zu teuer. | 这件大衣太贵了。
+welcher | s | Welcher Rock gefällt dir? – Dieser hier. | 你喜欢哪条裙子？——这条。
+der Koffer | s | Wem gehört der Koffer? | 这个行李箱是谁的？
+gehören | s | Das Buch gehört mir. | 这本书是我的。
+mögen | s | Ich mag keine Stiefel. | 我不喜欢靴子。
+das Erdgeschoss | s | Die Kosmetik finden Sie im Erdgeschoss. | 化妆品在一楼。
+das Obergeschoss | s | Damenmode ist im ersten Obergeschoss. | 女装在二楼。
+das Untergeschoss | s | Geschirr gibt es im Untergeschoss. | 餐具在地下层。
+der Ausgang | s | Wo ist der Ausgang, bitte? | 请问出口在哪儿？
+der Eingang | s | Wir treffen uns am Eingang. | 我们在入口见。
+die Drogerie | s | Zahnpasta kaufe ich in der Drogerie. | 牙膏我在日化店买。
+der Schmuck | s | Sie trägt gern Schmuck. | 她喜欢戴首饰。
+das Glas | s | Ein Glas Wasser, bitte. | 请给我一杯水。
+sich entschuldigen | s | Ich möchte mich entschuldigen. | 我想道个歉。
+wissen | s | Ich weiß es nicht. | 我不知道。
+die Zahnbürste | s | Ich brauche eine neue Zahnbürste. | 我需要一把新牙刷。
+die Größe | s | Welche Größe haben Sie? | 您穿多大码？
+anziehen | s | Was ziehst du heute an? | 你今天穿什么？
+anprobieren | s | Kann ich die Hose anprobieren? | 我可以试穿这条裤子吗？
+der Gürtel | s | Der Gürtel passt gut zur Hose. | 这条腰带和裤子很配。

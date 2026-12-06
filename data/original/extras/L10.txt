@@ -1,0 +1,64 @@
+@ | 身体部位 | der Kopf/das Auge/das Ohr/die Nase/der Mund/der Zahn/das Haar/der Hals
+@ | 身体（续） | der Arm/die Hand/der Finger/der Bauch/der Rücken/die Brust/das Bein/der Fuß
+@ | 物主代词 | sein/ihr/unser/euer
+@ | 生病 | das Fieber/der Husten/der Schnupfen/der Schmerz/wehtun
+@ | 药 | die Tablette/die Salbe/das Medikament/die Medizin/die Apotheke
+@ | 紧急情况 | der Notfall/die Notaufnahme/der Notarzt/der Unfall/die Verletzung/die Hilfe
+@ | 写信 | der Absender/der Empfänger/die Anrede/das Datum/die Unterschrift
+der Klub | s | Ich spiele Fußball im Klub. | 我在俱乐部踢足球。
+die Notaufnahme | s | Nach dem Unfall fahren wir in die Notaufnahme. | 事故后我们去了急诊室。
+die Tablette | s | Nehmen Sie dreimal am Tag eine Tablette. | 每天吃三次，每次一片。
+das Auge | s | Mein Auge tut weh. | 我的眼睛疼。
+wehtun | s | Was tut Ihnen weh? – Mein Kopf tut weh. | 您哪里疼？——我头疼。
+der Unfall | s | Er hatte einen Unfall mit dem Motorrad. | 他骑摩托车出了事故。
+der Doktor | s | Guten Tag, Herr Doktor! | 医生，您好！
+der Schmerz | s | Ich habe starke Schmerzen im Rücken. | 我背疼得厉害。
+sollen | s | Der Arzt sagt, ich soll im Bett bleiben. | 医生说我应该卧床休息。
+beide | s | Beide Kinder sind krank. | 两个孩子都病了。
+lustig | s | Der Film ist sehr lustig. | 这部电影很好笑。
+schlimm | s | Das ist nicht so schlimm. | 没那么严重。
+geben | s | Geben Sie mir bitte die Salbe. | 请把药膏给我。
+die Idee | s | Gute Idee! | 好主意！
+das Bein | s | Mein Bein tut nach dem Training weh. | 训练后我的腿疼。
+der Kopf | s | Ich habe Kopfschmerzen. | 我头疼。
+der Hals | s | Mein Hals tut weh, ich habe Husten. | 我喉咙疼，还咳嗽。
+der Bauch | s | Das Kind hat Bauchschmerzen. | 孩子肚子疼。
+der Rücken | s | Mein Rücken tut vom Sitzen weh. | 我坐得背疼。
+die Hand | s | Wasch dir bitte die Hände! | 请洗手！
+der Zahn | s | Ich muss zum Zahnarzt, mein Zahn tut weh. | 我得去看牙医，我牙疼。
+sein | s | Paul ist krank. Sein Kopf tut weh. | 保罗病了。他头疼。
+ihr | s | Anna ist beim Arzt. Ihr Bein tut weh. | 安娜在看医生。她腿疼。
+unser | s | Unser Sohn hat Fieber. | 我们的儿子发烧了。
+euer | s | Ist das euer Auto? | 这是你们的车吗？
+informieren | s | Bitte informieren Sie die Schule. | 请通知学校。
+ausfallen | s | Der Kurs fällt heute aus. | 今天的课取消了。
+die Nachricht | s | Ich schreibe dir eine Nachricht. | 我给你发个消息。
+gesund | s | Obst ist gesund. | 水果有益健康。
+hoffentlich | s | Hoffentlich bist du bald wieder gesund. | 希望你早日康复。
+der Bekannte | s | Ein Bekannter von mir ist Arzt. | 我的一个熟人是医生。
+ein paar | s | Ich bleibe ein paar Tage zu Hause. | 我在家待几天。
+ruhig | s | Bleiben Sie ruhig! | 请保持冷静！
+die Apotheke | s | Die Apotheke ist gleich um die Ecke. | 药店就在拐角处。
+das Fieber | s | Das Kind hat hohes Fieber. | 孩子发高烧。
+der Husten | s | Ich habe Husten und Schnupfen. | 我咳嗽还流鼻涕。
+die Salbe | s | Die Salbe hilft gegen die Schmerzen. | 这药膏能止痛。
+verwenden | s | Verwenden Sie die Salbe zweimal am Tag. | 这药膏每天用两次。
+die Gesundheit | s | Gesundheit! – Danke! | 祝你健康！（对打喷嚏的人说）——谢谢！
+tun | s | Was kann ich für Sie tun? | 我能为您做什么？
+das Datum | s | Schreiben Sie oben rechts das Datum. | 请在右上角写日期。
+schicken | s | Ich schicke dir ein Foto. | 我发给你一张照片。
+die Sprechstunde | s | Die Sprechstunde ist von acht bis zwölf Uhr. | 门诊时间是八点到十二点。
+der Notfall | s | Das ist ein Notfall! | 这是紧急情况！
+in der Nähe | s | Gibt es hier in der Nähe eine Apotheke? | 这附近有药店吗？
+die Minute | s | Der Arzt kommt in zehn Minuten. | 医生十分钟后来。
+in Ordnung | s | Morgen um neun? – In Ordnung. | 明天九点？——好的。
+vorbeikommen | s | Kommen Sie heute Nachmittag vorbei. | 您今天下午过来吧。
+die Versichertenkarte | s | Haben Sie Ihre Versichertenkarte dabei? | 您带医保卡了吗？
+liegen | s | Der Mann liegt auf dem Boden. | 那个男人躺在地上。
+der Notarzt | s | Rufen Sie bitte den Notarzt! | 请叫急救医生！
+stark | s | Die Schmerzen sind sehr stark. | 疼得非常厉害。
+die Hilfe | s | Hilfe! Ich brauche Hilfe! | 救命！我需要帮助！
+plötzlich | s | Plötzlich tut mein Bauch weh. | 我突然肚子疼。
+passieren | s | Was ist passiert? | 发生了什么事？
+das Medikament | s | Das Medikament gibt es nur in der Apotheke. | 这种药只在药店有卖。
+die Verletzung | s | Die Verletzung ist nicht schlimm. | 伤势不严重。

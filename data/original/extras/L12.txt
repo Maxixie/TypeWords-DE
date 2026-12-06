@@ -1,0 +1,58 @@
+@ | 打开和关上 | aufmachen/zumachen/anmachen/ausmachen
+@ | 家里的东西 | die Tür/das Fenster/das Licht/die Heizung/die Spülmaschine/die Kaffeemaschine
+@ | 修理 | kaputt/reparieren/die Reparatur/die Garantie/der Techniker/die Werkstatt
+@ | 打电话 | die Ansage/drücken/verbinden/hinterlassen/zurückrufen
+@ | 电器使用 | der Stecker/die Steckdose/die Taste/die Gebrauchsanweisung
+@ | 心情和态度 | sauer/unfreundlich/normal
+die Tüte | s | Möchten Sie eine Tüte? | 您要袋子吗？
+die Rechnung | s | Bringen Sie bitte die Rechnung mit. | 请带上发票。
+kaputt | s | Mein Drucker ist kaputt. | 我的打印机坏了。
+reparieren | s | Können Sie die Heizung heute noch reparieren? | 您今天能把暖气修好吗？
+sauer | s | Ich bin sauer, der Techniker kommt schon wieder nicht. | 我很生气，技术员又没来。
+unfreundlich | s | Der Mann am Telefon war sehr unfreundlich. | 电话里那个男人很不友好。
+normal | s | Das ist ganz normal. | 这很正常。
+das Heimatland | s | Was ist Ihr Heimatland? | 您的祖国是哪里？
+das Training | s | Das Training beginnt um sechs Uhr. | 训练六点开始。
+nähen | s | Meine Oma kann gut nähen. | 我奶奶很会缝东西。
+die Reparatur | s | Die Reparatur dauert drei Tage. | 修理需要三天。
+duschen | s | Ich dusche jeden Morgen. | 我每天早上淋浴。
+der Techniker | s | Der Techniker kommt morgen Vormittag. | 技术员明天上午来。
+die Heizung | s | Die Heizung funktioniert nicht. | 暖气不热了。
+der Drucker | s | Der Drucker hat kein Papier mehr. | 打印机没纸了。
+das Modell | s | Welches Modell haben Sie? | 您的是哪个型号？
+die Garantie | s | Das Gerät hat noch zwei Jahre Garantie. | 这台机器还有两年保修。
+vorbeibringen | s | Bringen Sie den Drucker doch vorbei. | 您把打印机拿过来吧。
+anmachen | s | Mach bitte das Licht an. | 请开灯。
+zumachen | s | Mach bitte die Tür zu. | 请关门。
+aufmachen | s | Darf ich das Fenster aufmachen? | 我可以开窗吗？
+das Papier | s | Ich brauche ein Blatt Papier. | 我需要一张纸。
+das Licht | s | Das Licht ist noch an. | 灯还亮着。
+die Spülmaschine | s | Die Spülmaschine ist kaputt. | 洗碗机坏了。
+empfehlen | s | Können Sie mir ein Restaurant empfehlen? | 您能给我推荐一家餐馆吗？
+reservieren | s | Ich möchte einen Tisch für zwei Personen reservieren. | 我想订一张两人桌。
+die Rezeption | s | Fragen Sie bitte an der Rezeption. | 请到前台问。
+die Ansage | s | Hören Sie die Ansage bis zum Ende. | 请把语音提示听完。
+drücken | s | Drücken Sie bitte die Taste eins. | 请按一号键。
+sich anmelden | s | Ich möchte mich für den Kurs anmelden. | 我想报名参加这个课程。
+verbinden | s | Einen Moment, ich verbinde Sie. | 请稍等，我给您转接。
+hinterlassen | s | Bitte hinterlassen Sie eine Nachricht. | 请留言。
+zurückrufen | s | Ich rufe Sie später zurück. | 我稍后给您回电话。
+aussehen | s | Du siehst müde aus. | 你看起来很累。
+der Urlaub | s | Herr Klein ist zurzeit im Urlaub. | 克莱因先生目前在休假。
+draußen | s | Draußen ist es kalt. | 外面很冷。
+weg | s | Mein Schlüssel ist weg! | 我的钥匙不见了！
+die Kaffeemaschine | s | Die Kaffeemaschine macht keinen Kaffee mehr. | 咖啡机不出咖啡了。
+der Friseur | s | Am Freitag gehe ich zum Friseur. | 星期五我去理发。
+bestellen | s | Ich möchte eine Pizza bestellen. | 我想订一份比萨。
+das Angebot | s | Heute haben wir ein gutes Angebot. | 今天我们有优惠。
+anbieten | s | Darf ich Ihnen einen Kaffee anbieten? | 给您来杯咖啡好吗？
+der Jugendliche | s | Der Kurs ist für Jugendliche. | 这门课是为青少年开设的。
+die Gebrauchsanweisung | s | Lesen Sie zuerst die Gebrauchsanweisung. | 请先阅读使用说明书。
+die Reinigung | s | Ich bringe den Mantel in die Reinigung. | 我把大衣送去干洗。
+der Stecker | s | Ziehen Sie den Stecker aus der Steckdose. | 请把插头从插座上拔下来。
+ziehen | s | Bitte ziehen, nicht drücken. | 请拉，不要推。
+oben | s | Die Taste ist oben rechts. | 按键在右上方。
+der Essig | s | Mit Essig kann man die Kaffeemaschine sauber machen. | 用醋可以清洁咖啡机。
+die Taste | s | Drücken Sie die grüne Taste. | 请按绿色按键。
+die Sekunde | s | Warten Sie zehn Sekunden. | 请等十秒。
+die Tasche | s | Meine Tasche ist kaputt. | 我的包坏了。

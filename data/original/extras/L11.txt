@@ -1,0 +1,66 @@
+@ | 交通工具 | der Bus/die U-Bahn/die S-Bahn/die Straßenbahn/der Zug/das Flugzeug/der Lkw
+@ | 方位介词 | an/auf/hinter/neben/über/unter/zwischen
+@ | 坐火车 | der Bahnhof/das Gleis/der Bahnsteig/der Fahrplan/der Schalter/die Durchsage
+@ | 上下车和换乘 | einsteigen/aussteigen/umsteigen/abfahren/ankommen
+@ | 出发和到达 | die Abfahrt/die Ankunft/die Verspätung/der Anschluss
+@ | 城里的地方 | die Post/das Hotel/das Museum/die Bücherei/die Buchhandlung/die Metzgerei/die Tankstelle/der Kiosk
+@ | 位置 | vorne/hinten/drüben/die Ecke
+die Werkstatt | s | Mein Auto ist in der Werkstatt. | 我的车在修理厂。
+der Schlüssel | s | Wo ist mein Schlüssel? | 我的钥匙在哪儿？
+die Autobahn | s | Auf der Autobahn gibt es Stau. | 高速公路上堵车了。
+die Brücke | s | Das Museum ist hinter der Brücke. | 博物馆在桥后面。
+die Post | s | Ich gehe zur Post und schicke ein Paket. | 我去邮局寄包裹。
+das Hotel | s | Das Hotel ist direkt am Bahnhof. | 酒店就在火车站旁边。
+das Museum | s | Am Sonntag gehen wir ins Museum. | 星期天我们去博物馆。
+die Ampel | s | An der Ampel gehen Sie links. | 到红绿灯处向左走。
+die Tankstelle | s | Die Tankstelle ist an der Ecke. | 加油站在拐角处。
+der Stadtplan | s | Haben Sie einen Stadtplan? | 您有城市地图吗？
+fremd | s | Entschuldigung, ich bin hier fremd. | 对不起，我不是本地人。
+fliegen | s | Im Sommer fliegen wir nach China. | 夏天我们坐飞机去中国。
+das Flugzeug | s | Das Flugzeug kommt um acht Uhr an. | 飞机八点到达。
+die Straßenbahn | s | Ich fahre mit der Straßenbahn zur Arbeit. | 我坐有轨电车去上班。
+der Zug | s | Der Zug nach München hat Verspätung. | 去慕尼黑的火车晚点了。
+die U-Bahn | s | Nehmen Sie die U-Bahn, Linie drei. | 请坐地铁三号线。
+der Bus | s | Der Bus kommt alle zehn Minuten. | 公交车每十分钟一班。
+wohin | s | Wohin fährst du? – Zum Bahnhof. | 你去哪儿？——去火车站。
+die Station | s | Sie müssen noch zwei Stationen fahren. | 您还要坐两站。
+der Kiosk | s | Am Kiosk kaufe ich eine Zeitung. | 我在报亭买份报纸。
+die Haltestelle | s | Wo ist die nächste Haltestelle? | 最近的公交站在哪儿？
+die Buchhandlung | s | Das Buch gibt es in der Buchhandlung. | 书店里有这本书。
+sitzen | s | Die Katze sitzt auf dem Stuhl. | 猫坐在椅子上。
+die Bücherei | s | In der Bücherei kann man Bücher ausleihen. | 在图书馆可以借书。
+der Baum | s | Das Fahrrad steht unter dem Baum. | 自行车停在树下。
+die Bank | s | Wir sitzen auf einer Bank im Park. | 我们坐在公园的长椅上。
+an | s | Das Bild hängt an der Wand. | 画挂在墙上。
+auf | s | Das Buch liegt auf dem Tisch. | 书在桌子上。
+hinter | s | Der Parkplatz ist hinter dem Hotel. | 停车场在酒店后面。
+neben | s | Die Apotheke ist neben der Post. | 药店在邮局旁边。
+über | s | Die Lampe hängt über dem Tisch. | 灯挂在桌子上方。
+unter | s | Der Hund liegt unter dem Tisch. | 狗趴在桌子下面。
+zwischen | s | Das Café ist zwischen der Bank und dem Kiosk. | 咖啡馆在银行和报亭之间。
+die Fußgängerzone | s | In der Fußgängerzone gibt es viele Geschäfte. | 步行街上有很多商店。
+das Konzert | s | Heute Abend gehen wir ins Konzert. | 今晚我们去听音乐会。
+ausleihen | s | Kann ich hier Bücher ausleihen? | 我可以在这里借书吗？
+kopieren | s | Wo kann ich das kopieren? | 我在哪儿可以复印这个？
+vorne | s | Der Ausgang ist vorne links. | 出口在前面左边。
+drüben | s | Die Haltestelle ist da drüben. | 车站就在对面那边。
+die Ecke | s | Die Bäckerei ist gleich um die Ecke. | 面包店就在拐角处。
+hinten | s | Bitte steigen Sie hinten ein. | 请从后门上车。
+abfahren | s | Der Zug fährt um 9.15 Uhr ab. | 火车九点十五分开。
+das Gleis | s | Der Zug fährt von Gleis vier ab. | 火车从四号站台出发。
+einsteigen | s | Bitte einsteigen! | 请上车！
+die Verspätung | s | Der Bus hat zehn Minuten Verspätung. | 公交车晚点十分钟。
+ankommen | s | Wann kommt der Zug in Köln an? | 火车几点到科隆？
+umsteigen | s | In Frankfurt müssen Sie umsteigen. | 您得在法兰克福换车。
+aussteigen | s | Ich steige an der nächsten Station aus. | 我下一站下车。
+die Abfahrt | s | Die Abfahrt ist um zehn Uhr. | 十点出发。
+die Ankunft | s | Die Ankunft ist um 14 Uhr. | 下午两点到达。
+der Anschluss | s | Habe ich in Hannover Anschluss? | 我在汉诺威能接上车吗？
+der Bahnsteig | s | Wir warten auf dem Bahnsteig. | 我们在站台上等。
+direkt | s | Fährt der Zug direkt nach Berlin? | 这趟火车直达柏林吗？
+der Schalter | s | Fahrkarten gibt es am Schalter. | 车票在售票窗口买。
+der Bahnhof | s | Treffen wir uns am Bahnhof? | 我们在火车站见面吗？
+der Platz | s | Ist hier noch ein Platz frei? | 这里还有空座位吗？
+die Durchsage | s | Achtung, eine Durchsage! | 注意，现在广播通知！
+hin und zurück | s | Einmal nach Bonn, hin und zurück, bitte. | 一张去波恩的往返票。
+der Fahrplan | s | Laut Fahrplan kommt der Bus um acht. | 按时刻表公交车八点来。

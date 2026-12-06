@@ -1,0 +1,95 @@
+@ | 职业（男/女） | der Polizist/die Polizistin/der Journalist/die Journalistin/der Koch/die Köchin/der Kellner/die Kellnerin/der Architekt/die Architektin
+@ | 在医院 | das Krankenhaus/der Patient/die Patientin/der Krankenpfleger/die Krankenschwester
+@ | 学校和大学 | der Schüler/die Schülerin/der Student/die Studentin/studieren/die Universität/das Diplom
+@ | 工作状态 | berufstätig/arbeitslos/selbstständig/die Vollzeit/die Teilzeit/befristet
+@ | 工作场所的人 | der Chef/die Chefin/der Kollege/die Kollegin/der Leiter/die Leiterin/der Sekretär/die Sekretärin
+@ | 每周几（副词） | montags/dienstags/mittwochs/donnerstags/freitags/samstags/sonntags
+@ | 一天中（副词） | vormittags/nachmittags/abends/tagsüber/ganztags/halbtags
+@ | 求职 | die Bewerbung/die Stelle/das Praktikum/die Berufserfahrung/die Ausbildung/der Job
+die Geschichte | s | Opa erzählt eine lustige Geschichte. | 爷爷讲了一个有趣的故事。
+das Krankenhaus | s | Meine Mutter arbeitet im Krankenhaus. | 我妈妈在医院工作。
+das Interview | s | Die Journalistin macht ein Interview mit dem Koch. | 那位女记者采访了厨师。
+das Fernsehen | s | Heute Abend kommt ein Film im Fernsehen. | 今晚电视上有一部电影。
+die Ausbildung | s | Er macht eine Ausbildung als Mechatroniker. | 他在接受机电技师的职业培训。
+der Chef | s | Mein Chef ist sehr nett. | 我的老板人很好。
+die Chefin | s | Die Chefin ist heute nicht im Büro. | 女老板今天不在办公室。
+der Patient | s | Der Patient wartet auf den Arzt. | 病人在等医生。
+der Hausmeister | s | Der Hausmeister repariert die Tür. | 物业管理员在修门。
+der Journalist | s | Der Journalist schreibt einen Text über die Stadt. | 记者在写一篇关于这座城市的文章。
+das Thema | s | Das Thema heute ist „Beruf“. | 今天的话题是“职业”。
+der Mechatroniker | s | Mein Bruder ist Mechatroniker von Beruf. | 我哥哥的职业是机电技师。
+die Hausfrau | s | Meine Oma war Hausfrau. | 我奶奶以前是家庭主妇。
+der Hausmann | s | Zurzeit ist Paul Hausmann und bleibt bei den Kindern. | 保罗目前是家庭主夫，在家陪孩子。
+der Polizist | s | Der Polizist hilft den Touristen. | 警察帮助游客。
+die Krankenschwester | s | Die Krankenschwester arbeitet oft nachts. | 这位护士经常上夜班。
+beruflich | s | Was machen Sie beruflich? | 您是做什么工作的？
+der Schüler | s | Die Schüler haben heute einen Test. | 学生们今天有测验。
+der Student | s | Mein Cousin ist Student in Berlin. | 我表哥是柏林的大学生。
+studieren | s | Ich studiere Wirtschaft an der Universität. | 我在大学学经济。
+der Job | s | Ich suche einen neuen Job. | 我在找一份新工作。
+die Stelle | s | Die Stelle ist leider schon weg. | 这个职位可惜已经没了。
+selbstständig | s | Sie ist Architektin und selbstständig. | 她是建筑师，自己开业。
+berufstätig | s | Sind Sie berufstätig? | 您有工作吗？
+arbeitslos | s | Er ist seit drei Monaten arbeitslos. | 他已经失业三个月了。
+zurzeit | s | Zurzeit lerne ich Deutsch. | 目前我在学德语。
+der Taxifahrer | s | Der Taxifahrer kennt die Stadt sehr gut. | 出租车司机对这座城市很熟。
+dauern | s | Wie lange dauert die Ausbildung? – Drei Jahre. | 培训要多久？——三年。
+seit | s | Ich wohne seit zwei Jahren in Deutschland. | 我在德国住了两年了。
+seit | p | seit einem Jahr | 一年以来
+das Diplom | s | Sie hat ein Diplom in Informatik. | 她有计算机专业的文凭。
+gerade | s | Ich habe gerade keine Zeit. | 我现在正好没空。
+das Büro | s | Ich arbeite von neun bis fünf im Büro. | 我九点到五点在办公室上班。
+die Information | s | Haben Sie Informationen über den Kurs? | 您有关于这个课程的信息吗？
+der Gruß | p | Viele Grüße! | 祝好！（信件结尾）
+heiraten | s | Anna und Tom heiraten im Mai. | 安娜和汤姆五月结婚。
+eigentlich | s | Eigentlich bin ich Lehrer, aber zurzeit arbeite ich als Kellner. | 我本来是老师，但目前在当服务员。
+später | s | Später möchte ich Ärztin werden. | 以后我想当医生。
+der Reiseführer | s | Der Reiseführer zeigt den Touristen die Altstadt. | 导游带游客参观老城。
+der Tourist | s | Im Sommer kommen viele Touristen. | 夏天来了很多游客。
+zeigen | s | Kannst du mir das Foto zeigen? | 你能给我看看那张照片吗？
+Mit freundlichen Grüßen | s | Mit freundlichen Grüßen, Maria Lang | 此致敬礼，玛丽亚·朗
+die Berufserfahrung | s | Ich habe fünf Jahre Berufserfahrung. | 我有五年工作经验。
+das Café | s | Wir treffen uns im Café. | 我们在咖啡馆见面。
+der Stress | s | Im Büro habe ich oft Stress. | 我在办公室经常压力很大。
+manchmal | s | Manchmal arbeite ich auch am Samstag. | 有时我星期六也上班。
+der Kellner | s | Der Kellner bringt den Kaffee. | 服务员端来咖啡。
+das Restaurant | s | Das Restaurant ist abends voll. | 这家餐馆晚上客满。
+der Architekt | s | Der Architekt zeichnet ein neues Haus. | 建筑师在画一栋新房子。
+der Koch | s | Der Koch arbeitet in einem Hotel. | 这位厨师在一家酒店工作。
+der Arbeiter | s | Die Arbeiter machen um zwölf Uhr Pause. | 工人们十二点休息。
+wenig | s | Ich habe wenig Zeit. | 我时间不多。
+der Kollege | s | Mein Kollege kommt aus Spanien. | 我的同事来自西班牙。
+die Kollegin | s | Meine Kollegin hilft mir oft. | 我的女同事经常帮我。
+das Ausland | s | Sie möchte im Ausland arbeiten. | 她想去国外工作。
+anders | s | Hier ist alles anders. | 这里一切都不一样。
+der Arbeitsplatz | s | Mein Arbeitsplatz ist am Fenster. | 我的工位在窗边。
+der Traum | s | Mein Traum ist ein eigenes Café. | 我的梦想是有一家自己的咖啡馆。
+tagsüber | s | Tagsüber arbeite ich, abends lerne ich Deutsch. | 我白天工作，晚上学德语。
+dreimal | s | Ich habe dreimal pro Woche Deutschkurs. | 我每周上三次德语课。
+bekommen | s | Ich bekomme heute einen Brief. | 我今天收到一封信。
+die Sekretärin | s | Die Sekretärin beantwortet das Telefon. | 秘书接电话。
+die Universität | s | Die Universität ist in der Stadtmitte. | 大学在市中心。
+befristet | s | Die Stelle ist auf ein Jahr befristet. | 这个职位为期一年。
+die Vollzeit | p | in Vollzeit arbeiten | 全职工作
+die Teilzeit | p | in Teilzeit arbeiten | 兼职工作
+ganztags | s | Der Kindergarten ist ganztags offen. | 幼儿园全天开放。
+halbtags | s | Meine Frau arbeitet halbtags. | 我妻子上半天班。
+vormittags | s | Vormittags bin ich im Deutschkurs. | 每天上午我在上德语课。
+nachmittags | s | Nachmittags hole ich die Kinder ab. | 每天下午我去接孩子。
+die Nachhilfe | s | Ich gebe Nachhilfe in Mathematik. | 我做数学补习老师。
+montags | s | Montags habe ich frei. | 每周一我休息。
+die Aushilfe | s | Das Café sucht eine Aushilfe für das Wochenende. | 咖啡馆招周末临时工。
+dringend | s | Wir suchen dringend einen Koch. | 我们急招一名厨师。
+abends | s | Abends sehe ich gern fern. | 晚上我喜欢看电视。
+samstags | s | Samstags gehe ich einkaufen. | 每周六我去购物。
+sonntags | s | Sonntags schlafe ich lange. | 每周日我睡懒觉。
+zahlen | s | Wir möchten bitte zahlen. | 我们想结账。
+pro | p | zwölf Euro pro Stunde | 每小时十二欧元
+die Stunde | s | Der Kurs dauert zwei Stunden. | 这门课持续两小时。
+frei | s | Ist der Platz noch frei? | 这个座位还空着吗？
+die Bewerbung | s | Ich schreibe eine Bewerbung. | 我在写求职申请。
+das Praktikum | s | Sie macht ein Praktikum in einer Bank. | 她在一家银行实习。
+die Abteilung | s | In welcher Abteilung arbeiten Sie? | 您在哪个部门工作？
+der Leiter | s | Herr Schmidt ist der Leiter der Abteilung. | 施密特先生是部门负责人。
+geehrt | p | Sehr geehrte Damen und Herren, | 尊敬的女士们先生们：
+die Wirtschaft | s | Er arbeitet in der Wirtschaft. | 他在经济领域工作。

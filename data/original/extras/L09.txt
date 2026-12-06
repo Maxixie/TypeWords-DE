@@ -1,0 +1,82 @@
+@ | 情态动词 | müssen/dürfen/können/sollen
+@ | 证件 | der Ausweis/der Pass/das Visum/der Führerschein/die Papiere/das Dokument
+@ | 办手续 | der Antrag/beantragen/ausfüllen/unterschreiben/die Gebühr/die Erlaubnis
+@ | 顺序 | zuerst/danach/dann/der Schluss
+@ | 允许和禁止 | erlaubt/verboten/dürfen/Achtung
+@ | 带来和带走 | mitbringen/mitnehmen/abgeben/holen
+@ | 机关 | das Amt/die Behörde/die Botschaft/die Auskunft
+das Ticket | s | Ich brauche ein Ticket nach Hamburg. | 我需要一张去汉堡的票。
+das Amt | s | Morgen muss ich zum Amt. | 明天我得去政府机关。
+gültig | s | Ihr Pass ist nicht mehr gültig. | 您的护照已经无效了。
+mieten | s | Wir möchten ein Auto mieten. | 我们想租一辆车。
+jung | s | Der Mann ist noch sehr jung. | 那个男人还很年轻。
+die Fahrt | s | Die Fahrt dauert zwei Stunden. | 车程两个小时。
+die Fahrkarte | s | Wo kann ich eine Fahrkarte kaufen? | 我在哪儿可以买车票？
+der Antrag | s | Bitte füllen Sie den Antrag aus. | 请填写这份申请表。
+müssen | s | Ich muss heute lange arbeiten. | 我今天得工作很久。
+ausfüllen | s | Füllen Sie bitte das Formular aus. | 请填写表格。
+der Ausweis | s | Haben Sie Ihren Ausweis dabei? | 您带身份证了吗？
+mitbringen | s | Bitte bringen Sie ein Foto mit. | 请带一张照片来。
+die Papiere | s | Sind alle Papiere da? | 所有材料都带齐了吗？
+unterschreiben | s | Unterschreiben Sie bitte hier unten. | 请在下面这里签名。
+bar | p | bar bezahlen | 用现金付款
+der Automat | s | Der Automat nimmt nur Münzen. | 这台机器只收硬币。
+funktionieren | s | Der Automat funktioniert nicht. | 这台机器坏了。
+das Ziel | s | Wählen Sie zuerst Ihr Ziel. | 请先选择目的地。
+wählen | s | Wählen Sie die Sprache „Deutsch“. | 请选择“德语”。
+der Erwachsene | s | Ein Ticket für zwei Erwachsene, bitte. | 请给我两张成人票。
+man | s | Hier darf man nicht rauchen. | 这里不准抽烟。
+zuerst | s | Zuerst drücken Sie hier, dann zahlen Sie. | 先按这里，然后付款。
+danach | s | Danach gehen wir essen. | 之后我们去吃饭。
+leise | s | Bitte sprechen Sie leise. | 请小声说话。
+erklären | s | Können Sie das bitte erklären? | 您能解释一下吗？
+laut | s | Die Musik ist zu laut. | 音乐太吵了。
+ausmachen | s | Bitte mach das Handy aus. | 请把手机关掉。
+zuhören | s | Hör gut zu! | 好好听！
+aufstehen | s | Ich stehe jeden Tag um sechs Uhr auf. | 我每天六点起床。
+warten | s | Bitte warten Sie einen Moment. | 请稍等片刻。
+die Gebühr | s | Die Gebühr kostet zwanzig Euro. | 手续费二十欧元。
+die Kasse | s | Bezahlen Sie bitte an der Kasse. | 请在收银台付款。
+lachen | s | Die Kinder lachen viel. | 孩子们笑得很开心。
+der Moment | p | Einen Moment, bitte! | 请稍等！
+beantragen | s | Ich möchte einen neuen Pass beantragen. | 我想申请一本新护照。
+dürfen | s | Darf ich hier parken? – Nein, das ist verboten. | 我可以在这儿停车吗？——不行，这里禁止停车。
+Achtung | s | Achtung! Der Zug fährt ab. | 注意！火车要开了。
+rauchen | s | Rauchen ist hier verboten. | 此处禁止吸烟。
+langsam | s | Bitte sprechen Sie langsam. | 请说慢一点。
+der Parkplatz | s | Ich finde keinen Parkplatz. | 我找不到停车位。
+parken | s | Hier dürfen Sie nicht parken. | 您不能在这里停车。
+erlaubt | s | Fotos sind hier erlaubt. | 这里允许拍照。
+verboten | s | Handys sind im Unterricht verboten. | 上课时禁止用手机。
+das Gepäck | s | Wo kann ich mein Gepäck abgeben? | 我可以在哪儿寄存行李？
+abgeben | s | Geben Sie den Antrag bitte am Schalter ab. | 请把申请交到窗口。
+mitnehmen | s | Darf ich das Buch mitnehmen? | 我可以把这本书带走吗？
+allein | s | Mein Sohn fährt allein mit dem Bus. | 我儿子独自坐公交车。
+die Behörde | s | Die Behörde ist am Freitag nur vormittags offen. | 这个部门周五只有上午开门。
+die Person | s | Das Ticket gilt für eine Person. | 这张票限一人使用。
+der Geburtsname | s | Wie ist Ihr Geburtsname? | 您出生时姓什么？
+das Geschlecht | p | Geschlecht: männlich / weiblich | 性别：男 / 女
+der Ausländer | s | In der Stadt wohnen viele Ausländer. | 这座城市住着很多外国人。
+getrennt | s | Wir zahlen getrennt, bitte. | 我们分开付。
+bedeuten | s | Was bedeutet das Wort? | 这个词是什么意思？
+wiederholen | s | Können Sie das bitte wiederholen? | 您能再说一遍吗？
+verstehen | s | Entschuldigung, das verstehe ich nicht. | 对不起，我没听懂。
+besuchen | s | Ich besuche einen Deutschkurs. | 我在上德语课。
+helfen | s | Können Sie mir bitte helfen? | 您能帮帮我吗？
+die Auskunft | s | Fragen Sie doch an der Auskunft. | 您去问讯处问问吧。
+die Erlaubnis | s | Für die Arbeit brauchen Sie eine Erlaubnis. | 工作需要许可。
+das Dokument | s | Bitte kopieren Sie das Dokument. | 请复印这份文件。
+das Geld | s | Ich habe kein Geld dabei. | 我身上没带钱。
+genug | s | Hast du genug Geld für das Ticket? | 你的钱够买票吗？
+das Einkommen | s | Wie hoch ist Ihr Einkommen? | 您的收入是多少？
+die Reise | s | Gute Reise! | 一路顺风！
+die Versicherung | s | Haben Sie eine Versicherung? | 您有保险吗？
+die Botschaft | s | Das Visum bekommen Sie bei der Botschaft. | 签证在大使馆办理。
+das Visum | s | Für die Reise brauche ich ein Visum. | 这次旅行我需要签证。
+holen | s | Ich hole schnell meinen Pass. | 我赶紧去拿我的护照。
+der Mitarbeiter | s | Ein Mitarbeiter hilft Ihnen gleich. | 马上会有工作人员来帮您。
+der Beamte | s | Der Beamte prüft meinen Ausweis. | 公务员检查我的证件。
+verdienen | s | Sie verdient gut. | 她挣得不少。
+der Pass | s | Mein Pass ist nicht mehr gültig. | 我的护照过期了。
+reisen | s | Ich reise gern mit dem Zug. | 我喜欢坐火车旅行。
+der Führerschein | s | Hast du einen Führerschein? | 你有驾照吗？

@@ -1,0 +1,66 @@
+@ | 月份 | der Januar/der Februar/der März/der April/der Mai/der Juni/der Juli/der August/der September/der Oktober/der November/der Dezember
+@ | 序数词 | erste/zweite/dritte/letzte
+@ | 节日 | der Geburtstag/das Ostern/das Weihnachten/das Silvester/das Neujahr/der Karneval/die Hochzeit
+@ | 庆祝 | feiern/die Feier/das Fest/der Feiertag/gratulieren/der Glückwunsch
+@ | 邀请 | einladen/die Einladung/der Gast/die Antwort/Bescheid geben
+@ | 家人和亲戚 | der Großvater/die Großmutter/der Verwandte/die Verwandte
+@ | 好心情 | das Glück/die Freude/sich freuen/wunderbar/herzlich
+@ | 家务 | putzen/waschen/schmutzig
+der Reifen | s | Der Reifen ist kaputt. | 轮胎坏了。
+erzählen | s | Erzähl mal, wie war die Feier? | 说说看，庆祝会怎么样？
+feiern | s | Wir feiern am Samstag meinen Geburtstag. | 星期六我们庆祝我的生日。
+der Abschied | s | Zum Abschied gibt es Kuchen. | 告别时有蛋糕。
+bald | s | Bis bald! | 回头见！
+sich wünschen | s | Was wünschst du dir zum Geburtstag? | 你生日想要什么礼物？
+gratulieren | s | Ich gratuliere dir zum Geburtstag! | 祝你生日快乐！
+der Glückwunsch | p | Herzlichen Glückwunsch! | 衷心祝贺！
+glauben | s | Ich glaube, das ist eine gute Idee. | 我觉得这是个好主意。
+beginnen | s | Die Feier beginnt um acht Uhr. | 庆祝会八点开始。
+das Glück | p | Viel Glück! | 祝你好运！
+die Freude | s | Das Geschenk macht mir viel Freude. | 这份礼物让我很开心。
+der Geburtstag | s | Wann hast du Geburtstag? – Am dritten Mai. | 你生日是哪天？——五月三号。
+die Arbeitsstelle | s | Ich habe eine neue Arbeitsstelle. | 我有了新的工作单位。
+erste | s | Heute ist der erste Januar. | 今天是一月一号。
+zweite | s | Mein Geburtstag ist am zweiten April. | 我的生日是四月二号。
+dritte | s | Wir wohnen im dritten Stock. | 我们住在四楼（德式三层）。
+der Januar | s | Im Januar ist es sehr kalt. | 一月非常冷。
+der Mai | s | Im Mai heiraten Anna und Tom. | 安娜和汤姆五月结婚。
+der Juli | s | Im Juli fahren wir ans Meer. | 七月我们去海边。
+der Dezember | s | Im Dezember feiern wir Weihnachten. | 十二月我们过圣诞节。
+die Blume | s | Ich bringe meiner Mutter Blumen mit. | 我给妈妈带了花。
+der Karneval | s | Im Februar feiert man in Köln Karneval. | 二月科隆人过狂欢节。
+letzte | s | Letzte Woche war ich krank. | 上周我病了。
+mitmachen | s | Machst du beim Fest mit? | 你参加节日活动吗？
+der Feiertag | s | Am Feiertag sind die Geschäfte zu. | 节假日商店关门。
+das Geschenk | s | Das Geschenk ist für dich! | 这礼物是送你的！
+sich lieben | s | Die beiden lieben sich sehr. | 他们俩非常相爱。
+wunderbar | s | Das Essen war wunderbar! | 饭菜好吃极了！
+der Nachtisch | s | Zum Nachtisch gibt es Eis. | 甜点是冰淇淋。
+putzen | s | Nach der Feier putzen wir die Küche. | 庆祝会后我们打扫厨房。
+der Laptop | s | Mein Laptop ist schon alt. | 我的笔记本电脑已经旧了。
+schmutzig | s | Die Gläser sind schmutzig. | 杯子都脏了。
+waschen | s | Ich wasche heute die Wäsche. | 我今天洗衣服。
+der Großvater | s | Mein Großvater wird achtzig Jahre alt. | 我爷爷要满八十岁了。
+die Großmutter | s | Meine Großmutter backt den Kuchen. | 我奶奶烤蛋糕。
+die Feier | s | Die Feier war sehr schön. | 庆祝会很棒。
+organisieren | s | Wer organisiert die Party? | 谁来组织派对？
+Bescheid geben | s | Gib mir bitte bis Freitag Bescheid. | 请在星期五前告诉我。
+die Einladung | s | Vielen Dank für die Einladung! | 非常感谢邀请！
+der Flug | s | Der Flug nach Peking dauert zehn Stunden. | 飞往北京的航班要十个小时。
+werden | s | Mein Sohn wird morgen sechs. | 我儿子明天满六岁。
+einladen | s | Ich lade dich zu meiner Party ein. | 我邀请你来参加我的派对。
+sich freuen | s | Ich freue mich auf deinen Besuch. | 我期待你来做客。
+das Fest | s | Das Fest ist im Garten. | 庆典在花园里举行。
+herzlich | p | Herzlich willkommen! | 热烈欢迎！
+der Gast | s | Wie viele Gäste kommen? | 来多少客人？
+der Grund | s | Was ist der Grund für die Feier? | 庆祝的理由是什么？
+die Antwort | s | Ich warte auf deine Antwort. | 我在等你的答复。
+bitten | s | Ich bitte um Antwort bis zum 10. Mai. | 请于五月十日前答复。
+das Ostern | p | Frohe Ostern! | 复活节快乐！
+das Weihnachten | p | Frohe Weihnachten! | 圣诞快乐！
+das Silvester | s | An Silvester feiern wir mit Freunden. | 新年前夜我们和朋友一起庆祝。
+das Neujahr | p | Ein gutes neues Jahr! | 新年快乐！
+gewinnen | s | Wer gewinnt das Spiel? | 谁会赢这场比赛？
+der Verwandte | s | Zur Hochzeit kommen alle Verwandten. | 所有亲戚都来参加婚礼。
+die Karte | s | Ich schreibe dir eine Karte zum Geburtstag. | 我给你写张生日贺卡。
+die Hochzeit | s | Die Hochzeit ist im Juni. | 婚礼在六月。
