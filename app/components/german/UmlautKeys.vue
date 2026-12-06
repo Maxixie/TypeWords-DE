@@ -13,7 +13,7 @@ function type(char: string) {
 </script>
 
 <template>
-  <div class="umlaut-keys" @click.stop>
+  <div class="umlaut-keys" id="umlaut-keys" @click.stop>
     <button
       v-for="c in props.upper ? [...lower, ...upperKeys] : lower"
       :key="c"

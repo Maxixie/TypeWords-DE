@@ -147,7 +147,7 @@ defineExpose({ startPracticeSentence, playSentence })
 </script>
 
 <template>
-  <div class="word-meta">
+  <div class="word-meta" id="word-meta">
     <!-- 翻译区 -->
     <template v-if="word?.trans?.length">
       <div class="translate flex flex-col items-center gap-2 my-2" v-opacity:noAnim="showTranslation">

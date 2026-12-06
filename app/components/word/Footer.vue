@@ -75,7 +75,7 @@ const showSkipStep = computed(() => flowDisplay.value.showSkipStep)
       <StageProgress :stages="stages" />
 
       <div class="flex justify-between items-center">
-        <div class="stat">
+        <div class="stat" id="word-stat">
           <div class="row">
             <Tooltip title="进度 / 错误数 / 单词数">
               <div class="shrink-0">

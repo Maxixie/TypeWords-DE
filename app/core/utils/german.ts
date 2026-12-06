@@ -16,7 +16,7 @@ const UMLAUT_BASE: Record<string, string> = {
   ẞ: 'S',
 }
 
-let looseUmlaut = true
+let looseUmlaut = false
 
 export function setLooseUmlaut(val: boolean) {
   looseUmlaut = Boolean(val)

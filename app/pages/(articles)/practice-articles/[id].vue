@@ -14,6 +14,8 @@ import useTheme from '@/core/hooks/theme.ts'
 import ArticleAudio from '@/components/article/ArticleAudio.vue'
 import EditSingleArticleModal from '@/components/article/EditSingleArticleModal.vue'
 import TypingArticle from '@/components/article/TypingArticle.vue'
+import UmlautKeys from '@/components/german/UmlautKeys.vue'
+import { runTour, TOUR_KEYS, type TourStepDef } from '@/core/utils/tour.ts'
 import { useBaseStore } from '@/core/stores/base.ts'
 import { usePracticeStore } from '@/core/stores/practice.ts'
 import { useRuntimeStore } from '@/core/stores/runtime.ts'
@@ -181,6 +183,46 @@ watch(
 onActivated(() => {
   console.log('onActivated')
 })
+// 德语版：文章练习新手教程（第一次进入时显示，可在「帮助」里重新打开）
+const ARTICLE_TOUR: TourStepDef[] = [
+  {
+    title: '欢迎来到文章练习',
+    text: '在这里一句一句地把德语短文打出来。每篇短文都对应 Schritte 一课的主题和词汇，并配有中文翻译。下面带你认识一下页面。',
+  },
+  {
+    el: '#article-content',
+    title: '打字区',
+    text: '直接用键盘跟着原文打，不需要点输入框。光标所在的词就是要打的词，打对是绿色、打错是红色。每个词打完按<b>空格</b>，标点会自动跳过。<br><b>大小写和变音都要打对。</b>点击任意单词可以查词、听发音。',
+  },
+  {
+    el: '#umlaut-keys',
+    title: '变音字母按钮',
+    text: '没有德语键盘时，点这里输入 ä ö ü ß 和大写的 Ä Ö Ü。',
+  },
+  {
+    el: '#article-stat',
+    title: '记录',
+    text: '这篇文章练了几次、用了多长时间，以及累计打过的单词数。',
+  },
+  {
+    el: '#article-toolbar',
+    title: '工具栏',
+    text: '从左到右：<br>⚙ 设置<br>↷ 跳到下一句<br>⟲ 朗读当前句子<br>👁 默写模式（隐藏原文，凭记忆打）<br>文 显示/隐藏中文翻译<br>☰ 文章列表（切换到其他课）<br>鼠标停在图标上可以看到快捷键。',
+  },
+  {
+    title: '推荐的练法',
+    text: '1. 先开着翻译，跟着原文打一遍，弄懂意思。<br>2. 再关掉翻译打一遍。<br>3. 最后打开默写模式，只看中文，凭记忆打出德语。',
+  },
+]
+
+watch(
+  () => loading,
+  val => {
+    if (val || !articleData.article?.sections?.length) return
+    setTimeout(() => runTour(TOUR_KEYS.article, ARTICLE_TOUR), 800)
+  }
+)
+
 onMounted(() => {
   document.removeEventListener('visibilitychange', onvisibilitychange)
   document.addEventListener('visibilitychange', onvisibilitychange)
@@ -488,9 +530,10 @@ provide('currentPractice', currentPractice)
             />
           </Tooltip>
         </div>
+        <UmlautKeys v-if="settingStore.showUmlautKeys" class="mb-2" />
         <div class="bottom">
           <div class="flex justify-between items-center gap-2">
-            <div class="stat">
+            <div class="stat" id="article-stat">
               <div class="row">
                 <div class="num">{{ currentPractice.length }}次/{{ msToMinute(total(currentPractice, 'spend')) }}</div>
                 <div class="line"></div>
@@ -526,7 +569,7 @@ provide('currentPractice', currentPractice)
               @update-volume="handleVolumeUpdate"
             ></ArticleAudio>
             <div class="flex flex-col items-center justify-center gap-1">
-              <div class="flex gap-2 center">
+              <div class="flex gap-2 center" id="article-toolbar">
                 <SettingDialog type="article" />
 
                 <BaseIcon :title="`下一句(${settingStore.shortcutKeyMap[ShortcutKey.Next]})`" @click="skip">

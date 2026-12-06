@@ -227,6 +227,14 @@ export async function checkAndUpgradeSaveSetting(val: any) {
         updateLocalData = true
       }
 
+      //德语版：默认严格输入（区分大小写、必须打出变音），并显示变音按钮
+      if (version <= 23) {
+        state.ignoreCase = false
+        state.looseUmlaut = false
+        state.showUmlautKeys = true
+        updateLocalData = true
+      }
+
       // @ts-ignore
       delete state.shortcutKeyMap
       checkRiskKey(defaultState, state)
@@ -622,6 +630,8 @@ export function splitIntoN(arr: any[], n: number) {
 export async function loadJsLib(key: string, url: string) {
   // @ts-ignore
   if (window[key]) return window[key]
+  // 德语版部署在子路径（GitHub Pages），需要加上 baseURL
+  url = withAppBaseURL(url.replace(/\/{2,}/g, '/'))
   return new Promise((resolve, reject) => {
     const script = document.createElement('script')
     // 判断是否是 .mjs 文件，如果是，则使用 type="module"

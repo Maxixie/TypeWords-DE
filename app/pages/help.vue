@@ -2,6 +2,13 @@
 import { BasePage, Collapse } from '@/base'
 import { APP_NAME, GITHUB, Origin } from '@/core/config/env.ts'
 import ConflictNoticeText from '@/components/dialog/ConflictNoticeText.vue'
+import { BaseButton, Toast } from '@/base'
+import { resetTours } from '@/core/utils/tour.ts'
+
+function replayTours() {
+  resetTours()
+  Toast.success('好的，下次进入单词练习和文章练习时会重新显示新手教程')
+}
 
 let title = APP_NAME + ' 常见问题解答'
 let route = useRoute()
@@ -20,7 +27,10 @@ useSeoMeta({
   <BasePage>
     <div class="center">
       <div class="card-white qa w-2/3">
-        <div class="font-bold text-2xl mb-6">{{ $t('faq') }}</div>
+        <div class="flex items-center justify-between mb-6">
+          <div class="font-bold text-2xl">{{ $t('faq') }}</div>
+          <BaseButton @click="replayTours">重新查看新手教程</BaseButton>
+        </div>
         <div class="list">
           <Collapse
             q="数据丢失/被清空/不在了"

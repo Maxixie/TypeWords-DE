@@ -317,7 +317,7 @@ useEvents([
   <div class="typing-word" v-if="word.word.length">
     <div class="flex flex-col items-center">
       <!-- 音标 + 发音按钮（通过 slot 传入 VolumeIcon） -->
-      <div class="flex gap-1 mt-10 md:mt-30">
+      <div class="flex gap-1 mt-10 md:mt-30" id="word-sound">
         <div
           class="phonetic"
           :class="effective.isWordMasked && 'word-shadow'"
@@ -366,7 +366,7 @@ useEvents([
       </Tooltip>
 
       <!-- 操作按钮行 -->
-      <div class="mt-1 flex gap-4">
+      <div class="mt-1 flex gap-4" id="word-actions">
         <BaseIcon
           @click="emit('toggleSimple')"
           :title="
