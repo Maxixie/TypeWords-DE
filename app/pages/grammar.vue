@@ -133,7 +133,7 @@ function isHeader(rows: string[][], i: number) {
           </div>
         </div>
         <div class="text-sm color-gray mb-6">
-          每个语法点先看规则卡，再做打字练习：变位表 → 跟打 → 填空 → 连词成句 → 中译德。和单词一样，大小写和变音都要打对。做错的题会按遗忘曲线安排复习<span
+          每个语法点先看规则卡，再做打字练习：变位表 → 填空 → 连词成句 → 中译德。和单词一样，大小写和变音都要打对。做错的题会按遗忘曲线安排复习<span
             v-if="reviewTotal"
           >（当前错题本 {{ reviewTotal }} 题）</span
           >。每课文章学完后，也可以直接跳到这里练本课语法。

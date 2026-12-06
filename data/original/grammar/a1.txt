@@ -4,7 +4,6 @@
 # ? 讲解段落      ! 小提示
 # T 表格一行，单元格用 | 分隔，第一行是表头；空 T 行之间连续的为同一张表
 # E 例句 | 中文
-# C 跟打：德语 | 中文
 # F 填空：句子里用 [答案] 标出空，| 中文 | 提示
 # O 连词成句：词块用 / 分隔 | 正确句子（多个答案用 || 分隔）| 中文
 # R 中译德：中文 | 德语（多个答案用 || 分隔）
@@ -58,8 +57,9 @@ T Was? | 什么 | Was lernst du?
 E Wer ist das? – Das ist Herr Wagner. | 这是谁？——这是瓦格纳先生。
 E Wie heißt du? – Ich heiße Mei. | 你叫什么？——我叫梅。
 E Wo wohnen Sie? – In Hamburg. | 您住在哪里？——在汉堡。
-C Woher kommen Sie? | 您来自哪里？
-C Wie ist Ihr Name? | 您叫什么名字？
+F [Woher] kommen Sie? – Ich komme aus Deutschland. | 您来自哪里？——我来自德国。 | 从哪里
+F [Woher] kommt Mei? – Sie kommt aus China. | 梅来自哪里？——她来自中国。 | 从哪里
+F [Wie] ist Ihr Name? – Mein Name ist Lin. | 您叫什么名字？——我叫林。 | 怎么/叫什么
 F [Woher] kommst du? – Aus China. | 你从哪里来？——从中国。 | 从哪里
 F [Wo] wohnt Anna? – In Berlin. | 安娜住在哪里？——在柏林。 | 在哪里
 F [Wer] ist das? – Das ist Paul. | 这是谁？——这是保罗。 | 谁
@@ -114,8 +114,8 @@ E Das ist mein Bruder. | 这是我哥哥。
 E Das ist meine Schwester. | 这是我姐姐。
 E Wie heißt deine Mutter? | 你妈妈叫什么？
 E Wie ist Ihre Telefonnummer? | 您的电话号码是多少？
-C Meine Großeltern wohnen in München. | 我的祖父母住在慕尼黑。
-C Ist das dein Sohn? | 这是你儿子吗？
+E Meine Großeltern wohnen in München. | 我的祖父母住在慕尼黑。
+E Ist das dein Sohn? | 这是你儿子吗？
 F Das ist [mein] Vater. | 这是我爸爸。 | 我的
 F Das ist [meine] Mutter. | 这是我妈妈。 | 我的
 F Wo wohnen [deine] Eltern? | 你父母住在哪里？ | 你的
@@ -140,8 +140,8 @@ T 否定冠词 | kein Apfel | kein Ei | keine Banane | keine Eier
 E Das ist ein Apfel. Der Apfel ist rot. | 这是一个苹果。这个苹果是红的。
 E Ich brauche eine Tüte. | 我需要一个袋子。
 E Das ist kein Käse, das ist Butter. | 这不是奶酪，这是黄油。
-C Wo finde ich die Milch? | 牛奶在哪里？
-C Die Bananen sind heute billig. | 香蕉今天便宜。
+E Wo finde ich die Milch? | 牛奶在哪里？
+E Die Bananen sind heute billig. | 香蕉今天便宜。
 F Das ist [ein] Ei. | 这是一个鸡蛋。 | 不定冠词，das Ei
 F Das ist [eine] Tomate. | 这是一个西红柿。 | 不定冠词，die Tomate
 F [Die] Milch ist frisch. | 牛奶很新鲜。 | 定冠词
@@ -167,8 +167,8 @@ T 不变 / ¨ | der Lehrer / der Apfel | die Lehrer / die Äpfel
 E Ich kaufe zwei Äpfel. | 我买两个苹果。
 E Die Tomaten sind frisch. | 西红柿很新鲜。
 E Wir brauchen drei Eier. | 我们需要三个鸡蛋。
-C Ich habe zwei Kinder. | 我有两个孩子。
-C Die Bananen kosten einen Euro. | 香蕉一欧元。
+E Ich habe zwei Kinder. | 我有两个孩子。
+E Die Bananen kosten einen Euro. | 香蕉一欧元。
 F eine Banane – drei [Bananen] | 一根香蕉——三根香蕉 | 复数 -n
 F ein Ei – zehn [Eier] | 一个鸡蛋——十个鸡蛋 | 复数 -er
 F ein Apfel – zwei [Äpfel] | 一个苹果——两个苹果 | 复数加变音
@@ -192,8 +192,8 @@ T die Zimmer | sie | Die Zimmer sind hell. → Sie sind hell.
 E Wie ist die Wohnung? – Sie ist schön. | 公寓怎么样？——它很漂亮。
 E Und der Balkon? – Er ist leider klein. | 阳台呢？——可惜它很小。
 E Das Sofa ist neu. Es ist bequem. | 沙发是新的，它很舒服。
-C Die Lampe ist schön. Sie ist modern. | 这盏灯很漂亮，它很现代。
-C Der Schrank ist alt, aber er ist praktisch. | 柜子很旧，但很实用。
+E Die Lampe ist schön. Sie ist modern. | 这盏灯很漂亮，它很现代。
+E Der Schrank ist alt, aber er ist praktisch. | 柜子很旧，但很实用。
 F Der Tisch ist neu. [Er] ist schön. | 桌子是新的，它很漂亮。 | der Tisch
 F Das Bett ist groß. [Es] kostet 300 Euro. | 床很大，它300欧元。 | das Bett
 F Die Küche ist klein. [Sie] ist aber hell. | 厨房很小，不过很明亮。 | die Küche
@@ -216,8 +216,8 @@ T 带定冠词的名词 | nicht | Das ist nicht die Küche.
 E Das ist kein Stuhl, das ist ein Sessel. | 这不是椅子，这是扶手椅。
 E Die Wohnung hat keinen Balkon. | 这套公寓没有阳台。
 E Die Miete ist nicht hoch. | 房租不高。
-C Das Zimmer ist nicht groß. | 房间不大。
-C Wir haben keine Waschmaschine. | 我们没有洗衣机。
+E Das Zimmer ist nicht groß. | 房间不大。
+E Wir haben keine Waschmaschine. | 我们没有洗衣机。
 F Das ist [kein] Tisch. | 这不是桌子。 | der Tisch
 F Das ist [keine] Lampe. | 这不是灯。 | die Lampe
 F Die Küche ist [nicht] modern. | 厨房不现代。 | 否定形容词
@@ -242,8 +242,8 @@ T an|rufen | Rufst du mich an?
 E Lena steht um halb sieben auf. | 莱娜六点半起床。
 E Wann kaufst du ein? | 你什么时候去买东西？
 E Ich rufe dich morgen an. | 我明天给你打电话。
-C Am Nachmittag holt sie ihren Sohn ab. | 下午她去接儿子。
-C Am Abend räumt er die Wohnung auf. | 晚上他收拾房子。
+E Am Nachmittag holt sie ihren Sohn ab. | 下午她去接儿子。
+E Am Abend räumt er die Wohnung auf. | 晚上他收拾房子。
 F Ich [stehe] um sechs Uhr [auf]. | 我六点起床。 | aufstehen
 F Wir [kaufen] im Supermarkt [ein]. | 我们在超市买东西。 | einkaufen
 F Er [holt] die Kinder [ab]. | 他去接孩子。 | abholen
@@ -265,8 +265,8 @@ T in der | 夜里 | in der Nacht
 E Ich arbeite von neun bis fünf. | 我九点到五点上班。
 E Am Sonntag schlafe ich lange. | 星期天我睡懒觉。
 E Der Film beginnt um acht Uhr. | 电影八点开始。
-C Am Abend kocht Lena. | 晚上莱娜做饭。
-C Der Kurs ist von Montag bis Freitag. | 课程从周一到周五。
+E Am Abend kocht Lena. | 晚上莱娜做饭。
+E Der Kurs ist von Montag bis Freitag. | 课程从周一到周五。
 F Ich stehe [um] sieben Uhr auf. | 我七点起床。 | 钟点
 F [Am] Montag habe ich frei. | 周一我休息。 | 星期几
 F Wir essen [am] Abend zusammen. | 我们晚上一起吃饭。 | 一天中的时段
@@ -287,8 +287,8 @@ T 第四格（宾语） | den / einen Tee | das / ein Buch | die / eine Jacke | 
 E Max liest einen Krimi. | 马克斯在读一本侦探小说。
 E Ich trinke den Tee gern. | 我喜欢喝这种茶。
 E Wir machen einen Ausflug. | 我们去郊游。
-C Hast du einen Stift? | 你有笔吗？
-C Er braucht einen Regenschirm. | 他需要一把雨伞。
+E Hast du einen Stift? | 你有笔吗？
+E Er braucht einen Regenschirm. | 他需要一把雨伞。
 F Ich habe [einen] Bruder. | 我有一个哥哥。 | der Bruder
 F Wir kaufen [ein] Fahrrad. | 我们买一辆自行车。 | das Fahrrad
 F Sie sucht [eine] Wohnung. | 她在找一套公寓。 | die Wohnung
@@ -363,8 +363,8 @@ T Was | willst | du heute | machen?
 E Er kann schon gut schreiben. | 他已经能写得很好了。
 E Am Abend will ich ein Buch lesen. | 晚上我想读书。
 E Kannst du mir helfen? | 你能帮我吗？
-C Ich möchte heute Pizza essen. | 我今天想吃比萨。
-C Wir können morgen zusammen lernen. | 我们明天可以一起学习。
+E Ich möchte heute Pizza essen. | 我今天想吃比萨。
+E Wir können morgen zusammen lernen. | 我们明天可以一起学习。
 F Ich kann gut [tanzen]. | 我很会跳舞。 | 原形放句末：跳舞
 F Paul will Fußball [spielen]. | 保罗想踢足球。 | 原形：玩、踢
 O kann / ich / schwimmen / gut | Ich kann gut schwimmen. | 我游泳游得很好。
@@ -413,8 +413,8 @@ T für | 为期 | für drei Monate
 E Ich arbeite seit drei Jahren hier. | 我在这里工作三年了。
 E Vor zwei Jahren war ich in China. | 两年前我在中国。
 E Ich lerne seit einem Monat Deutsch. | 我学德语一个月了。
-C Er ist seit Montag krank. | 他从周一开始生病。
-C Vor einer Woche hatte ich Urlaub. | 一周前我在休假。
+E Er ist seit Montag krank. | 他从周一开始生病。
+E Vor einer Woche hatte ich Urlaub. | 一周前我在休假。
 F Ich wohne [seit] zwei Jahren in Köln. | 我在科隆住了两年了。 | 自从
 F [Vor] einem Jahr war ich Student. | 一年前我是大学生。 | ……以前
 F Sie arbeitet [seit] Mai als Kellnerin. | 她从五月起当服务员。 | 自从
@@ -465,8 +465,8 @@ T Am Montag | gehe | ich zum Amt.
 E Zuerst nehme ich eine Nummer. | 我先取一个号。
 E Dann warte ich im Wartezimmer. | 然后我在等候室等着。
 E Heute habe ich keine Zeit. | 今天我没时间。
-C Danach bezahle ich an der Kasse. | 之后我在收银处付款。
-C Morgen fährt sie nach München. | 明天她去慕尼黑。
+E Danach bezahle ich an der Kasse. | 之后我在收银处付款。
+E Morgen fährt sie nach München. | 明天她去慕尼黑。
 O dann / ich / warte | Dann warte ich. | 然后我等着。
 O zuerst / sie / eine Nummer / zieht | Zuerst zieht sie eine Nummer. | 她先取一个号。
 O heute / Deutschkurs / ich / habe | Heute habe ich Deutschkurs. | 今天我有德语课。
@@ -491,8 +491,8 @@ T sein | Seien Sie! | Sei! | Seid!
 E Kommen Sie um elf Uhr. | 请您十一点来。
 E Trink viel Tee! | 多喝茶！
 E Nimm die Tabletten! | 吃药！
-C Bleiben Sie im Bett. | 请您卧床休息。
-C Ruf bitte den Arzt an! | 请给医生打电话！
+E Bleiben Sie im Bett. | 请您卧床休息。
+E Ruf bitte den Arzt an! | 请给医生打电话！
 F [Kommen] Sie bitte morgen. | 请您明天来。 | kommen，Sie 形式
 F [Trink] viel Wasser! | 多喝水！ | trinken，du 形式
 F [Nimm] die Salbe! | 用这个药膏！ | nehmen，du 形式
@@ -538,7 +538,7 @@ T 他们的（sie） | ihr Kopf | ihr Bein | ihre Hand
 E Jan ist krank. Sein Hals tut weh. | 扬病了。他的喉咙疼。
 E Anna hat Fieber. Ihr Kopf tut weh. | 安娜发烧了。她头疼。
 E Unser Sohn hat Husten. | 我们的儿子咳嗽。
-C Wo ist eure Praxis? | 你们的诊所在哪里？
+E Wo ist eure Praxis? | 你们的诊所在哪里？
 F Paul hat Schmerzen. [Sein] Bein tut weh. | 保罗疼，他的腿疼。 | er，das Bein
 F Lisa ist beim Arzt. [Ihr] Arm tut weh. | 莉萨在看医生，她的手臂疼。 | sie，der Arm
 F Lisa und Tom, ist das [euer] Auto? | 莉萨、汤姆，这是你们的车吗？ | ihr，das Auto
@@ -563,8 +563,8 @@ T zwischen | zwischen der Bank und dem Kiosk
 E Die Haltestelle ist neben der Post. | 车站在邮局旁边。
 E Das Café ist im Bahnhof. | 咖啡馆在火车站里。
 E Der Kiosk ist vor dem Museum. | 报亭在博物馆前面。
-C Das Fahrrad steht hinter dem Haus. | 自行车在房子后面。
-C Wir warten am Gleis 7. | 我们在7号站台等。
+E Das Fahrrad steht hinter dem Haus. | 自行车在房子后面。
+E Wir warten am Gleis 7. | 我们在7号站台等。
 F Die Apotheke ist neben [der] Bank. | 药店在银行旁边。 | die Bank
 F Der Parkplatz ist hinter [dem] Hotel. | 停车场在酒店后面。 | das Hotel
 F Wir treffen uns vor [dem] Bahnhof. | 我们在火车站前见。 | der Bahnhof
@@ -586,8 +586,8 @@ T mit | 交通工具 | mit dem Bus, mit der U-Bahn, mit dem Zug
 E Wie komme ich zum Bahnhof? | 我怎么去火车站？
 E Ich fahre mit der Straßenbahn zur Arbeit. | 我坐有轨电车去上班。
 E Morgen fährt Emma nach Köln. | 明天艾玛去科隆。
-C Ich gehe jetzt nach Hause. | 我现在回家。
-C Fahren Sie mit dem Bus Linie 4. | 请您坐4路公交车。
+E Ich gehe jetzt nach Hause. | 我现在回家。
+E Fahren Sie mit dem Bus Linie 4. | 请您坐4路公交车。
 F Wie komme ich [zum] Museum? | 我怎么去博物馆？ | zu + das Museum
 F Ich gehe [zur] Post. | 我去邮局。 | zu + die Post
 F Wir fahren [nach] Berlin. | 我们去柏林。 | 城市
@@ -611,8 +611,8 @@ T Kommen Sie morgen! | Könnten Sie morgen kommen?
 E Könnten Sie das bitte wiederholen? | 您能再说一遍吗？
 E Würden Sie mich bitte zurückrufen? | 您能给我回个电话吗？
 E Könntest du das Fenster aufmachen? | 你能开一下窗吗？
-C Könnten Sie mir bitte helfen? | 您能帮我一下吗？
-C Würden Sie bitte langsam sprechen? | 您能说慢一点吗？
+E Könnten Sie mir bitte helfen? | 您能帮我一下吗？
+E Würden Sie bitte langsam sprechen? | 您能说慢一点吗？
 F [Könnten] Sie mir bitte helfen? | 您能帮帮我吗？ | können，客气
 F [Würden] Sie bitte die Tür zumachen? | 您能把门关上吗？ | werden，客气
 F [Könntest] du mir das Buch geben? | 你能把书给我吗？ | du 形式
@@ -629,8 +629,8 @@ T 第四格 | mich | dich | ihn | sie | es | uns | euch | sie / Sie
 E Ich rufe Sie morgen zurück. | 我明天给您回电话。
 E Der Drucker? Ich bringe ihn morgen vorbei. | 打印机？我明天把它送过来。
 E Kannst du mich hören? | 你能听到我说话吗？
-C Ich verstehe dich nicht. | 我听不懂你说的。
-C Wir besuchen euch am Sonntag. | 我们星期天去看你们。
+E Ich verstehe dich nicht. | 我听不懂你说的。
+E Wir besuchen euch am Sonntag. | 我们星期天去看你们。
 F Der Techniker repariert den Drucker. Er repariert [ihn]. | 技术员修打印机。他修它。 | der Drucker → er
 F Ich rufe [dich] morgen an. | 我明天给你打电话。 | du
 F Besuchst du [uns]? | 你来看我们吗？ | wir
@@ -656,8 +656,8 @@ T viel | mehr | am meisten
 E Die grüne Jacke ist günstiger. | 绿色的夹克更便宜。
 E Der Mantel ist teurer als die Jacke. | 大衣比夹克贵。
 E Am liebsten trage ich Jeans. | 我最喜欢穿牛仔裤。
-C Welches Kleid gefällt dir besser? | 你更喜欢哪条连衣裙？
-C Das blaue Hemd steht dir am besten. | 那件蓝衬衫最适合你。
+E Welches Kleid gefällt dir besser? | 你更喜欢哪条连衣裙？
+E Das blaue Hemd steht dir am besten. | 那件蓝衬衫最适合你。
 F Die Hose ist [billiger] als der Rock. | 裤子比裙子便宜。 | billig，比较级
 F Mein Bruder ist [älter] als ich. | 我哥哥比我大。 | alt，比较级
 F Das Hemd gefällt mir [besser]. | 我更喜欢这件衬衫。 | gut，比较级
@@ -677,8 +677,8 @@ T 第四格 | welchen / diesen | welches / dieses | welche / diese | welche / di
 E Welche Jacke gefällt dir? – Diese hier. | 你喜欢哪件夹克？——这件。
 E Welchen Rock nimmst du? | 你要哪条裙子？
 E Dieses Kleid ist sehr schön. | 这条连衣裙很漂亮。
-C Welche Größe haben Sie? | 您穿多大码？
-C Dieser Mantel ist zu teuer. | 这件大衣太贵了。
+E Welche Größe haben Sie? | 您穿多大码？
+E Dieser Mantel ist zu teuer. | 这件大衣太贵了。
 F [Welche] Farbe gefällt dir? | 你喜欢哪种颜色？ | die Farbe
 F [Welcher] Pullover ist billiger? | 哪件毛衣更便宜？ | der Pullover，第一格
 F [Welches] Hemd nimmst du? | 你要哪件衬衫？ | das Hemd
@@ -697,8 +697,8 @@ T 第三格 | mir | dir | ihm | ihr | ihm | uns | euch | ihnen / Ihnen
 E Die Jacke gefällt mir. | 我喜欢这件夹克。
 E Die Hose passt ihm nicht. | 这条裤子他穿不合身。
 E Das Kleid steht dir gut. | 这条连衣裙很适合你。
-C Gehört der Koffer Ihnen? | 这个行李箱是您的吗？
-C Kannst du mir helfen? | 你能帮我吗？
+E Gehört der Koffer Ihnen? | 这个行李箱是您的吗？
+E Kannst du mir helfen? | 你能帮我吗？
 F Die Schuhe gefallen [mir]. | 我喜欢这双鞋。 | ich
 F Die Farbe steht [dir] gut. | 这个颜色很适合你。 | du
 F Der Rock passt [ihr] nicht. | 这条裙子她穿不合身。 | sie（她）
@@ -725,8 +725,8 @@ T einkaufen | haben | eingekauft
 E Gestern habe ich Geburtstag gefeiert. | 昨天我庆祝了生日。
 E Wir haben im Garten gegrillt. | 我们在花园里烧烤了。
 E Am Wochenende bin ich nach Hamburg gefahren. | 周末我去了汉堡。
-C Was hast du gestern gemacht? | 你昨天做了什么？
-C Lea ist um acht Uhr gekommen. | 莉娅八点来的。
+E Was hast du gestern gemacht? | 你昨天做了什么？
+E Lea ist um acht Uhr gekommen. | 莉娅八点来的。
 F Ich [habe] Kuchen gebacken. | 我烤了蛋糕。 | 助动词
 F Wir [sind] ins Kino gegangen. | 我们去看电影了。 | 助动词，gehen
 F Was hast du gestern [gemacht]? | 你昨天做了什么？ | machen
@@ -751,8 +751,8 @@ T 20 | der zwanzigste | am zwanzigsten
 E Heute ist der erste Mai. | 今天是五月一日。
 E Am zwölften Mai habe ich Geburtstag. | 我五月十二日过生日。
 E Die Party ist am dritten Juni. | 聚会在六月三日。
-C Wann hast du Geburtstag? | 你什么时候过生日？
-C Am dritten Oktober ist ein Feiertag. | 十月三日是节日。
+E Wann hast du Geburtstag? | 你什么时候过生日？
+E Am dritten Oktober ist ein Feiertag. | 十月三日是节日。
 F Heute ist der [erste] April. | 今天是四月一日。 | 1
 F Ich habe am [zweiten] Mai Geburtstag. | 我五月二日过生日。 | 2
 F Die Hochzeit ist am [dritten] Juli. | 婚礼在七月三日。 | 3

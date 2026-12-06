@@ -463,16 +463,49 @@
      ],
      "exercises": [
       {
-       "type": "copy",
-       "de": "Woher kommen Sie?",
-       "cn": "您来自哪里？",
+       "type": "fill",
+       "segs": [
+        {
+         "a": "Woher"
+        },
+        {
+         "s": " kommen Sie? – Ich komme aus Deutschland."
+        }
+       ],
+       "de": "Woher kommen Sie? – Ich komme aus Deutschland.",
+       "cn": "您来自哪里？——我来自德国。",
+       "hint": "从哪里",
        "id": "a1-02-1"
       },
       {
-       "type": "copy",
-       "de": "Wie ist Ihr Name?",
-       "cn": "您叫什么名字？",
+       "type": "fill",
+       "segs": [
+        {
+         "a": "Woher"
+        },
+        {
+         "s": " kommt Mei? – Sie kommt aus China."
+        }
+       ],
+       "de": "Woher kommt Mei? – Sie kommt aus China.",
+       "cn": "梅来自哪里？——她来自中国。",
+       "hint": "从哪里",
        "id": "a1-02-2"
+      },
+      {
+       "type": "fill",
+       "segs": [
+        {
+         "a": "Wie"
+        },
+        {
+         "s": " ist Ihr Name? – Mein Name ist Lin."
+        }
+       ],
+       "de": "Wie ist Ihr Name? – Mein Name ist Lin.",
+       "cn": "您叫什么名字？——我叫林。",
+       "hint": "怎么/叫什么",
+       "id": "a1-02-3"
       },
       {
        "type": "fill",
@@ -487,7 +520,7 @@
        "de": "Woher kommst du? – Aus China.",
        "cn": "你从哪里来？——从中国。",
        "hint": "从哪里",
-       "id": "a1-02-3"
+       "id": "a1-02-4"
       },
       {
        "type": "fill",
@@ -502,7 +535,7 @@
        "de": "Wo wohnt Anna? – In Berlin.",
        "cn": "安娜住在哪里？——在柏林。",
        "hint": "在哪里",
-       "id": "a1-02-4"
+       "id": "a1-02-5"
       },
       {
        "type": "fill",
@@ -517,7 +550,7 @@
        "de": "Wer ist das? – Das ist Paul.",
        "cn": "这是谁？——这是保罗。",
        "hint": "谁",
-       "id": "a1-02-5"
+       "id": "a1-02-6"
       },
       {
        "type": "fill",
@@ -532,7 +565,7 @@
        "de": "Wie heißen Sie? – Lin.",
        "cn": "您叫什么？——林。",
        "hint": "怎么/叫什么",
-       "id": "a1-02-6"
+       "id": "a1-02-7"
       },
       {
        "type": "fill",
@@ -547,7 +580,7 @@
        "de": "Was machst du? – Ich lerne.",
        "cn": "你在做什么？——我在学习。",
        "hint": "什么",
-       "id": "a1-02-7"
+       "id": "a1-02-8"
       },
       {
        "type": "order",
@@ -561,7 +594,7 @@
        ],
        "de": "Woher kommen Sie?",
        "cn": "您来自哪里？",
-       "id": "a1-02-8"
+       "id": "a1-02-9"
       },
       {
        "type": "order",
@@ -575,7 +608,7 @@
        ],
        "de": "Wo wohnst du?",
        "cn": "你住在哪里？",
-       "id": "a1-02-9"
+       "id": "a1-02-10"
       },
       {
        "type": "order",
@@ -589,7 +622,7 @@
        ],
        "de": "Wie heißt er?",
        "cn": "他叫什么？",
-       "id": "a1-02-10"
+       "id": "a1-02-11"
       },
       {
        "type": "trans",
@@ -598,7 +631,7 @@
         "Wo wohnst du?"
        ],
        "de": "Wo wohnst du?",
-       "id": "a1-02-11"
+       "id": "a1-02-12"
       },
       {
        "type": "trans",
@@ -607,7 +640,7 @@
         "Wer ist das?"
        ],
        "de": "Wer ist das?",
-       "id": "a1-02-12"
+       "id": "a1-02-13"
       }
      ]
     }
@@ -1007,21 +1040,17 @@
       {
        "de": "Wie ist Ihre Telefonnummer?",
        "cn": "您的电话号码是多少？"
+      },
+      {
+       "de": "Meine Großeltern wohnen in München.",
+       "cn": "我的祖父母住在慕尼黑。"
+      },
+      {
+       "de": "Ist das dein Sohn?",
+       "cn": "这是你儿子吗？"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Meine Großeltern wohnen in München.",
-       "cn": "我的祖父母住在慕尼黑。",
-       "id": "a1-04-1"
-      },
-      {
-       "type": "copy",
-       "de": "Ist das dein Sohn?",
-       "cn": "这是你儿子吗？",
-       "id": "a1-04-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -1038,7 +1067,7 @@
        "de": "Das ist mein Vater.",
        "cn": "这是我爸爸。",
        "hint": "我的",
-       "id": "a1-04-3"
+       "id": "a1-04-1"
       },
       {
        "type": "fill",
@@ -1056,7 +1085,7 @@
        "de": "Das ist meine Mutter.",
        "cn": "这是我妈妈。",
        "hint": "我的",
-       "id": "a1-04-4"
+       "id": "a1-04-2"
       },
       {
        "type": "fill",
@@ -1074,7 +1103,7 @@
        "de": "Wo wohnen deine Eltern?",
        "cn": "你父母住在哪里？",
        "hint": "你的",
-       "id": "a1-04-5"
+       "id": "a1-04-3"
       },
       {
        "type": "fill",
@@ -1092,7 +1121,7 @@
        "de": "Wie heißt dein Bruder?",
        "cn": "你哥哥叫什么？",
        "hint": "你的",
-       "id": "a1-04-6"
+       "id": "a1-04-4"
       },
       {
        "type": "fill",
@@ -1110,7 +1139,7 @@
        "de": "Wie ist Ihr Name?",
        "cn": "您叫什么名字？",
        "hint": "您的",
-       "id": "a1-04-7"
+       "id": "a1-04-5"
       },
       {
        "type": "fill",
@@ -1128,7 +1157,7 @@
        "de": "Ist das Ihre Tochter?",
        "cn": "这是您的女儿吗？",
        "hint": "您的",
-       "id": "a1-04-8"
+       "id": "a1-04-6"
       },
       {
        "type": "fill",
@@ -1143,7 +1172,7 @@
        "de": "Meine Kinder sind 5 und 8.",
        "cn": "我的孩子们5岁和8岁。",
        "hint": "我的",
-       "id": "a1-04-9"
+       "id": "a1-04-7"
       },
       {
        "type": "order",
@@ -1158,7 +1187,7 @@
        ],
        "de": "Das ist meine Familie.",
        "cn": "这是我的家人。",
-       "id": "a1-04-10"
+       "id": "a1-04-8"
       },
       {
        "type": "trans",
@@ -1167,7 +1196,7 @@
         "Meine Mutter heißt Sara."
        ],
        "de": "Meine Mutter heißt Sara.",
-       "id": "a1-04-11"
+       "id": "a1-04-9"
       },
       {
        "type": "trans",
@@ -1176,7 +1205,7 @@
         "Wie alt ist dein Vater?"
        ],
        "de": "Wie alt ist dein Vater?",
-       "id": "a1-04-12"
+       "id": "a1-04-10"
       }
      ]
     }
@@ -1255,21 +1284,17 @@
       {
        "de": "Das ist kein Käse, das ist Butter.",
        "cn": "这不是奶酪，这是黄油。"
+      },
+      {
+       "de": "Wo finde ich die Milch?",
+       "cn": "牛奶在哪里？"
+      },
+      {
+       "de": "Die Bananen sind heute billig.",
+       "cn": "香蕉今天便宜。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Wo finde ich die Milch?",
-       "cn": "牛奶在哪里？",
-       "id": "a1-05-1"
-      },
-      {
-       "type": "copy",
-       "de": "Die Bananen sind heute billig.",
-       "cn": "香蕉今天便宜。",
-       "id": "a1-05-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -1286,7 +1311,7 @@
        "de": "Das ist ein Ei.",
        "cn": "这是一个鸡蛋。",
        "hint": "不定冠词，das Ei",
-       "id": "a1-05-3"
+       "id": "a1-05-1"
       },
       {
        "type": "fill",
@@ -1304,7 +1329,7 @@
        "de": "Das ist eine Tomate.",
        "cn": "这是一个西红柿。",
        "hint": "不定冠词，die Tomate",
-       "id": "a1-05-4"
+       "id": "a1-05-2"
       },
       {
        "type": "fill",
@@ -1319,7 +1344,7 @@
        "de": "Die Milch ist frisch.",
        "cn": "牛奶很新鲜。",
        "hint": "定冠词",
-       "id": "a1-05-5"
+       "id": "a1-05-3"
       },
       {
        "type": "fill",
@@ -1334,7 +1359,7 @@
        "de": "Der Kuchen schmeckt gut.",
        "cn": "这个蛋糕很好吃。",
        "hint": "定冠词",
-       "id": "a1-05-6"
+       "id": "a1-05-4"
       },
       {
        "type": "fill",
@@ -1349,7 +1374,7 @@
        "de": "Das Brot ist teuer.",
        "cn": "面包很贵。",
        "hint": "定冠词",
-       "id": "a1-05-7"
+       "id": "a1-05-5"
       },
       {
        "type": "fill",
@@ -1367,7 +1392,7 @@
        "de": "Das ist kein Apfel.",
        "cn": "这不是苹果。",
        "hint": "否定冠词，der Apfel",
-       "id": "a1-05-8"
+       "id": "a1-05-6"
       },
       {
        "type": "fill",
@@ -1385,7 +1410,7 @@
        "de": "Wir haben keine Eier.",
        "cn": "我们没有鸡蛋。",
        "hint": "否定冠词，复数",
-       "id": "a1-05-9"
+       "id": "a1-05-7"
       },
       {
        "type": "order",
@@ -1400,7 +1425,7 @@
        ],
        "de": "Was kostet die Butter?",
        "cn": "黄油多少钱？",
-       "id": "a1-05-10"
+       "id": "a1-05-8"
       },
       {
        "type": "trans",
@@ -1409,7 +1434,7 @@
         "Das ist eine Banane."
        ],
        "de": "Das ist eine Banane.",
-       "id": "a1-05-11"
+       "id": "a1-05-9"
       },
       {
        "type": "trans",
@@ -1418,7 +1443,7 @@
         "Wir brauchen Milch."
        ],
        "de": "Wir brauchen Milch.",
-       "id": "a1-05-12"
+       "id": "a1-05-10"
       }
      ]
     },
@@ -1493,21 +1518,17 @@
       {
        "de": "Wir brauchen drei Eier.",
        "cn": "我们需要三个鸡蛋。"
+      },
+      {
+       "de": "Ich habe zwei Kinder.",
+       "cn": "我有两个孩子。"
+      },
+      {
+       "de": "Die Bananen kosten einen Euro.",
+       "cn": "香蕉一欧元。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Ich habe zwei Kinder.",
-       "cn": "我有两个孩子。",
-       "id": "a1-06-1"
-      },
-      {
-       "type": "copy",
-       "de": "Die Bananen kosten einen Euro.",
-       "cn": "香蕉一欧元。",
-       "id": "a1-06-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -1521,7 +1542,7 @@
        "de": "eine Banane – drei Bananen",
        "cn": "一根香蕉——三根香蕉",
        "hint": "复数 -n",
-       "id": "a1-06-3"
+       "id": "a1-06-1"
       },
       {
        "type": "fill",
@@ -1536,7 +1557,7 @@
        "de": "ein Ei – zehn Eier",
        "cn": "一个鸡蛋——十个鸡蛋",
        "hint": "复数 -er",
-       "id": "a1-06-4"
+       "id": "a1-06-2"
       },
       {
        "type": "fill",
@@ -1551,7 +1572,7 @@
        "de": "ein Apfel – zwei Äpfel",
        "cn": "一个苹果——两个苹果",
        "hint": "复数加变音",
-       "id": "a1-06-5"
+       "id": "a1-06-3"
       },
       {
        "type": "fill",
@@ -1566,7 +1587,7 @@
        "de": "eine Tomate – vier Tomaten",
        "cn": "一个西红柿——四个西红柿",
        "hint": "复数 -n",
-       "id": "a1-06-6"
+       "id": "a1-06-4"
       },
       {
        "type": "fill",
@@ -1581,7 +1602,7 @@
        "de": "ein Kind – zwei Kinder",
        "cn": "一个孩子——两个孩子",
        "hint": "复数 -er",
-       "id": "a1-06-7"
+       "id": "a1-06-5"
       },
       {
        "type": "fill",
@@ -1596,7 +1617,7 @@
        "de": "ein Foto – viele Fotos",
        "cn": "一张照片——很多照片",
        "hint": "复数 -s",
-       "id": "a1-06-8"
+       "id": "a1-06-6"
       },
       {
        "type": "fill",
@@ -1611,7 +1632,7 @@
        "de": "eine Flasche – sechs Flaschen",
        "cn": "一瓶——六瓶",
        "hint": "复数 -n",
-       "id": "a1-06-9"
+       "id": "a1-06-7"
       },
       {
        "type": "order",
@@ -1626,7 +1647,7 @@
        ],
        "de": "Ich kaufe drei Äpfel.",
        "cn": "我买三个苹果。",
-       "id": "a1-06-10"
+       "id": "a1-06-8"
       },
       {
        "type": "trans",
@@ -1635,7 +1656,7 @@
         "Ich brauche zwei Tomaten."
        ],
        "de": "Ich brauche zwei Tomaten.",
-       "id": "a1-06-11"
+       "id": "a1-06-9"
       }
      ]
     }
@@ -1707,21 +1728,17 @@
       {
        "de": "Das Sofa ist neu. Es ist bequem.",
        "cn": "沙发是新的，它很舒服。"
+      },
+      {
+       "de": "Die Lampe ist schön. Sie ist modern.",
+       "cn": "这盏灯很漂亮，它很现代。"
+      },
+      {
+       "de": "Der Schrank ist alt, aber er ist praktisch.",
+       "cn": "柜子很旧，但很实用。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Die Lampe ist schön. Sie ist modern.",
-       "cn": "这盏灯很漂亮，它很现代。",
-       "id": "a1-07-1"
-      },
-      {
-       "type": "copy",
-       "de": "Der Schrank ist alt, aber er ist praktisch.",
-       "cn": "柜子很旧，但很实用。",
-       "id": "a1-07-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -1738,7 +1755,7 @@
        "de": "Der Tisch ist neu. Er ist schön.",
        "cn": "桌子是新的，它很漂亮。",
        "hint": "der Tisch",
-       "id": "a1-07-3"
+       "id": "a1-07-1"
       },
       {
        "type": "fill",
@@ -1756,7 +1773,7 @@
        "de": "Das Bett ist groß. Es kostet 300 Euro.",
        "cn": "床很大，它300欧元。",
        "hint": "das Bett",
-       "id": "a1-07-4"
+       "id": "a1-07-2"
       },
       {
        "type": "fill",
@@ -1774,7 +1791,7 @@
        "de": "Die Küche ist klein. Sie ist aber hell.",
        "cn": "厨房很小，不过很明亮。",
        "hint": "die Küche",
-       "id": "a1-07-5"
+       "id": "a1-07-3"
       },
       {
        "type": "fill",
@@ -1792,7 +1809,7 @@
        "de": "Die Stühle sind alt. Sie sind billig.",
        "cn": "椅子是旧的，它们很便宜。",
        "hint": "复数",
-       "id": "a1-07-6"
+       "id": "a1-07-4"
       },
       {
        "type": "fill",
@@ -1810,7 +1827,7 @@
        "de": "Wie ist das Zimmer? – Es ist hell.",
        "cn": "房间怎么样？——很明亮。",
        "hint": "das Zimmer",
-       "id": "a1-07-7"
+       "id": "a1-07-5"
       },
       {
        "type": "fill",
@@ -1828,7 +1845,7 @@
        "de": "Wo ist der Kühlschrank? – Er ist in der Küche.",
        "cn": "冰箱在哪里？——在厨房。",
        "hint": "der Kühlschrank",
-       "id": "a1-07-8"
+       "id": "a1-07-6"
       },
       {
        "type": "order",
@@ -1843,7 +1860,7 @@
        ],
        "de": "Sie ist sehr groß.",
        "cn": "它非常大。",
-       "id": "a1-07-9"
+       "id": "a1-07-7"
       },
       {
        "type": "trans",
@@ -1852,7 +1869,7 @@
         "Wie ist die Wohnung? Sie ist schön."
        ],
        "de": "Wie ist die Wohnung? Sie ist schön.",
-       "id": "a1-07-10"
+       "id": "a1-07-8"
       }
      ]
     },
@@ -1922,21 +1939,17 @@
       {
        "de": "Die Miete ist nicht hoch.",
        "cn": "房租不高。"
+      },
+      {
+       "de": "Das Zimmer ist nicht groß.",
+       "cn": "房间不大。"
+      },
+      {
+       "de": "Wir haben keine Waschmaschine.",
+       "cn": "我们没有洗衣机。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Das Zimmer ist nicht groß.",
-       "cn": "房间不大。",
-       "id": "a1-08-1"
-      },
-      {
-       "type": "copy",
-       "de": "Wir haben keine Waschmaschine.",
-       "cn": "我们没有洗衣机。",
-       "id": "a1-08-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -1953,7 +1966,7 @@
        "de": "Das ist kein Tisch.",
        "cn": "这不是桌子。",
        "hint": "der Tisch",
-       "id": "a1-08-3"
+       "id": "a1-08-1"
       },
       {
        "type": "fill",
@@ -1971,7 +1984,7 @@
        "de": "Das ist keine Lampe.",
        "cn": "这不是灯。",
        "hint": "die Lampe",
-       "id": "a1-08-4"
+       "id": "a1-08-2"
       },
       {
        "type": "fill",
@@ -1989,7 +2002,7 @@
        "de": "Die Küche ist nicht modern.",
        "cn": "厨房不现代。",
        "hint": "否定形容词",
-       "id": "a1-08-5"
+       "id": "a1-08-3"
       },
       {
        "type": "fill",
@@ -2007,7 +2020,7 @@
        "de": "Ich habe keine Zeit.",
        "cn": "我没时间。",
        "hint": "无冠词名词",
-       "id": "a1-08-6"
+       "id": "a1-08-4"
       },
       {
        "type": "fill",
@@ -2025,7 +2038,7 @@
        "de": "Tom wohnt nicht in Berlin.",
        "cn": "汤姆不住在柏林。",
        "hint": "否定地点",
-       "id": "a1-08-7"
+       "id": "a1-08-5"
       },
       {
        "type": "fill",
@@ -2043,7 +2056,7 @@
        "de": "Das ist kein Bad.",
        "cn": "这不是浴室。",
        "hint": "das Bad",
-       "id": "a1-08-8"
+       "id": "a1-08-6"
       },
       {
        "type": "fill",
@@ -2061,7 +2074,7 @@
        "de": "Das Sofa ist nicht bequem.",
        "cn": "沙发不舒服。",
        "hint": "否定形容词",
-       "id": "a1-08-9"
+       "id": "a1-08-7"
       },
       {
        "type": "order",
@@ -2077,7 +2090,7 @@
        ],
        "de": "Die Wohnung ist nicht teuer.",
        "cn": "公寓不贵。",
-       "id": "a1-08-10"
+       "id": "a1-08-8"
       },
       {
        "type": "trans",
@@ -2087,7 +2100,7 @@
         "Das ist nicht die Küche."
        ],
        "de": "Das ist keine Küche.",
-       "id": "a1-08-11"
+       "id": "a1-08-9"
       }
      ]
     }
@@ -2163,21 +2176,17 @@
       {
        "de": "Ich rufe dich morgen an.",
        "cn": "我明天给你打电话。"
+      },
+      {
+       "de": "Am Nachmittag holt sie ihren Sohn ab.",
+       "cn": "下午她去接儿子。"
+      },
+      {
+       "de": "Am Abend räumt er die Wohnung auf.",
+       "cn": "晚上他收拾房子。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Am Nachmittag holt sie ihren Sohn ab.",
-       "cn": "下午她去接儿子。",
-       "id": "a1-09-1"
-      },
-      {
-       "type": "copy",
-       "de": "Am Abend räumt er die Wohnung auf.",
-       "cn": "晚上他收拾房子。",
-       "id": "a1-09-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -2200,7 +2209,7 @@
        "de": "Ich stehe um sechs Uhr auf.",
        "cn": "我六点起床。",
        "hint": "aufstehen",
-       "id": "a1-09-3"
+       "id": "a1-09-1"
       },
       {
        "type": "fill",
@@ -2224,7 +2233,7 @@
        "de": "Wir kaufen im Supermarkt ein.",
        "cn": "我们在超市买东西。",
        "hint": "einkaufen",
-       "id": "a1-09-4"
+       "id": "a1-09-2"
       },
       {
        "type": "fill",
@@ -2248,7 +2257,7 @@
        "de": "Er holt die Kinder ab.",
        "cn": "他去接孩子。",
        "hint": "abholen",
-       "id": "a1-09-5"
+       "id": "a1-09-3"
       },
       {
        "type": "fill",
@@ -2272,7 +2281,7 @@
        "de": "Wann räumst du dein Zimmer auf?",
        "cn": "你什么时候收拾房间？",
        "hint": "aufräumen",
-       "id": "a1-09-6"
+       "id": "a1-09-4"
       },
       {
        "type": "fill",
@@ -2296,7 +2305,7 @@
        "de": "Sie ruft ihre Mutter an.",
        "cn": "她给妈妈打电话。",
        "hint": "anrufen",
-       "id": "a1-09-7"
+       "id": "a1-09-5"
       },
       {
        "type": "fill",
@@ -2320,7 +2329,7 @@
        "de": "Der Kurs fängt um neun Uhr an.",
        "cn": "课程九点开始。",
        "hint": "anfangen（a→ä）",
-       "id": "a1-09-8"
+       "id": "a1-09-6"
       },
       {
        "type": "order",
@@ -2335,7 +2344,7 @@
        ],
        "de": "Ich stehe um sieben auf.",
        "cn": "我七点起床。",
-       "id": "a1-09-9"
+       "id": "a1-09-7"
       },
       {
        "type": "order",
@@ -2351,7 +2360,7 @@
        ],
        "de": "Lena kauft am Samstag ein.",
        "cn": "莱娜星期六去买东西。",
-       "id": "a1-09-10"
+       "id": "a1-09-8"
       },
       {
        "type": "trans",
@@ -2360,7 +2369,7 @@
         "Ich stehe um halb sieben auf."
        ],
        "de": "Ich stehe um halb sieben auf.",
-       "id": "a1-09-11"
+       "id": "a1-09-9"
       }
      ]
     },
@@ -2421,21 +2430,17 @@
       {
        "de": "Der Film beginnt um acht Uhr.",
        "cn": "电影八点开始。"
+      },
+      {
+       "de": "Am Abend kocht Lena.",
+       "cn": "晚上莱娜做饭。"
+      },
+      {
+       "de": "Der Kurs ist von Montag bis Freitag.",
+       "cn": "课程从周一到周五。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Am Abend kocht Lena.",
-       "cn": "晚上莱娜做饭。",
-       "id": "a1-10-1"
-      },
-      {
-       "type": "copy",
-       "de": "Der Kurs ist von Montag bis Freitag.",
-       "cn": "课程从周一到周五。",
-       "id": "a1-10-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -2452,7 +2457,7 @@
        "de": "Ich stehe um sieben Uhr auf.",
        "cn": "我七点起床。",
        "hint": "钟点",
-       "id": "a1-10-3"
+       "id": "a1-10-1"
       },
       {
        "type": "fill",
@@ -2467,7 +2472,7 @@
        "de": "Am Montag habe ich frei.",
        "cn": "周一我休息。",
        "hint": "星期几",
-       "id": "a1-10-4"
+       "id": "a1-10-2"
       },
       {
        "type": "fill",
@@ -2485,7 +2490,7 @@
        "de": "Wir essen am Abend zusammen.",
        "cn": "我们晚上一起吃饭。",
        "hint": "一天中的时段",
-       "id": "a1-10-5"
+       "id": "a1-10-3"
       },
       {
        "type": "fill",
@@ -2509,7 +2514,7 @@
        "de": "Die Praxis ist von acht bis zwölf Uhr offen.",
        "cn": "诊所八点到十二点开门。",
        "hint": "从……到……",
-       "id": "a1-10-6"
+       "id": "a1-10-4"
       },
       {
        "type": "fill",
@@ -2524,7 +2529,7 @@
        "de": "In der Nacht schlafe ich.",
        "cn": "夜里我睡觉。",
        "hint": "夜里",
-       "id": "a1-10-7"
+       "id": "a1-10-5"
       },
       {
        "type": "fill",
@@ -2542,7 +2547,7 @@
        "de": "Wir treffen uns um halb drei.",
        "cn": "我们两点半见。",
        "hint": "钟点",
-       "id": "a1-10-8"
+       "id": "a1-10-6"
       },
       {
        "type": "order",
@@ -2558,7 +2563,7 @@
        ],
        "de": "Der Kurs beginnt um neun Uhr.",
        "cn": "课程九点开始。",
-       "id": "a1-10-9"
+       "id": "a1-10-7"
       },
       {
        "type": "trans",
@@ -2567,7 +2572,7 @@
         "Am Samstag kaufe ich ein."
        ],
        "de": "Am Samstag kaufe ich ein.",
-       "id": "a1-10-10"
+       "id": "a1-10-8"
       }
      ]
     }
@@ -2635,21 +2640,17 @@
       {
        "de": "Wir machen einen Ausflug.",
        "cn": "我们去郊游。"
+      },
+      {
+       "de": "Hast du einen Stift?",
+       "cn": "你有笔吗？"
+      },
+      {
+       "de": "Er braucht einen Regenschirm.",
+       "cn": "他需要一把雨伞。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Hast du einen Stift?",
-       "cn": "你有笔吗？",
-       "id": "a1-11-1"
-      },
-      {
-       "type": "copy",
-       "de": "Er braucht einen Regenschirm.",
-       "cn": "他需要一把雨伞。",
-       "id": "a1-11-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -2666,7 +2667,7 @@
        "de": "Ich habe einen Bruder.",
        "cn": "我有一个哥哥。",
        "hint": "der Bruder",
-       "id": "a1-11-3"
+       "id": "a1-11-1"
       },
       {
        "type": "fill",
@@ -2684,7 +2685,7 @@
        "de": "Wir kaufen ein Fahrrad.",
        "cn": "我们买一辆自行车。",
        "hint": "das Fahrrad",
-       "id": "a1-11-4"
+       "id": "a1-11-2"
       },
       {
        "type": "fill",
@@ -2702,7 +2703,7 @@
        "de": "Sie sucht eine Wohnung.",
        "cn": "她在找一套公寓。",
        "hint": "die Wohnung",
-       "id": "a1-11-5"
+       "id": "a1-11-3"
       },
       {
        "type": "fill",
@@ -2720,7 +2721,7 @@
        "de": "Ich trinke den Kaffee ohne Zucker.",
        "cn": "我喝咖啡不加糖。",
        "hint": "der Kaffee",
-       "id": "a1-11-6"
+       "id": "a1-11-4"
       },
       {
        "type": "fill",
@@ -2738,7 +2739,7 @@
        "de": "Hast du keinen Hunger?",
        "cn": "你不饿吗？",
        "hint": "der Hunger，否定",
-       "id": "a1-11-7"
+       "id": "a1-11-5"
       },
       {
        "type": "fill",
@@ -2756,7 +2757,7 @@
        "de": "Er sieht den Film am Abend.",
        "cn": "他晚上看这部电影。",
        "hint": "der Film",
-       "id": "a1-11-8"
+       "id": "a1-11-6"
       },
       {
        "type": "order",
@@ -2771,7 +2772,7 @@
        ],
        "de": "Ich möchte einen Salat.",
        "cn": "我想要一份沙拉。",
-       "id": "a1-11-9"
+       "id": "a1-11-7"
       },
       {
        "type": "trans",
@@ -2780,7 +2781,7 @@
         "Ich brauche einen Tisch."
        ],
        "de": "Ich brauche einen Tisch.",
-       "id": "a1-11-10"
+       "id": "a1-11-8"
       }
      ]
     },
@@ -3493,21 +3494,17 @@
       {
        "de": "Kannst du mir helfen?",
        "cn": "你能帮我吗？"
+      },
+      {
+       "de": "Ich möchte heute Pizza essen.",
+       "cn": "我今天想吃比萨。"
+      },
+      {
+       "de": "Wir können morgen zusammen lernen.",
+       "cn": "我们明天可以一起学习。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Ich möchte heute Pizza essen.",
-       "cn": "我今天想吃比萨。",
-       "id": "a1-14-1"
-      },
-      {
-       "type": "copy",
-       "de": "Wir können morgen zusammen lernen.",
-       "cn": "我们明天可以一起学习。",
-       "id": "a1-14-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -3524,7 +3521,7 @@
        "de": "Ich kann gut tanzen.",
        "cn": "我很会跳舞。",
        "hint": "原形放句末：跳舞",
-       "id": "a1-14-3"
+       "id": "a1-14-1"
       },
       {
        "type": "fill",
@@ -3542,7 +3539,7 @@
        "de": "Paul will Fußball spielen.",
        "cn": "保罗想踢足球。",
        "hint": "原形：玩、踢",
-       "id": "a1-14-4"
+       "id": "a1-14-2"
       },
       {
        "type": "order",
@@ -3557,7 +3554,7 @@
        ],
        "de": "Ich kann gut schwimmen.",
        "cn": "我游泳游得很好。",
-       "id": "a1-14-5"
+       "id": "a1-14-3"
       },
       {
        "type": "order",
@@ -3572,7 +3569,7 @@
        ],
        "de": "Sie möchte einen Kuchen backen.",
        "cn": "她想烤个蛋糕。",
-       "id": "a1-14-6"
+       "id": "a1-14-4"
       },
       {
        "type": "order",
@@ -3587,7 +3584,7 @@
        ],
        "de": "Kannst du Gitarre spielen?",
        "cn": "你会弹吉他吗？",
-       "id": "a1-14-7"
+       "id": "a1-14-5"
       },
       {
        "type": "order",
@@ -3603,7 +3600,7 @@
        ],
        "de": "Am Sonntag wollen wir Rad fahren.",
        "cn": "星期天我们想骑车。",
-       "id": "a1-14-8"
+       "id": "a1-14-6"
       },
       {
        "type": "trans",
@@ -3612,7 +3609,7 @@
         "Ich möchte einen Tee trinken."
        ],
        "de": "Ich möchte einen Tee trinken.",
-       "id": "a1-14-9"
+       "id": "a1-14-7"
       },
       {
        "type": "trans",
@@ -3621,7 +3618,7 @@
         "Kannst du kochen?"
        ],
        "de": "Kannst du kochen?",
-       "id": "a1-14-10"
+       "id": "a1-14-8"
       }
      ]
     }
@@ -3979,21 +3976,17 @@
       {
        "de": "Ich lerne seit einem Monat Deutsch.",
        "cn": "我学德语一个月了。"
+      },
+      {
+       "de": "Er ist seit Montag krank.",
+       "cn": "他从周一开始生病。"
+      },
+      {
+       "de": "Vor einer Woche hatte ich Urlaub.",
+       "cn": "一周前我在休假。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Er ist seit Montag krank.",
-       "cn": "他从周一开始生病。",
-       "id": "a1-16-1"
-      },
-      {
-       "type": "copy",
-       "de": "Vor einer Woche hatte ich Urlaub.",
-       "cn": "一周前我在休假。",
-       "id": "a1-16-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -4010,7 +4003,7 @@
        "de": "Ich wohne seit zwei Jahren in Köln.",
        "cn": "我在科隆住了两年了。",
        "hint": "自从",
-       "id": "a1-16-3"
+       "id": "a1-16-1"
       },
       {
        "type": "fill",
@@ -4025,7 +4018,7 @@
        "de": "Vor einem Jahr war ich Student.",
        "cn": "一年前我是大学生。",
        "hint": "……以前",
-       "id": "a1-16-4"
+       "id": "a1-16-2"
       },
       {
        "type": "fill",
@@ -4043,7 +4036,7 @@
        "de": "Sie arbeitet seit Mai als Kellnerin.",
        "cn": "她从五月起当服务员。",
        "hint": "自从",
-       "id": "a1-16-5"
+       "id": "a1-16-3"
       },
       {
        "type": "fill",
@@ -4061,7 +4054,7 @@
        "de": "Wir waren vor drei Tagen in Bonn.",
        "cn": "我们三天前在波恩。",
        "hint": "……以前",
-       "id": "a1-16-6"
+       "id": "a1-16-4"
       },
       {
        "type": "fill",
@@ -4079,7 +4072,7 @@
        "de": "Ich lerne seit drei Jahren Deutsch.",
        "cn": "我学德语三年了。",
        "hint": "das Jahr，复数第三格",
-       "id": "a1-16-7"
+       "id": "a1-16-5"
       },
       {
        "type": "order",
@@ -4096,7 +4089,7 @@
        ],
        "de": "Ich lerne seit einem Jahr Deutsch.",
        "cn": "我学德语一年了。",
-       "id": "a1-16-8"
+       "id": "a1-16-6"
       },
       {
        "type": "trans",
@@ -4106,7 +4099,7 @@
         "Ich arbeite seit zwei Jahren in dem Krankenhaus."
        ],
        "de": "Ich arbeite seit zwei Jahren in diesem Krankenhaus.",
-       "id": "a1-16-9"
+       "id": "a1-16-7"
       }
      ]
     }
@@ -4477,21 +4470,17 @@
       {
        "de": "Heute habe ich keine Zeit.",
        "cn": "今天我没时间。"
+      },
+      {
+       "de": "Danach bezahle ich an der Kasse.",
+       "cn": "之后我在收银处付款。"
+      },
+      {
+       "de": "Morgen fährt sie nach München.",
+       "cn": "明天她去慕尼黑。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Danach bezahle ich an der Kasse.",
-       "cn": "之后我在收银处付款。",
-       "id": "a1-18-1"
-      },
-      {
-       "type": "copy",
-       "de": "Morgen fährt sie nach München.",
-       "cn": "明天她去慕尼黑。",
-       "id": "a1-18-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -4508,7 +4497,7 @@
        "de": "Dann warte ich.",
        "cn": "然后我等。",
        "hint": "warten",
-       "id": "a1-18-3"
+       "id": "a1-18-1"
       },
       {
        "type": "fill",
@@ -4526,7 +4515,7 @@
        "de": "Morgen habe ich frei.",
        "cn": "明天我休息。",
        "hint": "haben",
-       "id": "a1-18-4"
+       "id": "a1-18-2"
       },
       {
        "type": "order",
@@ -4540,7 +4529,7 @@
        ],
        "de": "Dann warte ich.",
        "cn": "然后我等着。",
-       "id": "a1-18-5"
+       "id": "a1-18-3"
       },
       {
        "type": "order",
@@ -4555,7 +4544,7 @@
        ],
        "de": "Zuerst zieht sie eine Nummer.",
        "cn": "她先取一个号。",
-       "id": "a1-18-6"
+       "id": "a1-18-4"
       },
       {
        "type": "order",
@@ -4570,7 +4559,7 @@
        ],
        "de": "Heute habe ich Deutschkurs.",
        "cn": "今天我有德语课。",
-       "id": "a1-18-7"
+       "id": "a1-18-5"
       },
       {
        "type": "order",
@@ -4585,7 +4574,7 @@
        ],
        "de": "Danach geht er nach Hause.",
        "cn": "之后他回家。",
-       "id": "a1-18-8"
+       "id": "a1-18-6"
       },
       {
        "type": "order",
@@ -4600,7 +4589,7 @@
        ],
        "de": "Am Samstag kaufen wir ein.",
        "cn": "星期六我们去买东西。",
-       "id": "a1-18-9"
+       "id": "a1-18-7"
       },
       {
        "type": "trans",
@@ -4609,7 +4598,7 @@
         "Dann unterschreibe ich."
        ],
        "de": "Dann unterschreibe ich.",
-       "id": "a1-18-10"
+       "id": "a1-18-8"
       }
      ]
     }
@@ -4696,21 +4685,17 @@
       {
        "de": "Nimm die Tabletten!",
        "cn": "吃药！"
+      },
+      {
+       "de": "Bleiben Sie im Bett.",
+       "cn": "请您卧床休息。"
+      },
+      {
+       "de": "Ruf bitte den Arzt an!",
+       "cn": "请给医生打电话！"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Bleiben Sie im Bett.",
-       "cn": "请您卧床休息。",
-       "id": "a1-19-1"
-      },
-      {
-       "type": "copy",
-       "de": "Ruf bitte den Arzt an!",
-       "cn": "请给医生打电话！",
-       "id": "a1-19-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -4724,7 +4709,7 @@
        "de": "Kommen Sie bitte morgen.",
        "cn": "请您明天来。",
        "hint": "kommen，Sie 形式",
-       "id": "a1-19-3"
+       "id": "a1-19-1"
       },
       {
        "type": "fill",
@@ -4739,7 +4724,7 @@
        "de": "Trink viel Wasser!",
        "cn": "多喝水！",
        "hint": "trinken，du 形式",
-       "id": "a1-19-4"
+       "id": "a1-19-2"
       },
       {
        "type": "fill",
@@ -4754,7 +4739,7 @@
        "de": "Nimm die Salbe!",
        "cn": "用这个药膏！",
        "hint": "nehmen，du 形式",
-       "id": "a1-19-5"
+       "id": "a1-19-3"
       },
       {
        "type": "fill",
@@ -4769,7 +4754,7 @@
        "de": "Schlaf gut!",
        "cn": "睡个好觉！",
        "hint": "schlafen，du 形式",
-       "id": "a1-19-6"
+       "id": "a1-19-4"
       },
       {
        "type": "fill",
@@ -4784,7 +4769,7 @@
        "de": "Seid bitte leise!",
        "cn": "请你们安静！",
        "hint": "sein，ihr 形式",
-       "id": "a1-19-7"
+       "id": "a1-19-5"
       },
       {
        "type": "fill",
@@ -4799,7 +4784,7 @@
        "de": "Bleiben Sie zu Hause.",
        "cn": "请您待在家里。",
        "hint": "bleiben，Sie 形式",
-       "id": "a1-19-8"
+       "id": "a1-19-6"
       },
       {
        "type": "fill",
@@ -4820,7 +4805,7 @@
        "de": "Ruf mich bitte an!",
        "cn": "请给我打电话！",
        "hint": "anrufen，du 形式",
-       "id": "a1-19-9"
+       "id": "a1-19-7"
       },
       {
        "type": "order",
@@ -4835,7 +4820,7 @@
        ],
        "de": "Warten Sie bitte.",
        "cn": "请您稍等。",
-       "id": "a1-19-10"
+       "id": "a1-19-8"
       },
       {
        "type": "trans",
@@ -4844,7 +4829,7 @@
         "Trinken Sie viel Wasser!"
        ],
        "de": "Trinken Sie viel Wasser!",
-       "id": "a1-19-11"
+       "id": "a1-19-9"
       }
      ]
     },
@@ -5129,15 +5114,13 @@
       {
        "de": "Unser Sohn hat Husten.",
        "cn": "我们的儿子咳嗽。"
+      },
+      {
+       "de": "Wo ist eure Praxis?",
+       "cn": "你们的诊所在哪里？"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Wo ist eure Praxis?",
-       "cn": "你们的诊所在哪里？",
-       "id": "a1-21-1"
-      },
       {
        "type": "fill",
        "segs": [
@@ -5154,7 +5137,7 @@
        "de": "Paul hat Schmerzen. Sein Bein tut weh.",
        "cn": "保罗疼，他的腿疼。",
        "hint": "er，das Bein",
-       "id": "a1-21-2"
+       "id": "a1-21-1"
       },
       {
        "type": "fill",
@@ -5172,7 +5155,7 @@
        "de": "Lisa ist beim Arzt. Ihr Arm tut weh.",
        "cn": "莉萨在看医生，她的手臂疼。",
        "hint": "sie，der Arm",
-       "id": "a1-21-3"
+       "id": "a1-21-2"
       },
       {
        "type": "fill",
@@ -5190,7 +5173,7 @@
        "de": "Lisa und Tom, ist das euer Auto?",
        "cn": "莉萨、汤姆，这是你们的车吗？",
        "hint": "ihr，das Auto",
-       "id": "a1-21-4"
+       "id": "a1-21-3"
       },
       {
        "type": "fill",
@@ -5208,7 +5191,7 @@
        "de": "Das ist unsere Ärztin.",
        "cn": "这是我们的医生。",
        "hint": "wir，die Ärztin",
-       "id": "a1-21-5"
+       "id": "a1-21-4"
       },
       {
        "type": "fill",
@@ -5226,7 +5209,7 @@
        "de": "Max sucht seine Brille.",
        "cn": "马克斯在找他的眼镜。",
        "hint": "er，die Brille",
-       "id": "a1-21-6"
+       "id": "a1-21-5"
       },
       {
        "type": "fill",
@@ -5244,7 +5227,7 @@
        "de": "Die Kinder spielen mit ihrem Hund.",
        "cn": "孩子们在和他们的狗玩。",
        "hint": "sie（复数），mit + 第三格 der Hund",
-       "id": "a1-21-7"
+       "id": "a1-21-6"
       },
       {
        "type": "trans",
@@ -5253,7 +5236,7 @@
         "Sein Kopf tut weh."
        ],
        "de": "Sein Kopf tut weh.",
-       "id": "a1-21-8"
+       "id": "a1-21-7"
       }
      ]
     }
@@ -5343,21 +5326,17 @@
       {
        "de": "Der Kiosk ist vor dem Museum.",
        "cn": "报亭在博物馆前面。"
+      },
+      {
+       "de": "Das Fahrrad steht hinter dem Haus.",
+       "cn": "自行车在房子后面。"
+      },
+      {
+       "de": "Wir warten am Gleis 7.",
+       "cn": "我们在7号站台等。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Das Fahrrad steht hinter dem Haus.",
-       "cn": "自行车在房子后面。",
-       "id": "a1-22-1"
-      },
-      {
-       "type": "copy",
-       "de": "Wir warten am Gleis 7.",
-       "cn": "我们在7号站台等。",
-       "id": "a1-22-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -5374,7 +5353,7 @@
        "de": "Die Apotheke ist neben der Bank.",
        "cn": "药店在银行旁边。",
        "hint": "die Bank",
-       "id": "a1-22-3"
+       "id": "a1-22-1"
       },
       {
        "type": "fill",
@@ -5392,7 +5371,7 @@
        "de": "Der Parkplatz ist hinter dem Hotel.",
        "cn": "停车场在酒店后面。",
        "hint": "das Hotel",
-       "id": "a1-22-4"
+       "id": "a1-22-2"
       },
       {
        "type": "fill",
@@ -5410,7 +5389,7 @@
        "de": "Wir treffen uns vor dem Bahnhof.",
        "cn": "我们在火车站前见。",
        "hint": "der Bahnhof",
-       "id": "a1-22-5"
+       "id": "a1-22-3"
       },
       {
        "type": "fill",
@@ -5428,7 +5407,7 @@
        "de": "Das Buch liegt auf dem Tisch.",
        "cn": "书在桌子上。",
        "hint": "der Tisch",
-       "id": "a1-22-6"
+       "id": "a1-22-4"
       },
       {
        "type": "fill",
@@ -5446,7 +5425,7 @@
        "de": "Die Lampe hängt über dem Sofa.",
        "cn": "灯挂在沙发上方。",
        "hint": "das Sofa",
-       "id": "a1-22-7"
+       "id": "a1-22-5"
       },
       {
        "type": "fill",
@@ -5464,7 +5443,7 @@
        "de": "Das Kind sitzt im Bus.",
        "cn": "孩子坐在公交车上。",
        "hint": "in + dem 缩写",
-       "id": "a1-22-8"
+       "id": "a1-22-6"
       },
       {
        "type": "fill",
@@ -5488,7 +5467,7 @@
        "de": "Die Post ist zwischen dem Kino und der Bank.",
        "cn": "邮局在电影院和银行之间。",
        "hint": "das Kino / die Bank",
-       "id": "a1-22-9"
+       "id": "a1-22-7"
       },
       {
        "type": "order",
@@ -5503,7 +5482,7 @@
        ],
        "de": "Die Haltestelle ist neben der Post.",
        "cn": "车站在邮局旁边。",
-       "id": "a1-22-10"
+       "id": "a1-22-8"
       },
       {
        "type": "trans",
@@ -5512,7 +5491,7 @@
         "Das Hotel ist neben dem Bahnhof."
        ],
        "de": "Das Hotel ist neben dem Bahnhof.",
-       "id": "a1-22-11"
+       "id": "a1-22-9"
       }
      ]
     },
@@ -5572,21 +5551,17 @@
       {
        "de": "Morgen fährt Emma nach Köln.",
        "cn": "明天艾玛去科隆。"
+      },
+      {
+       "de": "Ich gehe jetzt nach Hause.",
+       "cn": "我现在回家。"
+      },
+      {
+       "de": "Fahren Sie mit dem Bus Linie 4.",
+       "cn": "请您坐4路公交车。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Ich gehe jetzt nach Hause.",
-       "cn": "我现在回家。",
-       "id": "a1-23-1"
-      },
-      {
-       "type": "copy",
-       "de": "Fahren Sie mit dem Bus Linie 4.",
-       "cn": "请您坐4路公交车。",
-       "id": "a1-23-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -5603,7 +5578,7 @@
        "de": "Wie komme ich zum Museum?",
        "cn": "我怎么去博物馆？",
        "hint": "zu + das Museum",
-       "id": "a1-23-3"
+       "id": "a1-23-1"
       },
       {
        "type": "fill",
@@ -5621,7 +5596,7 @@
        "de": "Ich gehe zur Post.",
        "cn": "我去邮局。",
        "hint": "zu + die Post",
-       "id": "a1-23-4"
+       "id": "a1-23-2"
       },
       {
        "type": "fill",
@@ -5639,7 +5614,7 @@
        "de": "Wir fahren nach Berlin.",
        "cn": "我们去柏林。",
        "hint": "城市",
-       "id": "a1-23-5"
+       "id": "a1-23-3"
       },
       {
        "type": "fill",
@@ -5657,7 +5632,7 @@
        "de": "Er fährt mit dem Zug.",
        "cn": "他坐火车。",
        "hint": "der Zug",
-       "id": "a1-23-6"
+       "id": "a1-23-4"
       },
       {
        "type": "fill",
@@ -5675,7 +5650,7 @@
        "de": "Ich fahre mit der U-Bahn.",
        "cn": "我坐地铁。",
        "hint": "die U-Bahn",
-       "id": "a1-23-7"
+       "id": "a1-23-5"
       },
       {
        "type": "fill",
@@ -5693,7 +5668,7 @@
        "de": "Morgen muss ich zum Arzt.",
        "cn": "明天我得去看医生。",
        "hint": "zu + der Arzt",
-       "id": "a1-23-8"
+       "id": "a1-23-6"
       },
       {
        "type": "fill",
@@ -5711,7 +5686,7 @@
        "de": "Um fünf gehe ich nach Hause.",
        "cn": "五点我回家。",
        "hint": "回家",
-       "id": "a1-23-9"
+       "id": "a1-23-7"
       },
       {
        "type": "order",
@@ -5726,7 +5701,7 @@
        ],
        "de": "Ich fahre mit dem Fahrrad zur Arbeit.",
        "cn": "我骑自行车上班。",
-       "id": "a1-23-10"
+       "id": "a1-23-8"
       },
       {
        "type": "trans",
@@ -5735,7 +5710,7 @@
         "Wie komme ich zur Post?"
        ],
        "de": "Wie komme ich zur Post?",
-       "id": "a1-23-11"
+       "id": "a1-23-9"
       }
      ]
     }
@@ -5802,21 +5777,17 @@
       {
        "de": "Könntest du das Fenster aufmachen?",
        "cn": "你能开一下窗吗？"
+      },
+      {
+       "de": "Könnten Sie mir bitte helfen?",
+       "cn": "您能帮我一下吗？"
+      },
+      {
+       "de": "Würden Sie bitte langsam sprechen?",
+       "cn": "您能说慢一点吗？"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Könnten Sie mir bitte helfen?",
-       "cn": "您能帮我一下吗？",
-       "id": "a1-24-1"
-      },
-      {
-       "type": "copy",
-       "de": "Würden Sie bitte langsam sprechen?",
-       "cn": "您能说慢一点吗？",
-       "id": "a1-24-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -5830,7 +5801,7 @@
        "de": "Könnten Sie mir bitte helfen?",
        "cn": "您能帮帮我吗？",
        "hint": "können，客气",
-       "id": "a1-24-3"
+       "id": "a1-24-1"
       },
       {
        "type": "fill",
@@ -5845,7 +5816,7 @@
        "de": "Würden Sie bitte die Tür zumachen?",
        "cn": "您能把门关上吗？",
        "hint": "werden，客气",
-       "id": "a1-24-4"
+       "id": "a1-24-2"
       },
       {
        "type": "fill",
@@ -5860,7 +5831,7 @@
        "de": "Könntest du mir das Buch geben?",
        "cn": "你能把书给我吗？",
        "hint": "du 形式",
-       "id": "a1-24-5"
+       "id": "a1-24-3"
       },
       {
        "type": "fill",
@@ -5878,7 +5849,7 @@
        "de": "Könnten Sie den Drucker reparieren?",
        "cn": "您能修一下打印机吗？",
        "hint": "动词原形放句末",
-       "id": "a1-24-6"
+       "id": "a1-24-4"
       },
       {
        "type": "order",
@@ -5893,7 +5864,7 @@
        ],
        "de": "Könnten Sie bitte zurückrufen?",
        "cn": "您能回个电话吗？",
-       "id": "a1-24-7"
+       "id": "a1-24-5"
       },
       {
        "type": "order",
@@ -5908,7 +5879,7 @@
        ],
        "de": "Würden Sie das Licht anmachen?",
        "cn": "您能开一下灯吗？",
-       "id": "a1-24-8"
+       "id": "a1-24-6"
       },
       {
        "type": "trans",
@@ -5918,7 +5889,7 @@
         "Könnten Sie mir bitte helfen?"
        ],
        "de": "Könnten Sie mir helfen?",
-       "id": "a1-24-9"
+       "id": "a1-24-7"
       }
      ]
     },
@@ -5976,21 +5947,17 @@
       {
        "de": "Kannst du mich hören?",
        "cn": "你能听到我说话吗？"
+      },
+      {
+       "de": "Ich verstehe dich nicht.",
+       "cn": "我听不懂你说的。"
+      },
+      {
+       "de": "Wir besuchen euch am Sonntag.",
+       "cn": "我们星期天去看你们。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Ich verstehe dich nicht.",
-       "cn": "我听不懂你说的。",
-       "id": "a1-25-1"
-      },
-      {
-       "type": "copy",
-       "de": "Wir besuchen euch am Sonntag.",
-       "cn": "我们星期天去看你们。",
-       "id": "a1-25-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -6007,7 +5974,7 @@
        "de": "Der Techniker repariert den Drucker. Er repariert ihn.",
        "cn": "技术员修打印机。他修它。",
        "hint": "der Drucker → er",
-       "id": "a1-25-3"
+       "id": "a1-25-1"
       },
       {
        "type": "fill",
@@ -6025,7 +5992,7 @@
        "de": "Ich rufe dich morgen an.",
        "cn": "我明天给你打电话。",
        "hint": "du",
-       "id": "a1-25-4"
+       "id": "a1-25-2"
       },
       {
        "type": "fill",
@@ -6043,7 +6010,7 @@
        "de": "Besuchst du uns?",
        "cn": "你来看我们吗？",
        "hint": "wir",
-       "id": "a1-25-5"
+       "id": "a1-25-3"
       },
       {
        "type": "fill",
@@ -6061,7 +6028,7 @@
        "de": "Die Lampe ist schön. Ich kaufe sie.",
        "cn": "这盏灯很漂亮，我买了。",
        "hint": "die Lampe",
-       "id": "a1-25-6"
+       "id": "a1-25-4"
       },
       {
        "type": "fill",
@@ -6079,7 +6046,7 @@
        "de": "Kannst du mich abholen?",
        "cn": "你能来接我吗？",
        "hint": "ich",
-       "id": "a1-25-7"
+       "id": "a1-25-5"
       },
       {
        "type": "fill",
@@ -6097,7 +6064,7 @@
        "de": "Herr Schulz, ich verbinde Sie.",
        "cn": "舒尔茨先生，我给您转接。",
        "hint": "Sie",
-       "id": "a1-25-8"
+       "id": "a1-25-6"
       },
       {
        "type": "fill",
@@ -6115,7 +6082,7 @@
        "de": "Kinder, ich liebe euch!",
        "cn": "孩子们，我爱你们！",
        "hint": "ihr",
-       "id": "a1-25-9"
+       "id": "a1-25-7"
       },
       {
        "type": "trans",
@@ -6124,7 +6091,7 @@
         "Ich rufe Sie morgen zurück."
        ],
        "de": "Ich rufe Sie morgen zurück.",
-       "id": "a1-25-10"
+       "id": "a1-25-8"
       }
      ]
     }
@@ -6211,21 +6178,17 @@
       {
        "de": "Am liebsten trage ich Jeans.",
        "cn": "我最喜欢穿牛仔裤。"
+      },
+      {
+       "de": "Welches Kleid gefällt dir besser?",
+       "cn": "你更喜欢哪条连衣裙？"
+      },
+      {
+       "de": "Das blaue Hemd steht dir am besten.",
+       "cn": "那件蓝衬衫最适合你。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Welches Kleid gefällt dir besser?",
-       "cn": "你更喜欢哪条连衣裙？",
-       "id": "a1-26-1"
-      },
-      {
-       "type": "copy",
-       "de": "Das blaue Hemd steht dir am besten.",
-       "cn": "那件蓝衬衫最适合你。",
-       "id": "a1-26-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -6242,7 +6205,7 @@
        "de": "Die Hose ist billiger als der Rock.",
        "cn": "裤子比裙子便宜。",
        "hint": "billig，比较级",
-       "id": "a1-26-3"
+       "id": "a1-26-1"
       },
       {
        "type": "fill",
@@ -6260,7 +6223,7 @@
        "de": "Mein Bruder ist älter als ich.",
        "cn": "我哥哥比我大。",
        "hint": "alt，比较级",
-       "id": "a1-26-4"
+       "id": "a1-26-2"
       },
       {
        "type": "fill",
@@ -6278,7 +6241,7 @@
        "de": "Das Hemd gefällt mir besser.",
        "cn": "我更喜欢这件衬衫。",
        "hint": "gut，比较级",
-       "id": "a1-26-5"
+       "id": "a1-26-3"
       },
       {
        "type": "fill",
@@ -6296,7 +6259,7 @@
        "de": "Ich trinke lieber Tee als Kaffee.",
        "cn": "比起咖啡我更喜欢喝茶。",
        "hint": "gern，比较级",
-       "id": "a1-26-6"
+       "id": "a1-26-4"
       },
       {
        "type": "fill",
@@ -6314,7 +6277,7 @@
        "de": "Die Schuhe sind am teuersten.",
        "cn": "这双鞋最贵。",
        "hint": "teuer，最高级",
-       "id": "a1-26-7"
+       "id": "a1-26-5"
       },
       {
        "type": "fill",
@@ -6332,7 +6295,7 @@
        "de": "Was isst du am liebsten?",
        "cn": "你最喜欢吃什么？",
        "hint": "gern，最高级",
-       "id": "a1-26-8"
+       "id": "a1-26-6"
       },
       {
        "type": "fill",
@@ -6350,7 +6313,7 @@
        "de": "Berlin ist größer als Bonn.",
        "cn": "柏林比波恩大。",
        "hint": "groß，比较级",
-       "id": "a1-26-9"
+       "id": "a1-26-7"
       },
       {
        "type": "order",
@@ -6366,7 +6329,7 @@
        ],
        "de": "Der Mantel ist teurer als die Jacke.",
        "cn": "大衣比夹克贵。",
-       "id": "a1-26-10"
+       "id": "a1-26-8"
       },
       {
        "type": "trans",
@@ -6375,7 +6338,7 @@
         "Die grüne Jacke gefällt mir besser."
        ],
        "de": "Die grüne Jacke gefällt mir besser.",
-       "id": "a1-26-11"
+       "id": "a1-26-9"
       }
      ]
     },
@@ -6432,21 +6395,17 @@
       {
        "de": "Dieses Kleid ist sehr schön.",
        "cn": "这条连衣裙很漂亮。"
+      },
+      {
+       "de": "Welche Größe haben Sie?",
+       "cn": "您穿多大码？"
+      },
+      {
+       "de": "Dieser Mantel ist zu teuer.",
+       "cn": "这件大衣太贵了。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Welche Größe haben Sie?",
-       "cn": "您穿多大码？",
-       "id": "a1-27-1"
-      },
-      {
-       "type": "copy",
-       "de": "Dieser Mantel ist zu teuer.",
-       "cn": "这件大衣太贵了。",
-       "id": "a1-27-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -6460,7 +6419,7 @@
        "de": "Welche Farbe gefällt dir?",
        "cn": "你喜欢哪种颜色？",
        "hint": "die Farbe",
-       "id": "a1-27-3"
+       "id": "a1-27-1"
       },
       {
        "type": "fill",
@@ -6475,7 +6434,7 @@
        "de": "Welcher Pullover ist billiger?",
        "cn": "哪件毛衣更便宜？",
        "hint": "der Pullover，第一格",
-       "id": "a1-27-4"
+       "id": "a1-27-2"
       },
       {
        "type": "fill",
@@ -6490,7 +6449,7 @@
        "de": "Welches Hemd nimmst du?",
        "cn": "你要哪件衬衫？",
        "hint": "das Hemd",
-       "id": "a1-27-5"
+       "id": "a1-27-3"
       },
       {
        "type": "fill",
@@ -6508,7 +6467,7 @@
        "de": "Ich nehme diesen Rock.",
        "cn": "我要这条裙子。",
        "hint": "der Rock，第四格",
-       "id": "a1-27-6"
+       "id": "a1-27-4"
       },
       {
        "type": "fill",
@@ -6523,7 +6482,7 @@
        "de": "Diese Schuhe sind bequem.",
        "cn": "这双鞋很舒服。",
        "hint": "复数",
-       "id": "a1-27-7"
+       "id": "a1-27-5"
       },
       {
        "type": "fill",
@@ -6538,7 +6497,7 @@
        "de": "Dieses T-Shirt ist zu klein.",
        "cn": "这件T恤太小了。",
        "hint": "das T-Shirt",
-       "id": "a1-27-8"
+       "id": "a1-27-6"
       },
       {
        "type": "fill",
@@ -6553,7 +6512,7 @@
        "de": "Welchen Mantel möchtest du?",
        "cn": "你想要哪件大衣？",
        "hint": "der Mantel，第四格",
-       "id": "a1-27-9"
+       "id": "a1-27-7"
       },
       {
        "type": "order",
@@ -6568,7 +6527,7 @@
        ],
        "de": "Welche Jacke gefällt dir?",
        "cn": "你喜欢哪件夹克？",
-       "id": "a1-27-10"
+       "id": "a1-27-8"
       },
       {
        "type": "trans",
@@ -6577,7 +6536,7 @@
         "Ich nehme diese Jacke."
        ],
        "de": "Ich nehme diese Jacke.",
-       "id": "a1-27-11"
+       "id": "a1-27-9"
       }
      ]
     },
@@ -6635,21 +6594,17 @@
       {
        "de": "Das Kleid steht dir gut.",
        "cn": "这条连衣裙很适合你。"
+      },
+      {
+       "de": "Gehört der Koffer Ihnen?",
+       "cn": "这个行李箱是您的吗？"
+      },
+      {
+       "de": "Kannst du mir helfen?",
+       "cn": "你能帮我吗？"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Gehört der Koffer Ihnen?",
-       "cn": "这个行李箱是您的吗？",
-       "id": "a1-28-1"
-      },
-      {
-       "type": "copy",
-       "de": "Kannst du mir helfen?",
-       "cn": "你能帮我吗？",
-       "id": "a1-28-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -6666,7 +6621,7 @@
        "de": "Die Schuhe gefallen mir.",
        "cn": "我喜欢这双鞋。",
        "hint": "ich",
-       "id": "a1-28-3"
+       "id": "a1-28-1"
       },
       {
        "type": "fill",
@@ -6684,7 +6639,7 @@
        "de": "Die Farbe steht dir gut.",
        "cn": "这个颜色很适合你。",
        "hint": "du",
-       "id": "a1-28-4"
+       "id": "a1-28-2"
       },
       {
        "type": "fill",
@@ -6702,7 +6657,7 @@
        "de": "Der Rock passt ihr nicht.",
        "cn": "这条裙子她穿不合身。",
        "hint": "sie（她）",
-       "id": "a1-28-5"
+       "id": "a1-28-3"
       },
       {
        "type": "fill",
@@ -6720,7 +6675,7 @@
        "de": "Das Buch gehört ihm.",
        "cn": "这本书是他的。",
        "hint": "er",
-       "id": "a1-28-6"
+       "id": "a1-28-4"
       },
       {
        "type": "fill",
@@ -6738,7 +6693,7 @@
        "de": "Wie geht es Ihnen?",
        "cn": "您好吗？",
        "hint": "Sie",
-       "id": "a1-28-7"
+       "id": "a1-28-5"
       },
       {
        "type": "fill",
@@ -6756,7 +6711,7 @@
        "de": "Ich helfe euch.",
        "cn": "我帮你们。",
        "hint": "ihr",
-       "id": "a1-28-8"
+       "id": "a1-28-6"
       },
       {
        "type": "fill",
@@ -6774,7 +6729,7 @@
        "de": "Gefällt dir das Hemd?",
        "cn": "你喜欢这件衬衫吗？",
        "hint": "du",
-       "id": "a1-28-9"
+       "id": "a1-28-7"
       },
       {
        "type": "order",
@@ -6789,7 +6744,7 @@
        ],
        "de": "Die Jacke gefällt mir sehr.",
        "cn": "我非常喜欢这件夹克。",
-       "id": "a1-28-10"
+       "id": "a1-28-8"
       },
       {
        "type": "trans",
@@ -6798,7 +6753,7 @@
         "Die Hose steht dir gut."
        ],
        "de": "Die Hose steht dir gut.",
-       "id": "a1-28-11"
+       "id": "a1-28-9"
       }
      ]
     }
@@ -6885,21 +6840,17 @@
       {
        "de": "Am Wochenende bin ich nach Hamburg gefahren.",
        "cn": "周末我去了汉堡。"
+      },
+      {
+       "de": "Was hast du gestern gemacht?",
+       "cn": "你昨天做了什么？"
+      },
+      {
+       "de": "Lea ist um acht Uhr gekommen.",
+       "cn": "莉娅八点来的。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Was hast du gestern gemacht?",
-       "cn": "你昨天做了什么？",
-       "id": "a1-29-1"
-      },
-      {
-       "type": "copy",
-       "de": "Lea ist um acht Uhr gekommen.",
-       "cn": "莉娅八点来的。",
-       "id": "a1-29-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -6916,7 +6867,7 @@
        "de": "Ich habe Kuchen gebacken.",
        "cn": "我烤了蛋糕。",
        "hint": "助动词",
-       "id": "a1-29-3"
+       "id": "a1-29-1"
       },
       {
        "type": "fill",
@@ -6934,7 +6885,7 @@
        "de": "Wir sind ins Kino gegangen.",
        "cn": "我们去看电影了。",
        "hint": "助动词，gehen",
-       "id": "a1-29-4"
+       "id": "a1-29-2"
       },
       {
        "type": "fill",
@@ -6952,7 +6903,7 @@
        "de": "Was hast du gestern gemacht?",
        "cn": "你昨天做了什么？",
        "hint": "machen",
-       "id": "a1-29-5"
+       "id": "a1-29-3"
       },
       {
        "type": "fill",
@@ -6970,7 +6921,7 @@
        "de": "Wir haben die ganze Nacht getanzt.",
        "cn": "我们跳了一整夜的舞。",
        "hint": "tanzen",
-       "id": "a1-29-6"
+       "id": "a1-29-4"
       },
       {
        "type": "fill",
@@ -6988,7 +6939,7 @@
        "de": "Er ist mit dem Zug gefahren.",
        "cn": "他坐火车去的。",
        "hint": "助动词，fahren",
-       "id": "a1-29-7"
+       "id": "a1-29-5"
       },
       {
        "type": "fill",
@@ -7006,7 +6957,7 @@
        "de": "Ich habe am Samstag eingekauft.",
        "cn": "我星期六买了东西。",
        "hint": "einkaufen",
-       "id": "a1-29-8"
+       "id": "a1-29-6"
       },
       {
        "type": "fill",
@@ -7024,7 +6975,7 @@
        "de": "Hast du schon gegessen?",
        "cn": "你吃过饭了吗？",
        "hint": "essen",
-       "id": "a1-29-9"
+       "id": "a1-29-7"
       },
       {
        "type": "order",
@@ -7040,7 +6991,7 @@
        ],
        "de": "Gestern habe ich gefeiert.",
        "cn": "我昨天庆祝了。",
-       "id": "a1-29-10"
+       "id": "a1-29-8"
       },
       {
        "type": "trans",
@@ -7049,7 +7000,7 @@
         "Was hast du gestern gemacht?"
        ],
        "de": "Was hast du gestern gemacht?",
-       "id": "a1-29-11"
+       "id": "a1-29-9"
       }
      ]
     },
@@ -7124,21 +7075,17 @@
       {
        "de": "Die Party ist am dritten Juni.",
        "cn": "聚会在六月三日。"
+      },
+      {
+       "de": "Wann hast du Geburtstag?",
+       "cn": "你什么时候过生日？"
+      },
+      {
+       "de": "Am dritten Oktober ist ein Feiertag.",
+       "cn": "十月三日是节日。"
       }
      ],
      "exercises": [
-      {
-       "type": "copy",
-       "de": "Wann hast du Geburtstag?",
-       "cn": "你什么时候过生日？",
-       "id": "a1-30-1"
-      },
-      {
-       "type": "copy",
-       "de": "Am dritten Oktober ist ein Feiertag.",
-       "cn": "十月三日是节日。",
-       "id": "a1-30-2"
-      },
       {
        "type": "fill",
        "segs": [
@@ -7155,7 +7102,7 @@
        "de": "Heute ist der erste April.",
        "cn": "今天是四月一日。",
        "hint": "1",
-       "id": "a1-30-3"
+       "id": "a1-30-1"
       },
       {
        "type": "fill",
@@ -7173,7 +7120,7 @@
        "de": "Ich habe am zweiten Mai Geburtstag.",
        "cn": "我五月二日过生日。",
        "hint": "2",
-       "id": "a1-30-4"
+       "id": "a1-30-2"
       },
       {
        "type": "fill",
@@ -7191,7 +7138,7 @@
        "de": "Die Hochzeit ist am dritten Juli.",
        "cn": "婚礼在七月三日。",
        "hint": "3",
-       "id": "a1-30-5"
+       "id": "a1-30-3"
       },
       {
        "type": "fill",
@@ -7209,7 +7156,7 @@
        "de": "Wir feiern am siebten Dezember.",
        "cn": "我们十二月七日庆祝。",
        "hint": "7",
-       "id": "a1-30-6"
+       "id": "a1-30-4"
       },
       {
        "type": "fill",
@@ -7227,7 +7174,7 @@
        "de": "Heute ist der zwanzigste März.",
        "cn": "今天是三月二十日。",
        "hint": "20",
-       "id": "a1-30-7"
+       "id": "a1-30-5"
       },
       {
        "type": "fill",
@@ -7245,7 +7192,7 @@
        "de": "Weihnachten ist am fünfundzwanzigsten Dezember.",
        "cn": "圣诞节在十二月二十五日。",
        "hint": "25",
-       "id": "a1-30-8"
+       "id": "a1-30-6"
       },
       {
        "type": "order",
@@ -7261,7 +7208,7 @@
        ],
        "de": "Ich habe am ersten Mai Geburtstag.",
        "cn": "我五月一日过生日。",
-       "id": "a1-30-9"
+       "id": "a1-30-7"
       },
       {
        "type": "trans",
@@ -7270,7 +7217,7 @@
         "Heute ist der dritte Mai."
        ],
        "de": "Heute ist der dritte Mai.",
-       "id": "a1-30-10"
+       "id": "a1-30-8"
       }
      ]
     }
