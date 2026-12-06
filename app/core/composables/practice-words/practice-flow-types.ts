@@ -18,7 +18,7 @@ export interface PracticeViewState {
 // ─── 流程模型 ──────────────────────────────────────────────────────────────────
 
 /** Step Template 的 id — 只描述"怎么练"，不关心词源 */
-export type PracticeStepTemplateId = 'followWrite' | 'spell' | 'listen' | 'dictation' | 'identify'
+export type PracticeStepTemplateId = 'followWrite' | 'spell' | 'listen' | 'dictation' | 'identify' | 'preview'
 
 /** Step Template 的名称和练习类型元数据。 */
 export interface PracticeStepTemplate {
@@ -36,6 +36,8 @@ export type PracticeWordsSource = 'taskNew' | 'taskReview' | 'current' | 'wrongW
 export interface PracticeLoopSubStep {
   templateId: PracticeStepTemplateId
   label?: string
+  /** 进入该子步骤时打乱本组单词的顺序 */
+  shuffle?: boolean
 }
 
 /** 词内推进配置 */

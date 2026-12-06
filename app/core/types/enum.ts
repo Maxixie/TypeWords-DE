@@ -126,6 +126,7 @@ export enum WordPracticeType {
   Identify,
   Listen,
   Dictation,
+  Preview, //德语版：认读（看单词、听发音、点击显示中文，不需要打字）
 }
 
 //练习类型

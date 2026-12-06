@@ -20,7 +20,7 @@ import { useBaseStore } from '@/core/stores/base.ts'
 import { useSettingStore } from '@/core/stores/setting.ts'
 import { usePlayWordAudio } from '@/core/hooks/sound.ts'
 import { useInjectedDisplayPolicy } from '@/core/composables/practice-words/usePracticeDisplayPolicy.ts'
-import { EventKey, useEvents } from '@/core/utils/eventBus.ts'
+import { emitter, EventKey, useEvents } from '@/core/utils/eventBus.ts'
 import { computed, ref, watch } from 'vue'
 import WordLookupPopover from '@/components/word/WordLookupPopover.vue'
 import { BaseButton, BaseIcon, Textarea, Toast, ToastComponent, Tooltip, VolumeIcon } from '@/base'
@@ -87,9 +87,26 @@ const typeWordController = usePracticeTypeWordController({
 })
 let { showFullWord, showWordResult } = $(typeWordController)
 
+// ============ 德语版：认读阶段 ============
+// 看单词、听发音；按空格（或点击）显示中文，再按空格进入下一个
+const isPreview = computed(() => props.practiceType === WordPracticeType.Preview)
+let previewRevealed = $ref(false)
+
+function onPreviewAction() {
+  if (!previewRevealed) {
+    previewRevealed = true
+    return
+  }
+  emit('complete')
+}
+
+function onPreviewKey(e: KeyboardEvent) {
+  if (e.code === 'Space' || e.key === ' ' || e.key === 'Enter') onPreviewAction()
+}
+
 const localReveal = computed(() => ({
   showFullWord,
-  showWordResult,
+  showWordResult: showWordResult || (isPreview.value && previewRevealed),
 }))
 const effective = useInjectedDisplayPolicy(localReveal)
 
@@ -160,6 +177,18 @@ function onMouseEnter() {
 // ============ 笔记 ============
 
 let editingNote = $ref(false)
+
+// 认读阶段监听空格/回车
+watch(
+  () => isPreview.value && !editingNote,
+  (on, _old, onCleanup) => {
+    if (!on) return
+    emitter.on(EventKey.onTyping, onPreviewKey)
+    onCleanup(() => emitter.off(EventKey.onTyping, onPreviewKey))
+  },
+  { immediate: true }
+)
+
 let noteInputValue = $ref('')
 
 function editNote() {
@@ -233,6 +262,9 @@ function onIdentifyMastered() {
 const notice = $computed(() => {
   let text = ''
   let show = false
+  if (props.practiceType === WordPracticeType.Preview) {
+    return { show: false, text: '' }
+  }
   if (props.practiceType === WordPracticeType.Identify) {
     if (showWordResult) {
       text = typingCoreRef?.isWordRight() ? '按空格键继续' : '请拼写单词'
@@ -270,6 +302,7 @@ useOnKeyboardEventListener(
 )
 
 function onResetWord() {
+  previewRevealed = false
   isTypingWord = true
   typeWordController.reset()
   editingNote = false
@@ -352,7 +385,7 @@ useEvents([
           <WordTypingCore
             ref="typingCoreRef"
             :word="word"
-            :active="isTypingWord && !editingNote"
+            :active="isTypingWord && !editingNote && !isPreview"
             :practiceType="practiceType"
             :isWordMasked="effective.isWordMasked"
             v-model:showWordResult="showWordResult"
@@ -441,9 +474,17 @@ useEvents([
         />
       </div>
 
+      <!-- 德语版：认读阶段 -->
+      <div class="center flex-col gap-2 mt-3" v-if="isPreview && !editingNote" id="preview-action">
+        <BaseButton size="large" @click="onPreviewAction">
+          {{ previewRevealed ? '下一个（空格）' : '显示中文（空格）' }}
+        </BaseButton>
+        <div class="text-sm color-gray">认读：先看单词、听发音，想一想它的意思</div>
+      </div>
+
       <!-- 德语版：可点击输入的变音字母 -->
       <UmlautKeys
-        v-if="settingStore.showUmlautKeys && isTypingWord && !editingNote && practiceType !== WordPracticeType.Identify"
+        v-if="settingStore.showUmlautKeys && isTypingWord && !editingNote && practiceType !== WordPracticeType.Identify && !isPreview"
         class="mt-3"
       />
 

@@ -26,6 +26,8 @@ export function resolvePracticeViewDefaults(practiceType: WordPracticeType): {
       return { isWordMasked: true, isShowTranslate: true }
     case WordPracticeType.Identify:
       return { isWordMasked: false, isShowTranslate: false }
+    case WordPracticeType.Preview:
+      return { isWordMasked: false, isShowTranslate: false }
     default:
       return { isWordMasked: false, isShowTranslate: true }
   }

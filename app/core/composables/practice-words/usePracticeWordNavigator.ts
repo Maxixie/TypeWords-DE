@@ -165,6 +165,15 @@ export function createPracticeWordNavigator(deps: NavigatorDeps) {
       ...activeCursor.value,
       loop: { startIndex, endIndex, subStepIndex },
     }
+    // 德语版：子步骤要求时，打乱本组单词顺序（例如听打、默打）
+    const subStep = flowRuntime.resolvePhaseByCursor({ ...activeCursor.value, loop: null }).wordAdvance.subSteps?.[
+      subStepIndex
+    ]
+    if (subStep?.shuffle && endIndex > startIndex) {
+      const words = deps.getPracticeData().words
+      const part = shuffle(words.slice(startIndex, endIndex + 1))
+      words.splice(startIndex, part.length, ...part)
+    }
     deps.getPracticeData().index = startIndex
 
     // 切回组头后若还是同一个 Word 引用（典型场景为 groupSize=1），props.word

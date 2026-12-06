@@ -20,6 +20,7 @@ export const STEP_TEMPLATE_META: Record<PracticeStepTemplateId, PracticeStepTemp
   listen: { id: 'listen', label: 'listen', practiceType: WordPracticeType.Listen },
   dictation: { id: 'dictation', label: 'dictation', practiceType: WordPracticeType.Dictation },
   identify: { id: 'identify', label: 'identify', practiceType: WordPracticeType.Identify },
+  preview: { id: 'preview', label: 'preview', practiceType: WordPracticeType.Preview },
 }
 
 export function materializeWordAdvance(config?: PracticeWordAdvanceConfig): WordAdvanceRule {
@@ -37,6 +38,21 @@ const WORD_LOOP_WITH_SPELL: PracticeWordAdvanceConfig = {
   type: 'wordLoop',
   groupSize: GROUP_SIZE,
   subSteps: [{ templateId: 'spell' }],
+}
+
+/**
+ * 德语版新词分组流程：每组 GROUP_SIZE 个词，固定顺序
+ * 认读 → 跟打 ×2 → 听打（组内打乱）→ 默打（组内打乱），然后进入下一组
+ */
+const DE_GROUP_LOOP: PracticeWordAdvanceConfig = {
+  type: 'wordLoop',
+  groupSize: GROUP_SIZE,
+  subSteps: [
+    { templateId: 'followWrite', label: 'follow_write_1' },
+    { templateId: 'followWrite', label: 'follow_write_2' },
+    { templateId: 'listen', shuffle: true },
+    { templateId: 'dictation', shuffle: true },
+  ],
 }
 
 /** 标准错词清空 action：FollowWrite + wordLoop(Spell)，与 v1 行为对齐 */
@@ -66,18 +82,14 @@ export const BUILTIN_FLOWS: Record<string, PracticeFlowConfig> = {
         source: 'taskNew',
         steps: [
           {
-            templateId: 'followWrite',
-            wordAdvance: WORD_LOOP_WITH_SPELL,
+            templateId: 'preview',
+            wordAdvance: DE_GROUP_LOOP,
             onEnd: DEFAULT_ON_END,
             shuffleOnEnter: false,
           },
           {
-            templateId: 'listen',
-            shuffleOnEnter: true,
-            onEnd: DEFAULT_ON_END,
-          },
-          {
             templateId: 'dictation',
+            label: 'final_dictation',
             shuffleOnEnter: true,
             onEnd: DEFAULT_ON_END,
           },

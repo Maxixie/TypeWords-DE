@@ -75,10 +75,11 @@ function setFlowStorage(data: PracticeFlowStorageData) {
 function isValidSubStep(value: unknown): value is PracticeLoopSubStep {
   if (!isRecord(value)) return false
   return (
-    Object.keys(value).every(key => key === 'templateId' || key === 'label') &&
+    Object.keys(value).every(key => key === 'templateId' || key === 'label' || key === 'shuffle') &&
     typeof value.templateId === 'string' &&
     VALID_TEMPLATE_IDS_SET.has(value.templateId) &&
-    (value.label === undefined || typeof value.label === 'string')
+    (value.label === undefined || typeof value.label === 'string') &&
+    (value.shuffle === undefined || typeof value.shuffle === 'boolean')
   )
 }
 

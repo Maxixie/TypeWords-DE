@@ -34,7 +34,9 @@ export function getPracticeFlowDisplayState(input: PracticeFlowDisplayInput): Pr
 
   let status = translate(config.label)
   if (cursor.loop) {
-    status = '小组巩固'
+    const step = nodes[cursor.nodeIndex]?.steps[cursor.stepIndex]
+    const sub = step?.wordAdvance?.type === 'wordLoop' ? step.wordAdvance.subSteps?.[cursor.loop.subStepIndex] : undefined
+    status = sub ? translate(sub.label ?? sub.templateId) : '小组巩固'
   } else if (cursor.inWrongWordClear) {
     status = translate('review_wrong_words')
   } else {
