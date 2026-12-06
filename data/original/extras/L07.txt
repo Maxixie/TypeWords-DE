@@ -1,0 +1,63 @@
+@ | 情态动词 | können/wollen/möchten
+@ | 学校 | die Schule/die Grundschule/die Klasse/der Unterricht/der Test/das Diktat/die Hausaufgabe
+@ | 学习 | schreiben/lesen/üben/die Übung/der Text/das Buch/der Brief
+@ | 爱好技能 | backen/singen/reiten/malen/schwimmen/tanzen
+@ | 乐器和运动 | das Klavier/der Ski/das Tennis/der Fußball
+@ | 医生 | der Arzt/die Ärztin/krank
+@ | 孩子 | das Kind/das Mädchen/der Junge
+@ | 出发和回来 | losfahren/zurückkommen/mitkommen/nach Hause
+prima | s | Das ist eine prima Idee! | 这是个好主意！
+das Team | s | Wir sind ein gutes Team. | 我们是一个好团队。
+wecken | s | Mama weckt die Kinder um sieben Uhr. | 妈妈七点叫醒孩子们。
+das Frühstück | s | Das Frühstück ist fertig! | 早餐准备好了！
+fertig | s | Bist du fertig? | 你好了吗？
+los sein | s | Was ist denn los? | 怎么了？
+schreiben | s | Ich schreibe einen Brief. | 我在写一封信。
+die Mathematik | s | Mathematik ist mein Lieblingsfach. | 数学是我最喜欢的科目。
+der Test | s | Morgen schreiben wir einen Test. | 明天我们有测验。
+pünktlich | s | Bitte sei pünktlich! | 请准时！
+auf jeden Fall | s | Ich komme auf jeden Fall! | 我一定来！
+schmecken | s | Der Kuchen schmeckt sehr gut. | 这蛋糕很好吃。
+schmecken | p | Schmeckt's? | 好吃吗？
+nach Hause | s | Um fünf Uhr gehe ich nach Hause. | 五点我回家。
+die Schule | s | Die Kinder gehen in die Schule. | 孩子们去上学。
+können | s | Kannst du schwimmen? – Ja, ich kann gut schwimmen. | 你会游泳吗？——会，我游得很好。
+können | p | Deutsch sprechen können | 会说德语
+krank | s | Ich bin krank und bleibe zu Hause. | 我病了，待在家里。
+der Arzt | s | Ich gehe zum Arzt. | 我去看医生。
+die Ärztin | s | Meine Schwester ist Ärztin. | 我姐姐是医生。
+backen | s | Am Sonntag backe ich einen Kuchen. | 星期天我烤一个蛋糕。
+singen | s | Das Mädchen singt sehr schön. | 这个女孩唱歌很好听。
+reiten | s | Meine Tochter kann reiten. | 我女儿会骑马。
+das Klavier | s | Ich lerne Klavier spielen. | 我在学弹钢琴。
+das Klavier | p | Klavier spielen | 弹钢琴
+malen | s | Die Kinder malen ein Bild. | 孩子们在画一幅画。
+der Ski | s | Im Winter fahren wir Ski. | 冬天我们去滑雪。
+der Ski | p | Ski fahren | 滑雪
+das Tennis | s | Spielst du gern Tennis? | 你喜欢打网球吗？
+das Tennis | p | Tennis spielen | 打网球
+wollen | s | Ich will Deutsch lernen. | 我想学德语。
+endlich | s | Endlich ist Wochenende! | 终于到周末了！
+das Lied | s | Wir singen ein Lied. | 我们唱一首歌。
+üben | s | Ich übe jeden Tag Deutsch. | 我每天练习德语。
+der Text | s | Bitte lesen Sie den Text. | 请您读这篇课文。
+die Übung | s | Die Übung ist leicht. | 这个练习很简单。
+der Brief | s | Ich schreibe meiner Oma einen Brief. | 我给奶奶写一封信。
+das Diktat | s | Heute schreiben wir ein Diktat. | 今天我们做听写。
+das Buch | s | Das Buch ist sehr interessant. | 这本书很有意思。
+schade | s | Du kannst nicht kommen? Schade! | 你不能来？真可惜！
+der Kilometer | s | Die Schule ist zwei Kilometer weit weg. | 学校在两公里外。
+die Kommunikation | s | Kommunikation ist sehr wichtig. | 交流非常重要。
+lieb | s | Liebe Anna, … | 亲爱的安娜，……
+das Mädchen | s | Das Mädchen ist sechs Jahre alt. | 这个女孩六岁。
+der Junge | s | Der Junge spielt Fußball. | 这个男孩在踢足球。
+die Klasse | s | In meiner Klasse sind 20 Kinder. | 我们班有 20 个孩子。
+das Schwimmbad | s | Wir gehen ins Schwimmbad. | 我们去游泳池。
+der Eintritt | s | Der Eintritt kostet fünf Euro. | 门票五欧元。
+losfahren | s | Wir fahren um acht Uhr los. | 我们八点出发。
+zurückkommen | s | Wann kommst du zurück? | 你什么时候回来？
+die Grundschule | s | Mein Sohn geht in die Grundschule. | 我儿子上小学。
+mitkommen | s | Kommst du mit ins Kino? | 你一起去看电影吗？
+der Unterricht | s | Der Unterricht beginnt um acht Uhr. | 课八点开始。
+leidtun | s | Es tut mir leid. | 我很抱歉。
+leidtun | p | Das tut mir leid. | 对此我很抱歉。

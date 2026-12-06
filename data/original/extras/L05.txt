@@ -1,0 +1,91 @@
+@ | 星期 | der Montag/der Dienstag/der Mittwoch/der Donnerstag/der Freitag/der Samstag/der Sonntag/das Wochenende/die Woche
+@ | 一天的时段 | der Morgen/der Vormittag/der Mittag/der Nachmittag/der Abend/die Nacht/der Tag
+@ | 报时 | die Uhr/um/halb/das Viertel/kurz/wann
+@ | 日常活动 | aufstehen/frühstücken/einkaufen/kochen/aufräumen/spazieren gehen/schlafen
+@ | 开门关门 | öffnen/schließen/geöffnet/geschlossen
+@ | 接送孩子 | bringen/abholen/der Kindergarten/die Kita
+@ | 问和答 | fragen/antworten
+@ | 朋友 | der Freund/die Freundin
+frühstücken | s | Ich frühstücke um sieben Uhr. | 我七点吃早餐。
+einkaufen | s | Am Samstag kaufe ich ein. | 星期六我去购物。
+einkaufen | p | einkaufen gehen | 去购物
+hören | s | Ich höre gern Musik. | 我喜欢听音乐。
+hören | p | Musik hören | 听音乐
+kochen | s | Am Abend koche ich für die Familie. | 晚上我给家人做饭。
+spazieren gehen | s | Am Sonntag gehen wir im Park spazieren. | 星期天我们去公园散步。
+aufräumen | s | Ich räume mein Zimmer auf. | 我收拾我的房间。
+aufstehen | s | Wann stehst du auf? – Um halb sieben. | 你几点起床？——六点半。
+gehen | s | Ich gehe heute ins Kino. | 我今天去电影院。
+gehen | p | Wie geht's? | 你好吗？
+oder | s | Kaffee oder Tee? | 咖啡还是茶？
+müde | s | Am Abend bin ich sehr müde. | 晚上我很累。
+anrufen | s | Ich rufe dich morgen an. | 我明天给你打电话。
+früh | s | Ich stehe früh auf. | 我起得很早。
+der Supermarkt | s | Der Supermarkt ist bis 22 Uhr geöffnet. | 超市营业到晚上十点。
+der Montag | s | Am Montag habe ich Deutschkurs. | 星期一我有德语课。
+der Montag | p | am Montag | 在星期一
+der Dienstag | s | Am Dienstag gehe ich zum Sport. | 星期二我去运动。
+der Mittwoch | s | Am Mittwoch ist die Bibliothek geschlossen. | 星期三图书馆关门。
+der Donnerstag | s | Der Termin ist am Donnerstag. | 预约在星期四。
+der Freitag | s | Am Freitag machen wir eine Party. | 星期五我们开派对。
+der Samstag | s | Am Samstag kaufe ich ein. | 星期六我去购物。
+der Sonntag | s | Am Sonntag schlafe ich lange. | 星期天我睡懒觉。
+wann | s | Wann beginnt der Film? | 电影什么时候开始？
+um | s | Der Kurs beginnt um neun Uhr. | 课程九点开始。
+die Uhr | s | Wie viel Uhr ist es? – Es ist drei Uhr. | 现在几点？——三点。
+die Uhr | p | Wie spät ist es? | 几点了？
+das Viertel | s | Es ist Viertel nach acht. | 现在是八点一刻。
+das Viertel | p | Viertel vor / nach | 差一刻 / 过一刻
+halb | s | Es ist halb zehn. | 现在九点半。
+kurz | s | Es ist kurz nach zwölf. | 现在刚过十二点。
+enden | s | Der Kurs endet um zwölf Uhr. | 课程十二点结束。
+die Party | s | Die Party beginnt um acht. | 派对八点开始。
+die Zeit | s | Hast du am Freitag Zeit? | 你星期五有空吗？
+die Zeit | p | Zeit haben | 有空
+die Hausaufgabe | s | Die Kinder machen Hausaufgaben. | 孩子们在做作业。
+die Mama | s | Mama, wann gehen wir? | 妈妈，我们什么时候走？
+schlafen | s | Das Baby schläft. | 宝宝在睡觉。
+die Woche | s | Ich gehe zweimal pro Woche schwimmen. | 我每周游两次泳。
+der Mittag | s | Am Mittag essen wir zusammen. | 中午我们一起吃饭。
+der Morgen | s | Am Morgen trinke ich Kaffee. | 早上我喝咖啡。
+der Abend | s | Am Abend sehe ich fern. | 晚上我看电视。
+der Nachmittag | s | Am Nachmittag gehe ich spazieren. | 下午我去散步。
+der Vormittag | s | Am Vormittag arbeite ich. | 上午我工作。
+die Nacht | s | In der Nacht schlafe ich. | 夜里我睡觉。
+das Kino | s | Gehen wir heute Abend ins Kino? | 我们今晚去看电影吗？
+das Kino | p | ins Kino gehen | 去看电影
+der Sport | s | Ich mache gern Sport. | 我喜欢运动。
+der Sport | p | Sport machen | 做运动
+trinken | s | Was trinkst du? – Einen Tee, bitte. | 你喝什么？——请来一杯茶。
+die Pizza | s | Wir essen heute Pizza. | 我们今天吃比萨。
+chatten | s | Am Abend chatte ich mit Freunden. | 晚上我和朋友网上聊天。
+geöffnet | s | Die Bäckerei ist ab sechs Uhr geöffnet. | 面包店六点开门。
+der Termin | s | Ich habe um zehn Uhr einen Termin. | 我十点有个预约。
+der Kindergarten | s | Mein Sohn geht in den Kindergarten. | 我儿子上幼儿园。
+das Geschäft | s | Die Geschäfte sind am Sonntag geschlossen. | 商店星期天关门。
+die Bibliothek | s | Ich lerne in der Bibliothek. | 我在图书馆学习。
+geschlossen | s | Die Praxis ist heute geschlossen. | 诊所今天不开门。
+öffnen | s | Der Supermarkt öffnet um acht Uhr. | 超市八点开门。
+schließen | s | Die Bibliothek schließt um 18 Uhr. | 图书馆下午六点关门。
+die Praxis | s | Die Praxis ist von acht bis zwölf Uhr geöffnet. | 诊所八点到十二点开门。
+der Tag | s | Guten Tag! Wie war dein Tag? | 你好！你今天过得怎么样？
+jeder | s | Ich lerne jeden Tag Deutsch. | 我每天学德语。
+jeder | p | jeden Tag | 每天
+die Kita | s | Die Kita öffnet um sieben Uhr. | 日托所七点开门。
+bringen | s | Ich bringe die Kinder in die Schule. | 我送孩子们去学校。
+abholen | s | Um vier Uhr hole ich meine Tochter ab. | 四点我去接女儿。
+mehr | s | Ich möchte mehr Zeit für Sport. | 我想有更多时间运动。
+das Beispiel | s | Hast du ein Beispiel? | 你有例子吗？
+zum Beispiel | s | Ich mache viel Sport, zum Beispiel Fußball. | 我做很多运动，比如足球。
+wieder | s | Morgen habe ich wieder Kurs. | 明天我又有课。
+der Freund | s | Mein Freund kommt aus Spanien. | 我的朋友来自西班牙。
+die Freundin | s | Ich gehe mit meiner Freundin ins Kino. | 我和我的女朋友去看电影。
+fragen | s | Darf ich etwas fragen? | 我可以问点事吗？
+antworten | s | Bitte antworten Sie schnell. | 请您尽快回答。
+total | s | Ich bin total müde. | 我累坏了。
+machen | s | Was machst du am Wochenende? | 你周末做什么？
+die Präsentation | s | Morgen habe ich eine Präsentation. | 明天我有一个报告。
+der Fußball | s | Am Samstag spielen wir Fußball. | 星期六我们踢足球。
+der Fußball | p | Fußball spielen | 踢足球
+das Wochenende | s | Schönes Wochenende! | 周末愉快！
+das Wochenende | p | am Wochenende | 在周末

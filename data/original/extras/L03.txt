@@ -1,0 +1,83 @@
+@ | 水果 | der Apfel/die Orange/die Birne/die Banane/das Obst
+@ | 蔬菜 | die Tomate/die Kartoffel/die Zwiebel/das Gemüse
+@ | 饮料 | der Tee/der Kaffee/der Saft/das Bier/der Wein/das Mineralwasser/das Wasser/die Milch
+@ | 肉和鱼 | das Fleisch/die Wurst/das Würstchen/das Hackfleisch/der Fisch
+@ | 烘焙 | das Mehl/die Butter/das Ei/der Zucker/die Sahne/das Brot/das Brötchen/der Kuchen/der Pfannkuchen/die Bäckerei
+@ | 调料 | das Salz/der Pfeffer/der Zucker
+@ | 重量和容量 | das Gramm/das Pfund/das Kilo/der Liter/die Flasche/die Dose
+@ | 钱 | der Euro/der Cent/der Preis/kosten
+@ | 买卖双方 | der Verkäufer/die Verkäuferin/der Kunde/die Kundin
+die Butter | s | Wir brauchen noch Butter. | 我们还需要黄油。
+das Mehl | s | Für den Kuchen brauche ich 500 Gramm Mehl. | 做蛋糕我需要 500 克面粉。
+die Milch | s | Ich trinke Kaffee mit Milch. | 我喝加牛奶的咖啡。
+die Schokolade | s | Die Kinder möchten Schokolade. | 孩子们想要巧克力。
+brauchen | s | Was brauchen wir für die Pfannkuchen? | 做煎饼我们需要什么？
+brauchen | p | Ich brauche … | 我需要……
+kaufen | s | Ich kaufe heute Obst und Gemüse. | 我今天买水果和蔬菜。
+kaufen | p | einkaufen gehen | 去购物
+der Hunger | s | Ich habe Hunger! | 我饿了！
+der Hunger | p | Hunger haben | 饿了
+der Euro | s | Das kostet zwei Euro. | 这个两欧元。
+das Fleisch | s | Ich esse kein Fleisch. | 我不吃肉。
+das Bier | s | Ein Bier, bitte! | 请来一杯啤酒！
+der Käse | s | Der Käse kommt aus der Schweiz. | 这奶酪来自瑞士。
+das Salz | s | Bitte noch ein bisschen Salz. | 请再加一点盐。
+der Tee | s | Möchten Sie Tee oder Kaffee? | 您想要茶还是咖啡？
+das Brot | s | Ich kaufe Brot in der Bäckerei. | 我在面包店买面包。
+der Wein | s | Der Wein aus Österreich ist sehr gut. | 奥地利的葡萄酒很好。
+das Mineralwasser | s | Eine Flasche Mineralwasser, bitte. | 请来一瓶矿泉水。
+der Reis | s | Wir essen oft Reis. | 我们经常吃米饭。
+der Fisch | s | Der Fisch ist heute im Sonderangebot. | 鱼今天特价。
+der Apfel | s | Ein Kilo Äpfel kostet 2,50 Euro. | 一公斤苹果 2.50 欧元。
+die Orange | s | Ich möchte drei Orangen. | 我想要三个橙子。
+der Kuchen | s | Der Kuchen schmeckt super! | 这蛋糕很好吃！
+der Kaffee | s | Ich trinke morgens Kaffee. | 我早上喝咖啡。
+der Saft | s | Die Kinder trinken Orangensaft. | 孩子们喝橙汁。
+das Brötchen | s | Ich hätte gern vier Brötchen. | 我想要四个小面包。
+das Würstchen | s | Die Würstchen sind lecker. | 这些小香肠很好吃。
+die Birne | s | Die Birnen sind heute billig. | 梨今天很便宜。
+die Tomate | s | Ein Kilo Tomaten, bitte. | 请来一公斤西红柿。
+die Kartoffel | s | Wir brauchen noch Kartoffeln. | 我们还需要土豆。
+der Joghurt | s | Ich esse Joghurt mit Obst. | 我吃酸奶配水果。
+die Zwiebel | s | Für das Rezept brauchen wir zwei Zwiebeln. | 这个菜谱需要两个洋葱。
+das Regal | s | Die Milch ist dort im Regal. | 牛奶在那边的货架上。
+der Preis | s | Der Preis ist gut. | 这个价格不错。
+der Cent | s | Das Brötchen kostet 40 Cent. | 小面包 40 欧分。
+der Prospekt | s | Im Prospekt sind viele Sonderangebote. | 广告单上有很多特价商品。
+das Sonderangebot | s | Die Butter ist im Sonderangebot. | 黄油在特价。
+das Lebensmittel | s | Wo kaufen Sie Lebensmittel? | 您在哪里买食品？
+wie viel | s | Wie viel kostet das? | 这个多少钱？
+kosten | s | Was kostet ein Liter Milch? | 一升牛奶多少钱？
+das Gramm | s | 200 Gramm Käse, bitte. | 请来 200 克奶酪。
+das Pfund | s | Ein Pfund Hackfleisch, bitte. | 请来一磅肉馅。
+der Liter | s | Wir brauchen zwei Liter Milch. | 我们需要两升牛奶。
+die Flasche | s | Eine Flasche Wein kostet acht Euro. | 一瓶葡萄酒八欧元。
+die Flasche | p | eine Flasche Wasser | 一瓶水
+die Dose | s | Ich kaufe eine Dose Tomaten. | 我买一罐西红柿。
+die Sahne | s | Möchtest du Kuchen mit Sahne? | 你想要加奶油的蛋糕吗？
+die Wurst | s | Die Wurst kommt aus Deutschland. | 这香肠来自德国。
+das Hackfleisch | s | Wie viel kostet das Hackfleisch? | 肉馅多少钱？
+der Verkäufer | s | Der Verkäufer ist sehr nett. | 这位售货员很友好。
+die Verkäuferin | s | Die Verkäuferin fragt: „Was möchten Sie?“ | 售货员问：“您想要什么？”
+der Kunde | s | Der Kunde möchte zwei Kilo Äpfel. | 这位顾客想要两公斤苹果。
+die Kundin | s | Die Kundin sucht die Butter. | 这位女顾客在找黄油。
+noch | s | Brauchen wir noch Eier? | 我们还需要鸡蛋吗？
+noch | p | Sonst noch etwas? | 还要别的吗？
+alle | s | Alle Brötchen sind weg. | 所有小面包都卖完了。
+möchten | s | Ich möchte ein Kilo Bananen. | 我想要一公斤香蕉。
+möchten | p | Was möchten Sie? | 您想要什么？
+finden | s | Ich finde den Zucker nicht. | 我找不到糖。
+finden | s | Ich finde den Laden super. | 我觉得这家店超棒。
+der Laden | s | Der Laden ist klein, aber gut. | 这家店很小，但是很好。
+das Obst | s | Obst ist gesund. | 水果有益健康。
+das Gemüse | s | Ich kaufe Gemüse auf dem Markt. | 我在市场买蔬菜。
+die Bäckerei | s | Die Bäckerei ist neben dem Supermarkt. | 面包店在超市旁边。
+das Rezept | s | Das Rezept ist ganz einfach. | 这个菜谱很简单。
+für | s | Das ist für dich. | 这是给你的。
+das Wasser | s | Ein Glas Wasser, bitte. | 请来一杯水。
+der Pfeffer | s | Salz und Pfeffer, bitte. | 请给我盐和胡椒。
+die Banane | s | Die Bananen sind im Sonderangebot. | 香蕉在特价。
+das Ei | s | Für die Pfannkuchen brauchen wir drei Eier. | 做煎饼我们需要三个鸡蛋。
+der Zucker | s | Trinkst du Tee mit Zucker? | 你喝茶加糖吗？
+der Pfannkuchen | s | Heute machen wir Pfannkuchen. | 今天我们做煎饼。
+das Kilo | s | Ein Kilo Kartoffeln kostet einen Euro. | 一公斤土豆一欧元。

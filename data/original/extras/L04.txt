@@ -1,0 +1,105 @@
+@ | 房间 | das Zimmer/die Küche/das Bad/der Flur/die Toilette/der Balkon/das Wohnzimmer/der Garten/die Garage
+@ | 家具 | die Möbel/der Schrank/das Sofa/der Tisch/der Stuhl/das Bett/der Sessel/der Teppich/die Lampe/der Schreibtisch
+@ | 电器 | das Gerät/der Kühlschrank/der Fernseher/das TV/der Herd/der Computer/das Handy
+@ | 颜色 | die Farbe/schwarz/grau/weiß/grün/braun/blau/rot/gelb
+@ | 反义词 | alt/neu/groß/klein/hell/dunkel/teuer/billig/schön/hässlich/schmal/breit
+@ | 长度和面积 | der Zentimeter/der Meter/der Quadratmeter
+@ | 租房 | die Wohnung/die Miete/vermieten/die Anzeige/möbliert/das Apartment/der Stock
+@ | 大约 | circa/ungefähr
+die Wohnung | s | Die Wohnung hat drei Zimmer. | 这套公寓有三个房间。
+die Wohnung | p | eine Wohnung suchen | 找房子
+die Lampe | s | Die Lampe ist neu. | 这盏灯是新的。
+das Zimmer | s | Das Zimmer ist hell und groß. | 这个房间又亮又大。
+die Küche | s | Die Küche ist klein, aber modern. | 厨房很小，但是很现代。
+das Bad | s | Das Bad hat eine Dusche. | 浴室有淋浴。
+alt | s | Das Haus ist sehr alt. | 这栋房子很旧。
+neu | s | Der Kühlschrank ist ganz neu. | 冰箱是全新的。
+groß | s | Das Wohnzimmer ist groß. | 客厅很大。
+klein | s | Mein Zimmer ist leider klein. | 可惜我的房间很小。
+hell | s | Die Wohnung ist schön hell. | 这套公寓很明亮。
+dunkel | s | Der Flur ist dunkel. | 走廊很暗。
+teuer | s | Die Wohnung ist zu teuer. | 这套公寓太贵了。
+billig | s | Das Sofa ist billig. | 这个沙发很便宜。
+schön | s | Der Balkon ist sehr schön. | 阳台很漂亮。
+hässlich | s | Die Lampe ist hässlich. | 这盏灯很丑。
+kennen | s | Kennst du Herrn Weber? | 你认识韦伯先生吗？
+der Flur | s | Die Garderobe ist im Flur. | 衣帽架在走廊里。
+die Toilette | s | Wo ist die Toilette? | 厕所在哪里？
+der Balkon | s | Die Wohnung hat einen Balkon. | 这套公寓有一个阳台。
+das Wohnzimmer | s | Das Sofa steht im Wohnzimmer. | 沙发在客厅里。
+das Haus | s | Wir wohnen in einem Haus mit Garten. | 我们住在一栋带花园的房子里。
+hier | s | Hier ist die Küche. | 这里是厨房。
+dort | s | Dort ist das Bad. | 那里是浴室。
+aber | s | Die Wohnung ist schön, aber teuer. | 这套公寓很漂亮，但是很贵。
+nicht | s | Das Zimmer ist nicht groß. | 这个房间不大。
+der Monat | s | Die Miete ist 800 Euro im Monat. | 房租每月 800 欧元。
+der Monat | p | im Monat | 每月
+schmal | s | Der Flur ist lang und schmal. | 走廊又长又窄。
+richtig | s | Ist das richtig? | 这对吗？
+breit | s | Das Bett ist 1,40 Meter breit. | 这张床宽 1.40 米。
+der Schrank | s | Der Schrank ist zu groß für das Zimmer. | 这个柜子对这个房间来说太大了。
+der Kühlschrank | s | Die Milch ist im Kühlschrank. | 牛奶在冰箱里。
+das Sofa | s | Das Sofa ist sehr bequem. | 这个沙发很舒服。
+der Tisch | s | Der Tisch ist aus Holz. | 这张桌子是木头的。
+der Stuhl | s | Wir brauchen noch zwei Stühle. | 我们还需要两把椅子。
+das Bett | s | Das Bett ist neu. | 这张床是新的。
+der Fernseher | s | Der Fernseher ist kaputt. | 电视机坏了。
+die Dusche | s | Das Bad hat keine Badewanne, nur eine Dusche. | 浴室没有浴缸，只有淋浴。
+der Herd | s | Der Herd ist in der Küche. | 灶台在厨房里。
+die Badewanne | s | Ich möchte eine Wohnung mit Badewanne. | 我想要一套有浴缸的公寓。
+der Teppich | s | Der Teppich ist rot. | 地毯是红色的。
+der Sessel | s | Der Sessel ist alt, aber schön. | 这把扶手椅旧了，但很漂亮。
+die Möbel | s | Die Möbel sind modern. | 这些家具很现代。
+das Gerät | s | Alle Geräte sind neu. | 所有的电器都是新的。
+gefallen | s | Die Wohnung gefällt mir sehr. | 我很喜欢这套公寓。
+gefallen | p | Das gefällt mir. | 我喜欢这个。
+die Farbe | s | Welche Farbe hat das Sofa? | 沙发是什么颜色？
+ganz | s | Die Küche ist ganz neu. | 厨房是全新的。
+modern | s | Die Lampe ist sehr modern. | 这盏灯很现代。
+schwarz | s | Der Tisch ist schwarz. | 这张桌子是黑色的。
+grau | s | Das Sofa ist grau. | 沙发是灰色的。
+weiß | s | Die Küche ist weiß. | 厨房是白色的。
+grün | s | Der Garten ist schön grün. | 花园绿油油的。
+braun | s | Der Schrank ist braun. | 柜子是棕色的。
+blau | s | Mein Zimmer ist blau. | 我的房间是蓝色的。
+rot | s | Ich finde den roten Sessel toll. | 我觉得那把红色扶手椅很棒。
+gelb | s | Die Lampe ist gelb. | 这盏灯是黄色的。
+der Zentimeter | s | Der Tisch ist 80 Zentimeter breit. | 这张桌子宽 80 厘米。
+mal | s | Das Zimmer ist vier mal fünf Meter groß. | 这个房间四乘五米大。
+mal | p | Moment mal! | 等一下！
+das Handy | s | Wo ist mein Handy? | 我的手机在哪里？
+die Arbeit | s | Die Wohnung ist nah bei meiner Arbeit. | 这套公寓离我工作的地方很近。
+die Anzeige | s | Ich lese die Anzeigen im Internet. | 我在网上看广告。
+nett | s | Der Vermieter ist sehr nett. | 房东很友好。
+das Ehepaar | s | Ein junges Ehepaar sucht eine Wohnung. | 一对年轻夫妇在找房子。
+suchen | s | Ich suche eine Wohnung mit Balkon. | 我在找一套带阳台的公寓。
+der Garten | s | Die Kinder spielen im Garten. | 孩子们在花园里玩。
+vermieten | s | Wir vermieten eine Wohnung. | 我们出租一套公寓。
+das Apartment | s | Das Apartment ist klein, aber hell. | 这个小公寓很小，但很亮。
+der Raum | s | Die Wohnung hat vier Räume. | 这套公寓有四个房间。
+der Stock | s | Ich wohne im zweiten Stock. | 我住在三楼。
+circa | s | Die Wohnung hat circa 60 Quadratmeter. | 这套公寓大约 60 平方米。
+privat | s | Das ist eine private Anzeige. | 这是一则私人广告。
+ab sofort | s | Die Wohnung ist ab sofort frei. | 这套公寓即日起可入住。
+maximal | s | Die Miete ist maximal 700 Euro. | 房租最多 700 欧元。
+der Anruf | s | Danke für Ihren Anruf! | 谢谢您的来电！
+möbliert | s | Das Zimmer ist möbliert. | 这个房间带家具。
+das TV | s | Im Zimmer ist ein TV. | 房间里有一台电视。
+die Garage | s | Das Haus hat eine Garage. | 这栋房子有一个车库。
+der Quadratmeter | s | Wie viele Quadratmeter hat die Wohnung? | 这套公寓有多少平方米？
+nur | s | Die Wohnung kostet nur 500 Euro. | 这套公寓只要 500 欧元。
+die Miete | s | Die Miete ist zu hoch. | 房租太高了。
+bezahlen | s | Ich bezahle die Miete im Monat. | 我按月付房租。
+verkaufen | s | Wir verkaufen unser Sofa. | 我们要卖掉我们的沙发。
+etwas | s | Ich möchte etwas fragen. | 我想问点事情。
+der Computer | s | Der Computer steht auf dem Schreibtisch. | 电脑放在书桌上。
+der Schreibtisch | s | Ich brauche einen Schreibtisch. | 我需要一张书桌。
+heute | s | Heute sehen wir die Wohnung. | 今天我们去看房子。
+also | s | Also, die Wohnung hat drei Zimmer. | 那么，这套公寓有三个房间。
+ungefähr | s | Das Zimmer ist ungefähr 20 Quadratmeter groß. | 这个房间大约 20 平方米。
+der Meter | s | Der Garten ist zehn Meter lang. | 花园长十米。
+lang | s | Das Sofa ist zwei Meter lang. | 这个沙发长两米。
+genau | s | Genau! Das ist richtig. | 没错！这是对的。
+sehen | s | Können wir die Wohnung heute sehen? | 我们今天可以看看这套公寓吗？
+hoch | s | Das Haus ist sehr hoch. | 这栋房子很高。
+morgen | s | Morgen kaufen wir einen Tisch. | 明天我们去买一张桌子。

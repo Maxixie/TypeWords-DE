@@ -1,0 +1,100 @@
+@ | 天气 | das Wetter/die Sonne/der Regen/der Schnee/der Wind/die Wolke/die Temperatur/der Wetterbericht
+@ | 天气动词 | scheinen/regnen/schneien
+@ | 天气形容词 | sonnig/bewölkt/windig/warm/kalt/heiß/angenehm
+@ | 季节 | der Frühling/der Sommer
+@ | 温度 | das Grad/plus/minus/die Temperatur
+@ | 快餐 | der Hamburger/die Pommes frites/der Ketchup/die Cola/die Portion
+@ | 餐厅 | die Speisekarte/die Speise/das Getränk/der Salat/der Schinken
+@ | 业余活动 | wandern/tanzen/schwimmen/grillen/lesen/sammeln/fotografieren/das Hobby/die Freizeit
+@ | 频率 | immer/oft/vielleicht
+der Ausflug | s | Am Sonntag machen wir einen Ausflug. | 星期天我们去郊游。
+der Ausflug | p | einen Ausflug machen | 去郊游
+das Auto | s | Wir fahren mit dem Auto. | 我们开车去。
+wandern | s | Im Sommer wandern wir in den Bergen. | 夏天我们在山里徒步。
+telefonieren | s | Ich telefoniere jeden Tag mit meiner Mutter. | 我每天和妈妈打电话。
+die Sonne | s | Heute scheint die Sonne. | 今天阳光明媚。
+scheinen | s | Die Sonne scheint den ganzen Tag. | 太阳照了一整天。
+regnen | s | Es regnet schon wieder. | 又下雨了。
+viel | s | Im Herbst regnet es viel. | 秋天经常下雨。
+die Wolke | s | Am Himmel sind viele Wolken. | 天上有很多云。
+losgehen | s | Wann geht es los? – Um neun Uhr. | 什么时候出发？——九点。
+vergessen | s | Ich habe den Regenschirm vergessen. | 我忘带雨伞了。
+der Durst | s | Ich habe Durst. Hast du Wasser? | 我渴了。你有水吗？
+der Durst | p | Durst haben | 口渴
+das Wetter | s | Wie ist das Wetter heute? | 今天天气怎么样？
+das Grad | s | Es ist 25 Grad warm. | 气温 25 度。
+warm | s | Heute ist es schön warm. | 今天很暖和。
+windig | s | Am Meer ist es oft windig. | 海边经常刮风。
+kalt | s | Im Winter ist es kalt. | 冬天很冷。
+schneien | s | Im Januar schneit es oft. | 一月份经常下雪。
+bewölkt | s | Morgen ist es bewölkt. | 明天多云。
+der Wetterbericht | s | Der Wetterbericht sagt: Morgen regnet es. | 天气预报说：明天下雨。
+die Mitte | s | In der Mitte von Deutschland ist es sonnig. | 德国中部天气晴朗。
+überall | s | Heute regnet es überall. | 今天到处都在下雨。
+die Temperatur | s | Die Temperaturen liegen bei 20 Grad. | 气温在 20 度左右。
+steigen | s | Morgen steigen die Temperaturen. | 明天气温上升。
+sonnig | s | Am Wochenende wird es sonnig. | 周末天气晴朗。
+leicht | s | Das ist ganz leicht! | 这很简单！
+bleiben | s | Bei Regen bleiben wir zu Hause. | 下雨我们就待在家里。
+bleiben | p | zu Hause bleiben | 待在家里
+der Regen | s | Wir gehen trotz Regen spazieren. | 尽管下雨我们还是去散步。
+der Schnee | s | Die Kinder spielen im Schnee. | 孩子们在雪里玩。
+plus | s | Morgen sind es plus fünf Grad. | 明天零上五度。
+minus | s | In der Nacht sind es minus zwei Grad. | 夜里零下二度。
+das Radio | s | Ich höre den Wetterbericht im Radio. | 我在收音机里听天气预报。
+das Internet | s | Ich suche das im Internet. | 我在网上搜一下。
+der Sommer | s | Im Sommer gehe ich oft schwimmen. | 夏天我经常去游泳。
+heiß | s | Heute ist es sehr heiß. | 今天很热。
+der Frühling | s | Im Frühling ist es angenehm warm. | 春天暖和宜人。
+der Wind | s | Der Wind ist heute sehr stark. | 今天风很大。
+angenehm | s | Das Wetter ist sehr angenehm. | 天气很舒适。
+die Speisekarte | s | Die Speisekarte, bitte! | 请给我菜单！
+der Hamburger | s | Ich nehme einen Hamburger. | 我要一个汉堡包。
+die Speise | s | Die Speisen hier sind sehr gut. | 这里的菜很好吃。
+die Pommes frites | s | Eine Portion Pommes frites, bitte. | 请来一份炸薯条。
+die Portion | s | Eine große Portion Salat, bitte. | 请来一大份沙拉。
+der Ketchup | s | Pommes mit Ketchup, bitte! | 请来薯条配番茄酱！
+der Salat | s | Ich esse gern Salat. | 我喜欢吃沙拉。
+der Schinken | s | Ich möchte ein Brötchen mit Schinken. | 我想要一个夹火腿的小面包。
+das Getränk | s | Welche Getränke haben Sie? | 你们有什么饮料？
+die Cola | s | Eine Cola, bitte. | 请来一杯可乐。
+doch | s | Trinkst du keinen Kaffee? – Doch! | 你不喝咖啡吗？——喝啊！
+lieber | s | Ich trinke lieber Tee. | 我更喜欢喝茶。
+nehmen | s | Ich nehme die Pizza. | 我要比萨。
+warum | s | Warum kommst du nicht mit? | 你为什么不一起来？
+der Hund | s | Unser Hund heißt Bello. | 我们的狗叫贝罗。
+das Eis | s | Im Sommer essen wir gern Eis. | 夏天我们喜欢吃冰淇淋。
+tanzen | s | Am Samstag gehen wir tanzen. | 星期六我们去跳舞。
+schwimmen | s | Ich schwimme gern im See. | 我喜欢在湖里游泳。
+treffen | s | Ich treffe meine Freunde im Café. | 我在咖啡馆和朋友见面。
+das Fahrrad | s | Ich fahre mit dem Fahrrad zur Arbeit. | 我骑自行车去上班。
+fahren | s | Wir fahren am Wochenende an den See. | 周末我们开车去湖边。
+fahren | p | Fahrrad fahren | 骑自行车
+grillen | s | Im Sommer grillen wir im Garten. | 夏天我们在花园里烧烤。
+die Freizeit | s | Was machst du in deiner Freizeit? | 你业余时间做什么？
+das Hobby | s | Mein Hobby ist Fotografieren. | 我的爱好是拍照。
+lesen | s | Ich lese gern Krimis. | 我喜欢读侦探小说。
+der Krimi | s | Am Abend sehe ich einen Krimi. | 晚上我看一部侦探片。
+der Film | s | Der Film ist sehr spannend. | 这部电影很精彩。
+wichtig | s | Das ist sehr wichtig! | 这非常重要！
+der Grill | s | Der Grill ist im Garten. | 烤架在花园里。
+sammeln | s | Mein Sohn sammelt Steine. | 我儿子收集石头。
+der Beruf | s | Was sind Sie von Beruf? | 您是做什么工作的？
+das Foto | s | Das Foto ist sehr schön. | 这张照片很漂亮。
+das Foto | p | ein Foto machen | 拍一张照片
+besonders | s | Ich mag besonders den Sommer. | 我特别喜欢夏天。
+fotografieren | s | Ich fotografiere gern Wolken. | 我喜欢拍云。
+der Spaß | s | Tanzen macht Spaß! | 跳舞很有趣！
+der Spaß | p | Viel Spaß! | 玩得开心！
+das Smartphone | s | Ich fotografiere mit dem Smartphone. | 我用智能手机拍照。
+dumm | s | So ein dummes Wetter! | 这天气真糟糕！
+oft | s | Ich gehe oft schwimmen. | 我经常去游泳。
+meinen | s | Was meinst du? | 你觉得呢？
+der Würfel | s | Du bist dran. Hier ist der Würfel. | 轮到你了。骰子给你。
+das Spiel | s | Das Spiel macht viel Spaß. | 这个游戏很好玩。
+leider | s | Ich habe leider keine Zeit. | 可惜我没空。
+das Problem | s | Kein Problem! | 没问题！
+immer | s | Am Sonntag schlafe ich immer lange. | 星期天我总是睡懒觉。
+vielleicht | s | Vielleicht regnet es morgen. | 明天也许会下雨。
+einfach | s | Das Rezept ist ganz einfach. | 这个菜谱很简单。
+schnell | s | Komm schnell! | 快来！
