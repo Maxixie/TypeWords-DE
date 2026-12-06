@@ -5,7 +5,7 @@ import SettingItem from './SettingItem.vue'
 import SoundMasterControl from './SoundMasterControl.vue'
 import { useSettingStore } from '@/core/stores/setting.ts'
 import { ENV, SoundFileOptions } from '@/core/config/env.ts'
-import { getBrowserKey, getAudioFileUrl, usePlayAudio } from '@/core/hooks/sound.ts'
+import { getBrowserKey, getAudioFileUrl, getGermanTtsLang, usePlayAudio } from '@/core/hooks/sound.ts'
 import {
   useSoundMasterSettings,
   SOUND_VOLUME_ITEMS,
@@ -38,7 +38,7 @@ onMounted(() => {
   const load = () => {
     ttsVoiceList.value = speechSynthesis
       .getVoices()
-      .filter(v => v.lang.startsWith('en'))
+      .filter(v => v.lang.toLowerCase().startsWith('de'))
       .sort((a, b) => (b.localService ? 0 : 1) - (a.localService ? 0 : 1))
     ttsSelectKey.value++
   }
@@ -64,13 +64,13 @@ const currentTtsVoice = computed({
   },
 })
 
-const exampleText = 'How are you? I am fine, thank you. And you?'
+const exampleText = 'Guten Tag! Wie geht es Ihnen? Mir geht es gut, danke.'
 
 function previewTtsVoice(voiceName: string) {
   if (typeof speechSynthesis === 'undefined') return
   speechSynthesis.cancel()
   const msg = new SpeechSynthesisUtterance(exampleText)
-  msg.lang = 'en-US'
+  msg.lang = getGermanTtsLang(settingStore.soundType)
   msg.volume = settingStore.sentenceSoundVolume / 100
   msg.rate = settingStore.sentenceSoundSpeed
   const voice = ttsVoiceList.value.find(v => v.name === voiceName)
@@ -111,8 +111,9 @@ function previewTtsVoice(voiceName: string) {
     </SettingItem>
     <SettingItem :title="$t('pronunciation_accent')" :desc="$t('pronunciation_accent_desc')">
       <Select v-model="settingStore.soundType" :placeholder="$t('please_select')" class="w-50!">
-        <Option :label="$t('us_accent')" value="us" />
-        <Option :label="$t('uk_accent')" value="uk" />
+        <Option :label="$t('de_accent')" value="de" />
+        <Option :label="$t('at_accent')" value="at" />
+        <Option :label="$t('ch_accent')" value="ch" />
       </Select>
     </SettingItem>
     <SettingItem v-if="showVolumeSubsInSections" :title="$t('volume')">

@@ -2,7 +2,7 @@ import { onMounted, watchEffect } from 'vue'
 import { useSettingStore } from '../stores/setting'
 import { ref } from 'vue'
 
-import { ENV, PronunciationApi, SoundFileOptions } from '../config/env'
+import { ENV, SoundFileOptions } from '../config/env'
 import { Toast } from '@/base'
 
 /**
@@ -209,25 +209,14 @@ export function usePlayWordAudio() {
       }, 5000)
     }
     // console.log('playAudio-handle', handle, playbackRate)
-    let url = `${PronunciationApi}${word}&type=2`
-    if (settingStore.soundType === 'uk') {
-      url = `${PronunciationApi}${word}&type=1`
-    }
     let onended = () => {
       if (generation !== wordPlaybackGeneration) return
       onEnd?.()
     }
-    wordAudio.onended = onended
-    wordAudio.onplay = () => onPlay?.()
-    wordAudio.onerror = () => {
-      if (generation !== wordPlaybackGeneration) return
-      const ttsPlay = useTTsPlayAudio()
-      ttsPlay(word, { rate: playbackRate, onEnd: onended })
-    }
-    wordAudio.src = url
-    wordAudio.volume = settingStore.wordSoundVolume / 100
-    wordAudio.playbackRate = playbackRate
-    void wordAudio.play()
+    // 德语版：没有免费稳定的德语真人发音接口，统一使用浏览器自带的德语 TTS（de-DE / de-AT / de-CH）
+    const ttsPlay = useTTsPlayAudio()
+    onPlay?.()
+    ttsPlay(word, { rate: playbackRate, onEnd: onended })
   }
 
   return playAudio
@@ -263,7 +252,7 @@ export function useTTsPlayAudio() {
     msg.rate = options.rate ?? settingStore.wordSoundSpeed
     msg.volume = options.volume ?? settingStore.wordSoundVolume / 100
     msg.pitch = options.pitch ?? 1
-    msg.lang = options.lang ?? 'en-US'
+    msg.lang = options.lang ?? getGermanTtsLang(settingStore.soundType)
     msg.onend = () => options.onEnd?.()
     msg.onerror = () => options.onEnd?.()
     getVoicesAsync().then((voices: any[]) => {
@@ -279,16 +268,26 @@ export function useTTsPlayAudio() {
           return
         }
       }
-      // 回退：优先找 Emma / US，否则取第一个英文声色
-      let voiceList = voices.filter(v => v.lang === 'en-US')
+      // 回退：优先匹配所选地区（de-DE / de-AT / de-CH），否则取任意德语声色，优先本地声色
+      const norm = (l: string) => (l || '').replace('_', '-').toLowerCase()
+      const wanted = norm(msg.lang)
+      let voiceList = voices.filter(v => norm(v.lang) === wanted)
+      if (!voiceList.length) voiceList = voices.filter(v => norm(v.lang).startsWith('de'))
       if (voiceList && voiceList.length) {
-        msg.voice = voiceList.find(v => v.name.includes('US') || v.name.includes('Emma')) ?? voiceList[0]
+        msg.voice =
+          voiceList.find(v => /Google|Anna|Katja|Conrad|Petra|Markus|Hedda|Helena/.test(v.name)) ?? voiceList[0]
       }
       speechSynthesis.speak(msg)
     })
   }
 
   return play
+}
+
+export function getGermanTtsLang(soundType?: string) {
+  if (soundType === 'at') return 'de-AT'
+  if (soundType === 'ch') return 'de-CH'
+  return 'de-DE'
 }
 
 export function usePlayAudio(url: string) {

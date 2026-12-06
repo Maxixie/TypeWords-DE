@@ -320,14 +320,14 @@ useEvents([
         <div
           class="phonetic"
           :class="effective.isWordMasked && 'word-shadow'"
-          v-if="settingStore.soundType === 'uk' && word.phonetic0"
+          v-if="word.phonetic0"
         >
           / {{ word.phonetic0 }} /
         </div>
         <div
           class="phonetic"
           :class="effective.isWordMasked && 'word-shadow'"
-          v-if="settingStore.soundType === 'us' && word.phonetic1"
+          v-if="word.phonetic1 && word.phonetic1 !== word.phonetic0"
         >
           / {{ word.phonetic1 }} /
         </div>

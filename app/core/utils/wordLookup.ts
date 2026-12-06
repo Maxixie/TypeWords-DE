@@ -10,7 +10,7 @@ export interface WordLookupResolution {
 }
 
 export function stripWordPunctuation(word: string): string {
-  return word.replace(/^[^a-zA-Z0-9]+|[^a-zA-Z0-9]+$/g, '')
+  return word.replace(/^[^\p{L}\p{M}0-9]+|[^\p{L}\p{M}0-9]+$/gu, '')
 }
 
 export function normalizeWordForLookup(raw: string): string[] {
@@ -37,11 +37,12 @@ export async function resolveWordLookup(rawWord: string): Promise<WordLookupReso
 export function splitEnglishText(text: string): { text: string; isWord: boolean }[] {
   if (!text) return []
   const tokens: { text: string; isWord: boolean }[] = []
-  const regex = /[a-zA-Z]+(?:'[a-zA-Z]+)?|[^a-zA-Z]+/g
+  // 德语：字母包含 ä ö ü ß 等 Unicode 字母
+  const regex = /[\p{L}\p{M}]+(?:['’-][\p{L}\p{M}]+)*|[^\p{L}\p{M}]+/gu
   let match: RegExpExecArray | null
   while ((match = regex.exec(text)) !== null) {
     const token = match[0]
-    tokens.push({ text: token, isWord: /[a-zA-Z]/.test(token) })
+    tokens.push({ text: token, isWord: /\p{L}/u.test(token) })
   }
   return tokens
 }
@@ -51,17 +52,24 @@ function escapeRegExp(string: string): string {
 }
 
 export function getWordRegexes(word: string): RegExp[] {
-  const normalized = word.trim().toLowerCase()
+  // 德语名词在词库中带冠词（der Hund），高亮时只匹配名词本身
+  const normalized = word
+    .trim()
+    .replace(/^(der|die|das)\s+/i, '')
+    .replace(/^sich\s+/i, '')
+    .toLowerCase()
   if (!normalized) return []
-  const escaped = escapeRegExp(normalized)
-  const patterns = [
-    `\\b${escaped}\\b`,
-    `\\b${escaped}s\\b`,
-    `\\b${escaped}es\\b`,
-    `\\b${escaped}ed\\b`,
-    `\\b${escaped}ing\\b`,
-  ]
-  return Array.from(new Set(patterns)).map(pattern => new RegExp(pattern, 'gi'))
+  const stems = new Set([normalized])
+  // 动词词干：gehen → geh（匹配 geht / gehst），wandern → wander
+  if (normalized.length > 4 && normalized.endsWith('en')) stems.add(normalized.slice(0, -2))
+  else if (normalized.length > 4 && /[lr]n$/.test(normalized)) stems.add(normalized.slice(0, -1))
+  const escaped = Array.from(stems)
+    .sort((a, b) => b.length - a.length)
+    .map(escapeRegExp)
+    .join('|')
+  // 德语常见词尾变化：-e -en -er -es -s -n -em -ern -st -t -te -ten -est -et
+  const pattern = `(?<![\\p{L}])(?:${escaped})(?:e|en|er|es|s|n|em|ern|st|t|te|ten|est|et)?(?![\\p{L}])`
+  return [new RegExp(pattern, 'giu')]
 }
 
 /** 判断单个 token 是否为目标单词（含常见变形），逻辑与 SentenceHightLightWord 一致 */

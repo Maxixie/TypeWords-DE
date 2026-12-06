@@ -45,15 +45,15 @@ export function parseSentence(sentence: string) {
     }
 
     // 3) 带点缩写或多段缩写（U.S. U.S.A. e.g. i.e. Ph.D.）
-    m = rest.match(/^[A-Za-z]+(?:\.[A-Za-z]+)+\.?/)
+    m = rest.match(/^[\p{L}]+(?:\.[\p{L}]+)+\.?/u)
     if (m) {
       tokens.push({ word: m[0], start: i, end: i + m[0].length, type: PracticeArticleWordType.Word })
       i += m[0].length
       continue
     }
 
-    // 4) 单词（包含撇号/连字符，如 it's, o'clock, we'll, mother-in-law）
-    m = rest.match(/^[A-Za-z0-9]+(?:[\'\-][A-Za-z0-9]+)*/)
+    // 4) 单词（包含撇号/连字符和德语变音字母，如 gibt's, E-Mail, Straße, Mädchen）
+    m = rest.match(/^[\p{L}\p{M}0-9]+(?:[\'\-][\p{L}\p{M}0-9]+)*/u)
     if (m) {
       tokens.push({ word: m[0], start: i, end: i + m[0].length, type: PracticeArticleWordType.Word })
       i += m[0].length
@@ -62,7 +62,7 @@ export function parseSentence(sentence: string) {
 
     // 5) 其它可视符号（标点）——单字符处理（连续标点会被循环拆为单字符）
     //    包括：.,!?;:"'()-[]{}<>/\\@#%^&*~`等非单词非空白字符
-    if (/[^\w\s]/.test(ch)) {
+    if (/[^\p{L}\p{M}\d_\s]/u.test(ch)) {
       tokens.push({ word: ch, start: i, end: i + 1, type: PracticeArticleWordType.Symbol })
       i += 1
       continue
@@ -194,6 +194,20 @@ export function splitEnArticle2(text: string): string {
     'U.S',
     'U.K',
     'etc',
+    // 德语常见缩写
+    'z.B',
+    'd.h',
+    'u.a',
+    'usw',
+    'bzw',
+    'ca',
+    'Nr',
+    'Hr',
+    'Fr',
+    'Str',
+    'evtl',
+    'ggf',
+    'vgl',
   ]
 
   function isSentenceEnd(text, idx) {
@@ -211,7 +225,7 @@ export function splitEnArticle2(text: string): string {
   }
 
   function normalizeQuotes(text) {
-    const isWord = ch => /\w/.test(ch)
+    const isWord = ch => /[\p{L}\p{M}\d]/u.test(ch)
     let res = []
     let singleOpen = false
     let doubleOpen = false
@@ -285,7 +299,7 @@ export function splitEnArticle2(text: string): string {
       let cur = sentences[i]
       if (i + 1 < sentences.length) {
         const nxt = sentences[i + 1]
-        if (/['"”’)\]]$/.test(cur) && /^[a-z]|^(I|You|She|He|They|We)\b/i.test(nxt)) {
+        if (/['"”’)\]]$/.test(cur) && /^\p{Ll}/u.test(nxt)) {
           finalSentences.push(cur + ' ' + nxt)
           i += 2
           continue

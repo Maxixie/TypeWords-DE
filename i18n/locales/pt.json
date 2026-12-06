@@ -1,6 +1,6 @@
 {
 	"app_desc": "Aprenda inglês, uma tecla de cada vez, um pequeno progresso de cada vez — uma ferramenta de código aberto para praticar palavras e artigos",
-	"app_name": "Type Words",
+	"app_name": "TypeWords DE",
 	"start_word_practice": "Iniciar prática de palavras",
 	"start_article_practice": "Iniciar prática de artigos",
 	"home_word_practice": "Prática de palavras",
@@ -812,5 +812,10 @@
 	"spell": "Soletrar",
 	"listen": "Ditado",
 	"dictation": "Escrita de memória",
-	"identify": "Autoavaliação"
+	"identify": "Autoavaliação",
+	"de_accent": "Germany (de-DE)",
+	"at_accent": "Austria (de-AT)",
+	"ch_accent": "Switzerland (de-CH)",
+	"loose_umlaut": "Lenient umlaut matching",
+	"loose_umlaut_desc": "When enabled you can type a / o / u / s instead of ä / ö / ü / ß, so no German keyboard is required. The correct letter is still displayed."
 }

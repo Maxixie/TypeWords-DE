@@ -1,6 +1,6 @@
 {
 	"app_desc": "英語を学ぼう、一打ずつ、少しずつ上達する、オープンソースの単語と文章練習ツール",
-	"app_name": "Type Words",
+	"app_name": "TypeWords DE",
 	"start_word_practice": "単語練習を開始",
 	"start_article_practice": "文章練習を開始",
 	"home_word_practice": "単語練習",
@@ -812,5 +812,10 @@
 	"spell": "スペル",
 	"listen": "書き取り",
 	"dictation": "暗記書き",
-	"identify": "自己テスト"
+	"identify": "自己テスト",
+	"de_accent": "Germany (de-DE)",
+	"at_accent": "Austria (de-AT)",
+	"ch_accent": "Switzerland (de-CH)",
+	"loose_umlaut": "Lenient umlaut matching",
+	"loose_umlaut_desc": "When enabled you can type a / o / u / s instead of ä / ö / ü / ß, so no German keyboard is required. The correct letter is still displayed."
 }

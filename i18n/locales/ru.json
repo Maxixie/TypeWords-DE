@@ -1,6 +1,6 @@
 {
 	"app_desc": "Учите английский по одному нажатию за раз, с каждым шагом — немного вперед: инструмент с открытым исходным кодом для тренировки слов и статей",
-	"app_name": "Type Words",
+	"app_name": "TypeWords DE",
 	"start_word_practice": "Начать практику слов",
 	"start_article_practice": "Начать практику статей",
 	"home_word_practice": "Практика слов",
@@ -812,5 +812,10 @@
 	"spell": "Правописание",
 	"listen": "Диктант",
 	"dictation": "Письмо по памяти",
-	"identify": "Самопроверка"
+	"identify": "Самопроверка",
+	"de_accent": "Germany (de-DE)",
+	"at_accent": "Austria (de-AT)",
+	"ch_accent": "Switzerland (de-CH)",
+	"loose_umlaut": "Lenient umlaut matching",
+	"loose_umlaut_desc": "When enabled you can type a / o / u / s instead of ä / ö / ü / ß, so no German keyboard is required. The correct letter is still displayed."
 }

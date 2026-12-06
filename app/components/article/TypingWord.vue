@@ -1,4 +1,5 @@
 <script setup lang="tsx">
+import { isGermanCharMatch } from '@/core/utils/german.ts'
 import { useSettingStore } from '@/core/stores/setting.ts'
 import Space from './Space.vue'
 
@@ -14,7 +15,7 @@ const props = defineProps<{
 const settingStore = useSettingStore()
 
 function compare(a: string, b: string) {
-  return settingStore.ignoreCase ? a.toLowerCase() === b.toLowerCase() : a === b
+  return isGermanCharMatch(a, b, settingStore.ignoreCase)
 }
 
 const isHide = $computed(() => {

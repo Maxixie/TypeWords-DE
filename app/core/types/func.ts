@@ -63,7 +63,7 @@ export function getDefaultDict(val: Partial<Dict> = {}): Dict {
     tags: [],
     translateLanguage: '',
     type: DictType.word,
-    language: 'en',
+    language: 'de',
     lastLearnIndex: 0,
     perDayStudyNumber: 20,
     custom: false,

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { getDwdsUrl, getGermanDictUrl } from '@/core/utils/german.ts'
 import { BaseIcon, Close, VolumeIcon } from '@/base'
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
@@ -14,16 +15,14 @@ const settingStore = useSettingStore()
 const playWordAudio = usePlayWordAudio()
 const popover = ref<HTMLElement | null>(null)
 const dictionaryTabs = [
-  { value: 'youdao', label: '有道词典' },
-  { value: 'iciba', label: '金山词霸' },
+  { value: 'leo', label: 'LEO 德汉' },
+  { value: 'dwds', label: 'DWDS 德德' },
 ] as const
-const activeDictionary = ref<(typeof dictionaryTabs)[number]['value']>('youdao')
+const activeDictionary = ref<(typeof dictionaryTabs)[number]['value']>('leo')
 const dictionaryLabel = computed(() => dictionaryTabs.find(tab => tab.value === activeDictionary.value)!.label)
 const dictionaryUrl = computed(() => {
-  const word = encodeURIComponent(wordLookupState.queryWord)
-  return activeDictionary.value === 'iciba'
-    ? `https://www.iciba.com/word?w=${word}`
-    : `https://dict.youdao.com/result?word=${word}&lang=en`
+  const word = wordLookupState.queryWord
+  return activeDictionary.value === 'dwds' ? getDwdsUrl(word) : getGermanDictUrl(word)
 })
 
 const isExternalLookup = computed(() => !wordLookupState.loading && wordLookupState.notFound)
@@ -112,7 +111,7 @@ onUnmounted(() => {
 watch(
   () => [wordLookupState.visible, wordLookupState.loading, wordLookupState.queryWord],
   () => {
-    activeDictionary.value = 'youdao'
+    activeDictionary.value = 'leo'
   }
 )
 
@@ -194,10 +193,10 @@ watch(
         <template v-else-if="wordLookupState.data">
           <div class="flex items-center gap-1 flex-wrap pr-7">
             <span class="text-lg font-medium">{{ wordLookupState.data.word }}</span>
-            <span v-if="settingStore.soundType === 'uk' && wordLookupState.data.phonetic0" class="text-sm color-gray">
+            <span v-if="wordLookupState.data.phonetic0" class="text-sm color-gray">
               /{{ wordLookupState.data.phonetic0 }}/
             </span>
-            <span v-if="settingStore.soundType === 'us' && wordLookupState.data.phonetic1" class="text-sm color-gray">
+            <span v-if="wordLookupState.data.phonetic1 && wordLookupState.data.phonetic1 !== wordLookupState.data.phonetic0" class="text-sm color-gray">
               /{{ wordLookupState.data.phonetic1 }}/
             </span>
             <VolumeIcon :cb="() => playWordAudio(wordLookupState.data!.word)" />

@@ -7,6 +7,8 @@
  *
  * 可单独使用（练习单句），也可由父组件组装 N 个（练习文章）。
  */
+import { isGermanCharMatch, resolveTypedChar } from '@/core/utils/german.ts'
+import { isHighlightToken } from '@/core/utils/wordLookup.ts'
 import { nextTick, onUnmounted, watch } from 'vue'
 import Space from '@/components/article/Space.vue'
 import TypingArticleWord from './TypingArticleWord.vue'
@@ -77,7 +79,7 @@ let words = $computed(() => props.sentence.words ?? [])
 let currentWord = $computed(() => words[wordIndex] ?? null)
 
 function compareText(a: string, b: string) {
-  return settingStore.ignoreCase ? a.toLowerCase() === b.toLowerCase() : a === b
+  return isGermanCharMatch(a, b, settingStore.ignoreCase)
 }
 
 function isCurrent(w: number) {
@@ -192,8 +194,8 @@ function onTyping(e: KeyboardEvent) {
     }
     // 正常逐字符输入
     else {
-      const letter = e.key
       const targetChar = word.word[stringIndex] ?? ''
+      const letter = resolveTypedChar(e.key, targetChar, settingStore.ignoreCase)
       const isRight = compareText(letter, targetChar)
 
       if (!isRight) {
@@ -370,7 +372,7 @@ function getWordIsDictation(word: ArticleWord, index: number) {
   if (
     isCurrent(index) &&
     !isSpace &&
-    props.highlightWords.includes(word.word.toLowerCase()) &&
+    props.highlightWords.some(h => isHighlightToken(word.word, h)) &&
     props.isHighlightWordsMask &&
     props.active
   ) {
@@ -412,7 +414,7 @@ function play() {
             :is-dictation="getWordIsDictation(word, w)"
             :word="word"
             :is-typing="isCurrent(w) && !isSpace && active"
-            :isHighLight="highlightWords.includes(word.word.toLowerCase())"
+            :isHighLight="highlightWords.some(h => isHighlightToken(word.word, h))"
             :isHighlightWordsMask="isHighlightWordsMask"
           />
           <span class="border-bottom" v-if="getWordIsDictation(word, w)"></span>

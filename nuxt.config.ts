@@ -17,7 +17,7 @@ try {
   latestCommitTime = 'unknown'
 }
 
-const siteOrigin = (process.env.ORIGIN || 'https://typewords.cc').replace(/\/$/, '')
+const siteOrigin = (process.env.ORIGIN || 'https://maxixie.github.io/TypeWords-DE').replace(/\/$/, '')
 
 function normalizeBaseURL(baseURL: string = '/') {
   if (!baseURL) return '/'
@@ -54,7 +54,7 @@ export default defineNuxtConfig({
     baseURL: appBaseURL,
     // keepalive: true,
     head: {
-      title: 'Type Words — 免费英语单词练习 | Free English Typing Practice', // default fallback title
+      title: 'TypeWords DE — 德语单词与文章打字练习 | Deutsch tippen & lernen', // default fallback title
       htmlAttrs: {
         lang: 'zh-CN',
       },
@@ -66,10 +66,6 @@ export default defineNuxtConfig({
     '/words': { ssr: false },
     '/articles': { ssr: false },
     '/setting': { ssr: false },
-    '/book/nce1': { prerender: true },
-    '/book/nce2': { prerender: true },
-    '/book/nce3': { prerender: true },
-    '/book/nce4': { prerender: true },
   },
   vite: {
     plugins: [
@@ -131,8 +127,8 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       apiBase: process.env.API_BASE || 'http://localhost/',
-      origin: process.env.ORIGIN || 'https://typewords.cc',
-      host: process.env.HOST || 'typewords.cc',
+      origin: process.env.ORIGIN || 'https://maxixie.github.io/TypeWords-DE',
+      host: process.env.HOST || 'maxixie.github.io',
       passwordRsaPublicKey: process.env.VITE_PASSWORD_RSA_PUBLIC_KEY || '',
       latestCommitHash: latestCommitHash + (process.env.NODE_ENV === 'production' ? '' : ' (dev)'),
       latestCommitTime: latestCommitTime,

@@ -2,6 +2,7 @@
  * @deprecated 此 composable 存在响应式链断裂问题，已被 SentencePractice 组件的内置状态方案替代。
  * 请勿在新代码中使用。直接使用 SentencePractice.vue（接收 text: string prop）即可。
  */
+import { isGermanCharMatch, resolveTypedChar } from '@/core/utils/german.ts'
 import { computed, onUnmounted, reactive, watch, type Ref } from 'vue'
 import { PracticeArticleWordType } from '@/core/types/enum.ts'
 import type { ArticleWord } from '@/core/types/types.ts'
@@ -50,7 +51,7 @@ export function useSentenceTypingFlow(options: SentenceTypingFlowOptions) {
   const currentWord = computed(() => words.value[state.wordIndex] ?? null)
 
   function compareText(input: string, target: string) {
-    return settingStore.ignoreCase ? input.toLowerCase() === target.toLowerCase() : input === target
+    return isGermanCharMatch(input, target, settingStore.ignoreCase)
   }
 
   function isSkippableWord(word?: ArticleWord | null) {
@@ -161,7 +162,7 @@ export function useSentenceTypingFlow(options: SentenceTypingFlowOptions) {
         }
       } else {
         const targetChar = word.word[state.stringIndex] ?? ''
-        const letter = getEventLetter(e, targetChar)
+        const letter = resolveTypedChar(getEventLetter(e, targetChar), targetChar, settingStore.ignoreCase)
         if (!letter || letter.length > 1) return
 
         const isRight = compareText(letter, targetChar)

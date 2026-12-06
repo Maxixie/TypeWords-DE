@@ -1,21 +1,22 @@
 //@ts-ignore
 import VueVirtualScroller from 'vue-virtual-scroller'
-import { ENV } from '@/core/config/env.ts'
+import { watch } from 'vue'
+import { useSettingStore } from '@/core/stores/setting.ts'
+import { setLooseUmlaut } from '@/core/utils/german.ts'
 import { withAppBaseURL } from '@/core/utils/base-url'
 
 export default defineNuxtPlugin(async nuxtApp => {
-  if (
-    !location.href.includes('localhost') &&
-    !location.href.includes('192.168') &&
-    !location.href.includes('172.16') &&
-    !location.href.includes('10.0')
-  ) {
-    ;(function () {
-      var t = document.createElement('script')
-      t.src = ENV.LIBS_URL + 't.js?t=' + Date.now()
-      document.head.appendChild(t)
-    })()
-  }
+  // 德语版：已移除上游项目的统计脚本（51.la / 百度统计 / umami），如需统计请自行添加
+
+  // 同步「变音字母宽松匹配」设置到输入判定工具
+  nuxtApp.hook('app:mounted', () => {
+    const settingStore = useSettingStore()
+    watch(
+      () => settingStore.looseUmlaut,
+      v => setLooseUmlaut(v !== false),
+      { immediate: true }
+    )
+  })
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {

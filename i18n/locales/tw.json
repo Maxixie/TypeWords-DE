@@ -1,6 +1,6 @@
 {
 	"app_desc": "學習英語，一次敲擊，一點進步，開源單詞與文章練習工具",
-	"app_name": "Type Words",
+	"app_name": "TypeWords DE",
 	"start_word_practice": "開始單詞練習",
 	"start_article_practice": "開始文章練習",
 	"home_word_practice": "單詞練習",
@@ -416,9 +416,9 @@
 	"play_sentence": "播放句子",
 	"grammar_analysis": "語法分析",
 	"copied_open_grammar": "已複製！隨後將打開語法分析網站！",
-	"youdao_translate": "有道詞典翻譯",
-	"translate_word": "翻譯單詞",
-	"translate_sentence": "翻譯句子",
+	"youdao_translate": "查词 / 翻译",
+	"translate_word": "LEO 德汉词典查词",
+	"translate_sentence": "DeepL 翻译句子",
 	"restart_practice": "重新練習",
 	"next_article": "下一篇",
 	"learning_record": "學習記錄",
@@ -812,5 +812,10 @@
 	"spell": "拼寫",
 	"listen": "聽寫",
 	"dictation": "默寫",
-	"identify": "自測"
+	"identify": "自測",
+	"de_accent": "德国（de-DE）",
+	"at_accent": "奥地利（de-AT）",
+	"ch_accent": "瑞士（de-CH）",
+	"loose_umlaut": "变音字母宽松匹配",
+	"loose_umlaut_desc": "开启后，没有德语键盘也能练习：可以用 a / o / u / s 代替 ä / ö / ü / ß，界面上仍显示正确的字母。使用德语键盘或 macOS 的 Option+U 也可以直接输入变音字母"
 }

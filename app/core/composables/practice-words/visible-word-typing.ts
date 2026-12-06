@@ -1,3 +1,5 @@
+import { isGermanCharMatch, resolveTypedChar } from '../../utils/german'
+
 export interface PracticeInputCharacterState {
   character: string
   isCorrect: boolean
@@ -40,13 +42,12 @@ export function normalizePracticeInputCharacter(event: PracticeKeyboardInput, ta
   if (characterCodeMap[targetCharacter]?.includes(event.code)) {
     return targetCharacter
   }
-  return event.key
+  return resolveTypedChar(event.key, targetCharacter, false)
 }
 
 export function isPracticeCharacterCorrect(input: string, target: string | undefined, ignoreCase: boolean): boolean {
   if (target === undefined) return false
-  if (!ignoreCase) return input === target
-  return input.localeCompare(target, undefined, { sensitivity: 'accent', usage: 'search' }) === 0
+  return isGermanCharMatch(input, target, ignoreCase)
 }
 
 export function getPracticeInputCharacterStates(

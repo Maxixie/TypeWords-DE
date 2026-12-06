@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { getGermanDictUrl, getSentenceTranslateUrl } from '@/core/utils/german.ts'
+import { isGermanCharMatch, resolveTypedChar } from '@/core/utils/german.ts'
 import { BaseButton, Toast, VolumeIcon } from '@/base'
 import { openWordCollectPicker } from '@/core/hooks/useWordCollectPicker.ts'
 import { usePlayBeep, usePlayKeyboardAudio, usePlayWordAudio } from '@/core/hooks/sound'
@@ -18,7 +20,6 @@ import { _dateFormat, _nextTick, isMobile, msToHourMinute, total, debounce } fro
 import { emitter, EventKey, useEvents } from '@/core/utils/eventBus'
 import ContextMenu from '@imengyu/vue3-context-menu'
 import '@imengyu/vue3-context-menu/lib/vue3-context-menu.css'
-import nlp from 'compromise/three'
 import { nanoid } from 'nanoid'
 import { inject, onMounted, onUnmounted, watch } from 'vue'
 
@@ -433,16 +434,11 @@ function onTyping(e: KeyboardEvent) {
       //   isTyping = false
       //   return onTyping(e)
       // }
-      let letter = e.key
       let key = currentWord.word[stringIndex]
+      let letter = resolveTypedChar(e.key, key, settingStore.ignoreCase)
       // console.log('key', key,)
 
-      let isRight = false
-      if (settingStore.ignoreCase) {
-        isRight = key.toLowerCase() === letter.toLowerCase()
-      } else {
-        isRight = key === letter
-      }
+      let isRight = isGermanCharMatch(letter, key, settingStore.ignoreCase)
       if (!isRight) {
         if (currentWord.type === PracticeArticleWordType.Word) {
           emit('wrong', currentWord)
@@ -616,15 +612,7 @@ function onContextMenu(e: MouseEvent, sentence: Sentence, i, j, w) {
         onClick: () => {
           let word = props.article.sections[i][j].words[w]
           let text = word.word
-          let doc = nlp(text)
-          // 优先判断是不是动词
-          if (doc.verbs().found) {
-            text = doc.verbs().toInfinitive().text()
-          }
-          // 如果是名词（复数 → 单数）
-          if (doc.nouns().found) {
-            text = doc.nouns().toSingular().text()
-          }
+          // 德语词形还原较复杂，这里直接收藏原词，用户可在弹窗中修改
           if (!text.length) text = word.word
           setTimeout(() => {
             openWordCollectPicker(getDefaultWord({ word: text, id: nanoid() }), { x: e.x, y: e.y })
@@ -666,30 +654,19 @@ function onContextMenu(e: MouseEvent, sentence: Sentence, i, j, w) {
         },
       },
       {
-        label: $t('grammar_analysis'),
-        onClick: () => {
-          navigator.clipboard.writeText(sentence.text).then(r => {
-            Toast.success($t('copied_open_grammar'))
-            setTimeout(() => {
-              window.open('https://enpuz.com/')
-            }, 1000)
-          })
-        },
-      },
-      {
         label: $t('youdao_translate'),
         children: [
           {
             label: $t('translate_word'),
             onClick: () => {
               let word = props.article.sections[i][j].words[w]
-              window.open(`https://www.youdao.com/result?word=${word.word}&lang=en`, '_blank')
+              window.open(getGermanDictUrl(word.word), '_blank')
             },
           },
           {
             label: $t('translate_sentence'),
             onClick: () => {
-              window.open(`https://www.youdao.com/result?word=${sentence.text}&lang=en`, '_blank')
+              window.open(getSentenceTranslateUrl(sentence.text), '_blank')
             },
           },
         ],

@@ -174,7 +174,6 @@ export function useEventListener(type: string, listener: EventListenerOrEventLis
       const handleCompositionStart = () => {
         // console.log('handleCompositionStart',Date.now())
         isComposing = true
-        Toast.warning('请切换到英文输入')
       }
 
       const handleCompositionEnd = (event: CompositionEvent) => {
@@ -182,6 +181,10 @@ export function useEventListener(type: string, listener: EventListenerOrEventLis
         if (!event.data) {
           hiddenInput.value = ' '
           return
+        }
+        // macOS 死键（Option+U 再按 a 得到 ä）也会触发 composition，只有中日文输入法才提示
+        if (/[\u3040-\u30ff\u3400-\u9fff]/.test(event.data)) {
+          Toast.warning('请关闭中文输入法（可使用德语或英文键盘）')
         }
         for (const char of event.data) {
           const keyCode = char === ' ' ? 32 : char.toUpperCase().charCodeAt(0)
@@ -343,8 +346,12 @@ export function useStartKeyboardEventListener() {
         shortcutEvent.map(s => emitter.emit(s, e))
       } else {
         // 非英文模式下，输入区域的 keyCode 均为 229时，
+        // 德语：死键（如 macOS 上 Option+U）只是前缀，不作为输入
+        if (e.key === 'Dead') return
         if (
           ((e.keyCode >= 65 && e.keyCode <= 90) ||
+            // 德语键盘上的 ä ö ü ß 以及通过死键/国际键盘输入的其他字母
+            (e.key?.length === 1 && /\p{L}/u.test(e.key)) ||
             (e.keyCode >= 48 && e.keyCode <= 57) ||
             (e.keyCode >= 96 && e.keyCode <= 105) ||
             // 空格键已经在上面处理过了

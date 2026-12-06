@@ -29,7 +29,7 @@ const DefaultDictForm = {
   category: '',
   tags: [],
   translateLanguage: 'zh-CN',
-  language: 'en',
+  language: 'de',
   type: DictType.article,
 }
 let dictForm: any = $ref(cloneDeep(DefaultDictForm))

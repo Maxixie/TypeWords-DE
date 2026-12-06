@@ -1,6 +1,6 @@
 {
 	"app_desc": "영어를 배우세요, 한 번의 타자마다, 조금씩 나아가는, 오픈소스 단어 및 문장 연습 도구",
-	"app_name": "Type Words",
+	"app_name": "TypeWords DE",
 	"start_word_practice": "단어 연습 시작",
 	"start_article_practice": "문장 연습 시작",
 	"home_word_practice": "단어 연습",
@@ -812,5 +812,10 @@
 	"spell": "철자",
 	"listen": "받아쓰기",
 	"dictation": "암기 쓰기",
-	"identify": "자가 진단"
+	"identify": "자가 진단",
+	"de_accent": "Germany (de-DE)",
+	"at_accent": "Austria (de-AT)",
+	"ch_accent": "Switzerland (de-CH)",
+	"loose_umlaut": "Lenient umlaut matching",
+	"loose_umlaut_desc": "When enabled you can type a / o / u / s instead of ä / ö / ü / ß, so no German keyboard is required. The correct letter is still displayed."
 }

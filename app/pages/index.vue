@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { APP_NAME, GITHUB, Origin } from '@/core/config/env.ts'
 import { BaseIcon } from '@/base'
+import { isGermanCharMatch, resolveTypedChar } from '@/core/utils/german.ts'
 import { usePlayBeep, usePlayCorrect, usePlayKeyboardAudio } from '@/core/hooks/sound.ts'
 
 definePageMeta({ layout: 'empty' })
@@ -11,7 +12,7 @@ onMounted(() => {
 
 const { t } = useI18n()
 
-const typingWords = ['abandon', 'persevere', 'eloquent', 'diligent', 'profound', 'innovation']
+const typingWords = ['die Straße', 'das Mädchen', 'der Schlüssel', 'übermorgen', 'gemütlich', 'die Zukunft']
 let typingCursor = $ref(true)
 
 function startTypingAnimation() {
@@ -45,39 +46,39 @@ function startTypingAnimation() {
 // ── 首屏打字 Demo（PC 端，轻量自包含，不依赖 store）──
 const demoWords = $computed(() => [
   {
-    word: 'persevere',
-    phonetic: '/ˌpɜːrsɪˈvɪər/',
-    trans: t('demo_word_persevere_trans'),
+    word: 'die Straße',
+    phonetic: '/ˈʃtʁaːsə/',
+    trans: 'n. 街道，马路（复数：die Straßen）',
     examples: [
-      { en: 'You must persevere if you want to succeed.', zh: t('demo_word_persevere_ex1') },
-      { en: 'She persevered through years of hardship.', zh: t('demo_word_persevere_ex2') },
+      { en: 'Die Straße ist heute sehr ruhig.', zh: '今天这条街很安静。' },
+      { en: 'Wir wohnen in der gleichen Straße.', zh: '我们住在同一条街上。' },
     ],
   },
   {
-    word: 'eloquent',
-    phonetic: '/ˈeləkwənt/',
-    trans: t('demo_word_eloquent_trans'),
+    word: 'das Mädchen',
+    phonetic: '/ˈmɛːtçən/',
+    trans: 'n. 女孩（复数：die Mädchen）',
     examples: [
-      { en: 'He gave an eloquent speech at the ceremony.', zh: t('demo_word_eloquent_ex1') },
-      { en: 'Her eloquent writing moved the audience deeply.', zh: t('demo_word_eloquent_ex2') },
+      { en: 'Das Mädchen liest ein Buch.', zh: '那个女孩在看书。' },
+      { en: 'Die Mädchen spielen im Garten.', zh: '女孩们在花园里玩。' },
     ],
   },
   {
-    word: 'diligent',
-    phonetic: '/ˈdɪlɪdʒənt/',
-    trans: t('demo_word_diligent_trans'),
+    word: 'gemütlich',
+    phonetic: '/ɡəˈmyːtlɪç/',
+    trans: 'adj. 舒适的，惬意的',
     examples: [
-      { en: 'A diligent student always finishes homework on time.', zh: t('demo_word_diligent_ex1') },
-      { en: 'He was diligent in his research and rarely took breaks.', zh: t('demo_word_diligent_ex2') },
+      { en: 'Das Café ist klein, aber gemütlich.', zh: '这家咖啡馆很小，但很舒适。' },
+      { en: 'Wir hatten einen gemütlichen Abend.', zh: '我们度过了一个惬意的晚上。' },
     ],
   },
   {
-    word: 'profound',
-    phonetic: '/prəˈfaʊnd/',
-    trans: t('demo_word_profound_trans'),
+    word: 'übermorgen',
+    phonetic: '/ˈyːbɐˌmɔʁɡn̩/',
+    trans: 'adv. 后天',
     examples: [
-      { en: 'Reading widely has a profound effect on vocabulary.', zh: t('demo_word_profound_ex1') },
-      { en: 'The discovery had a profound impact on modern science.', zh: t('demo_word_profound_ex2') },
+      { en: 'Übermorgen fahren wir nach Berlin.', zh: '后天我们去柏林。' },
+      { en: 'Kannst du übermorgen kommen?', zh: '你后天能来吗？' },
     ],
   },
 ])
@@ -110,8 +111,8 @@ function onDemoKey(e: KeyboardEvent) {
   const target = demoWord.word
   const pos = demoInput.length
   if (demoWrong) return
-  if (e.key.toLowerCase() === target[pos].toLowerCase()) {
-    demoInput += e.key
+  if (isGermanCharMatch(e.key, target[pos], true)) {
+    demoInput += resolveTypedChar(e.key, target[pos], true)
     demoWrong = ''
     playDemoKeyboard()
     if (demoInput.length === target.length) {
@@ -156,7 +157,7 @@ let mobileMenuOpen = $ref(false)
 
 useSeoMeta({
   title: () => 'TypeWords',
-  ogUrl: 'https://typewords.cc/',
+  ogUrl: Origin,
 })
 </script>
 
@@ -206,7 +207,6 @@ useSeoMeta({
             <BaseIcon title="Github" noBg>
               <IconSimpleIconsGithub />
             </BaseIcon>
-            <span class="text-xl">9k</span>
           </a>
           <!-- Mobile menu button -->
           <button
@@ -254,7 +254,7 @@ useSeoMeta({
                     d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
                   />
                 </svg>
-                9k+ GitHub Stars · {{ $t('hero_badge') }}
+                {{ $t('hero_badge') }}
               </a>
             </div>
 
@@ -309,18 +309,6 @@ useSeoMeta({
                 class="flex items-center gap-3 bg-[rgba(234,179,8,.08)] border border-[rgba(234,179,8,.35)] text-[#92400e] rounded-xl px-4 py-3 leading-[1.6] text-left"
               >
                 <span class="text-[.84rem]">{{ $t('mobile_not_optimized') }}</span>
-              </div>
-            </div>
-
-            <div class="mini-qr-card w-full box-border mb-3 flex sm:hidden">
-              <NuxtImg
-                src="/imgs/mini.png"
-                :alt="$t('mini_program')"
-                class="w-24 h-24 rounded-xl shrink-0 border border-[var(--hw-border)]"
-              />
-              <div class="flex flex-col gap-0.5 flex-1 min-w-0">
-                <div class="text-lg font-semibold text-[var(--hw-text)]">{{ $t('mini_program') }}</div>
-                <div class="text-sm text-[var(--hw-text-3)] leading-[1.5]">{{ $t('mini_program_desc') }}</div>
               </div>
             </div>
 
@@ -511,19 +499,6 @@ useSeoMeta({
                     ></span>
                   </div>
                 </div>
-              </div>
-            </div>
-
-            <!-- ── 小程序码 — 独立卡片（不再混入 CTA 按钮旁） ── -->
-            <div class="mini-qr-card w-full box-border flex">
-              <NuxtImg
-                src="/imgs/mini.png"
-                :alt="$t('mini_program')"
-                class="w-24 h-24 rounded-xl shrink-0 border border-[var(--hw-border)]"
-              />
-              <div class="flex flex-col gap-0.5 flex-1 min-w-0">
-                <div class="text-lg font-semibold text-[var(--hw-text)]">{{ $t('mini_program') }}</div>
-                <div class="text-sm text-[var(--hw-text-3)] leading-[1.5]">{{ $t('mini_program_desc') }}</div>
               </div>
             </div>
           </div>

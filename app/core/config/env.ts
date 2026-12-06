@@ -2,12 +2,15 @@ import { offset } from '@floating-ui/dom'
 //这里合并导入，打包会报错
 import { ShortcutKey, WordPracticeMode, WordPracticeStage } from '../types/enum.ts'
 
-export const GITHUB = 'https://github.com/zyronon/TypeWords'
-export const Host = 'typewords.cc'
+// 德语版仓库
+export const GITHUB = 'https://github.com/Maxixie/TypeWords-DE'
+// 上游项目（英语版），本项目基于它修改，遵循 GPL-3.0
+export const UPSTREAM_GITHUB = 'https://github.com/zyronon/TypeWords'
+export const Host = 'maxixie.github.io'
 export const Old_Host = '2study.top'
-export const EMAIL = 'zyronon@163.com'
-export const Origin = `https://${Host}`
-export const APP_NAME = 'Type Words'
+export const EMAIL = ''
+export const Origin = 'https://maxixie.github.io/TypeWords-DE'
+export const APP_NAME = 'TypeWords DE'
 export const IS_DEV = import.meta.env.MODE === 'development'
 
 const common = {
@@ -94,7 +97,6 @@ export const LIB_JS_URL = {
   JSZIP: `${ENV.LIBS_URL}/jszip.min.js`,
   XLSX: `${ENV.LIBS_URL}/xlsx.full.min.js`,
 }
-export const PronunciationApi = 'https://dict.youdao.com/dictvoice?audio='
 export const DefaultShortcutKeyMap = {
   [ShortcutKey.EditArticle]: 'Ctrl+E',
   [ShortcutKey.PlayWordPronunciation]: 'Ctrl+P',

@@ -127,7 +127,7 @@ const sentence = $computed(() => {
           <div class="flex flex-col flex-1 space-y-3">
             <!-- 顶部用户信息 -->
             <div class="flex items-center">
-              <div class="ml-auto text-xs">Type Words | 英语学习</div>
+              <div class="ml-auto text-xs">TypeWords DE | 德语学习</div>
             </div>
 
             <div class="bg-gray-900/30 py-4 center flex-col rounded-2xl">
@@ -166,7 +166,7 @@ const sentence = $computed(() => {
           <div class="bg-gray-900/30 py-4 rounded-2xl p-4">
             <div class="flex justify-between items-end">
               <div class="space-y-2">
-                <div class="font-bold text-2xl">Type Words</div>
+                <div class="font-bold text-2xl">TypeWords DE</div>
                 <div class="text-base">{{ Origin }}</div>
                 <div class="text-xs">一次敲击，一点进步，开源单词学习工具</div>
               </div>
@@ -191,19 +191,19 @@ const sentence = $computed(() => {
           </div>
           <div class="flex items-start">
             <span class="mr-2">🚀</span>
-            在 {{ APP_NAME }}，学习英语也能成为超酷的事情！
+            在 {{ APP_NAME }}，学习德语也能成为超酷的事情！
           </div>
           <div class="flex items-start">
             <span class="mr-2">📸</span>
-            快来分享你的学习图片，让你的进步刷屏朋友圈，成为最受瞩目的英语学霸！😎
+            快来分享你的学习图片，让你的进步刷屏朋友圈，成为最受瞩目的德语学霸！😎
           </div>
           <div class="flex items-start">
             <span class="mr-2">💪</span>
-            这不只是简单的打卡，更是你秀出英语实力的舞台！
+            这不只是简单的打卡，更是你秀出德语实力的舞台！
           </div>
           <div class="flex items-start">
             <span class="mr-2">🔥</span>
-            分享你的学习记录，收获朋友们的点赞和认可，让你的朋友圈也掀起一股英语学习的热潮！
+            分享你的学习记录，收获朋友们的点赞和认可，让你的朋友圈也掀起一股德语学习的热潮！
           </div>
         </div>
 

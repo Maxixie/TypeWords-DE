@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const route = useRoute()
 const runtimeConfig = useRuntimeConfig()
-const siteOrigin = String(runtimeConfig.public.origin || 'https://typewords.cc').replace(/\/$/, '')
+const siteOrigin = String(runtimeConfig.public.origin || 'https://maxixie.github.io/TypeWords-DE').replace(/\/$/, '')
 
 const canonicalURL = $computed(() => new URL(route.path, `${siteOrigin}/`).toString())
 

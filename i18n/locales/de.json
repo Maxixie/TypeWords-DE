@@ -1,6 +1,6 @@
 {
 	"app_desc": "Lerne Englisch, eine Taste nach der anderen, mit jedem Anschlag ein kleines Stück voran — ein Open-Source-Werkzeug zum Üben von Wörtern und Texten",
-	"app_name": "Type Words",
+	"app_name": "TypeWords DE",
 	"start_word_practice": "Wortübung starten",
 	"start_article_practice": "Artikelübung starten",
 	"home_word_practice": "Wortübung",
@@ -233,7 +233,7 @@
 	"simple_word_list": "Liste einfacher Wörter",
 	"words_comma_separated": "Trennen Sie mehrere Wörter mit englischen Kommas",
 	"sound_effect": "Soundeffekte",
-	"pronunciation_accent": "Ausspracheakzent für Wörter/Sätze",
+	"pronunciation_accent": "Aussprache-Region",
 	"pronunciation_accent_desc": "Gilt nur für Wörter; Artikel verwenden fest einen amerikanischen Akzent.",
 	"please_select": "Bitte auswählen",
 	"us_accent": "Amerikanischer Akzent",
@@ -416,9 +416,9 @@
 	"play_sentence": "Satz abspielen",
 	"grammar_analysis": "Grammatikanalyse",
 	"copied_open_grammar": "Kopiert! Die Grammatik-Analyse-Website wird gleich geöffnet!",
-	"youdao_translate": "Youdao-Wörterbuch-Übersetzung",
-	"translate_word": "Wort übersetzen",
-	"translate_sentence": "Satz übersetzen",
+	"youdao_translate": "Wörterbuch / Übersetzen",
+	"translate_word": "Im LEO-Wörterbuch nachschlagen",
+	"translate_sentence": "Satz mit DeepL übersetzen",
 	"restart_practice": "Übung neu starten",
 	"next_article": "Nächster Artikel",
 	"learning_record": "Lernverlauf",
@@ -812,5 +812,10 @@
 	"spell": "Buchstabieren",
 	"listen": "Diktat",
 	"dictation": "Auswendischreiben",
-	"identify": "Selbsttest"
+	"identify": "Selbsttest",
+	"de_accent": "Deutschland (de-DE)",
+	"at_accent": "Österreich (de-AT)",
+	"ch_accent": "Schweiz (de-CH)",
+	"loose_umlaut": "Umlaute tolerant prüfen",
+	"loose_umlaut_desc": "Wenn aktiviert, kannst du a / o / u / s statt ä / ö / ü / ß tippen – ganz ohne deutsche Tastatur."
 }

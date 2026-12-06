@@ -65,8 +65,9 @@ function eventCheck(e) {
         <label class="item-title">{{ $t('pronunciation_accent') }}</label>
         <div class="wrapper">
           <Select v-model="settingStore.soundType" @toggle="selectToggle" placeholder="请选择" size="small">
-            <Option label="美音" value="us" />
-            <Option label="英音" value="uk" />
+            <Option :label="$t('de_accent')" value="de" />
+            <Option :label="$t('at_accent')" value="at" />
+            <Option :label="$t('ch_accent')" value="ch" />
           </Select>
         </div>
       </div>

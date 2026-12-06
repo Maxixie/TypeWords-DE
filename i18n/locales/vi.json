@@ -1,6 +1,6 @@
 {
 	"app_desc": "Học tiếng Anh từng phím một, mỗi lần gõ là một chút tiến bộ — công cụ mã nguồn mở để luyện tập từ vựng và bài viết",
-	"app_name": "Type Words",
+	"app_name": "TypeWords DE",
 	"start_word_practice": "Bắt đầu luyện từ vựng",
 	"start_article_practice": "Bắt đầu luyện bài viết",
 	"home_word_practice": "Luyện từ vựng",
@@ -812,5 +812,10 @@
 	"spell": "Đánh vần",
 	"listen": "Nghe - viết",
 	"dictation": "Viết từ trí nhớ",
-	"identify": "Tự kiểm tra"
+	"identify": "Tự kiểm tra",
+	"de_accent": "Germany (de-DE)",
+	"at_accent": "Austria (de-AT)",
+	"ch_accent": "Switzerland (de-CH)",
+	"loose_umlaut": "Lenient umlaut matching",
+	"loose_umlaut_desc": "When enabled you can type a / o / u / s instead of ä / ö / ü / ß, so no German keyboard is required. The correct letter is still displayed."
 }

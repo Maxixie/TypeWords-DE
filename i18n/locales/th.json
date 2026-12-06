@@ -1,6 +1,6 @@
 {
 	"app_desc": "เรียนภาษาอังกฤษทีละคีย์ ความก้าวหน้าเล็กน้อยในทุกครั้ง เครื่องมือฝึกฝนคำศัพท์และบทความแบบโอเพนซอร์ส",
-	"app_name": "Type Words",
+	"app_name": "TypeWords DE",
 	"start_word_practice": "เริ่มฝึกคำศัพท์",
 	"start_article_practice": "เริ่มฝึกบทความ",
 	"home_word_practice": "ฝึกคำศัพท์",
@@ -812,5 +812,10 @@
 	"spell": "สะกดคำ",
 	"listen": "คัดคำ",
 	"dictation": "เขียนจากความจำ",
-	"identify": "ทดสอบตนเอง"
+	"identify": "ทดสอบตนเอง",
+	"de_accent": "Germany (de-DE)",
+	"at_accent": "Austria (de-AT)",
+	"ch_accent": "Switzerland (de-CH)",
+	"loose_umlaut": "Lenient umlaut matching",
+	"loose_umlaut_desc": "When enabled you can type a / o / u / s instead of ä / ö / ü / ß, so no German keyboard is required. The correct letter is still displayed."
 }

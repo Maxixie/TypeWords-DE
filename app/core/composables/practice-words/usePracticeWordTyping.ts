@@ -1,3 +1,4 @@
+import { resolveTypedChar } from '../../utils/german'
 import { computed, ref } from 'vue'
 import { WordPlayTrigger, WordPracticeType } from '../../types/enum.ts'
 import type { Word } from '../../types/types.ts'
@@ -208,7 +209,7 @@ export function usePracticeWordTyping(options: PracticeWordTypingOptions) {
         }
         return
       }
-      input.value += event.key
+      input.value += resolveTypedChar(event.key, target[input.value.length], settings.ignoreCase)
       wrong.value = ''
       options.playKeyboardAudio()
       inputLock.value = false
