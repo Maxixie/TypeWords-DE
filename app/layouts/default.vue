@@ -46,7 +46,7 @@ const { locales, setLocale } = useI18n()
 const route = useRoute()
 
 const showIcon = $computed(() => {
-  return ['/words', '/articles', '/setting', '/help', '/doc', '/feedback'].includes(route.path)
+  return ['/words', '/articles', '/grammar', '/setting', '/help', '/doc', '/feedback'].includes(route.path)
 })
 
 onMounted(() => {
@@ -90,6 +90,10 @@ function onMouseLeave() {
           <IconFluentBookLetter20Regular />
           <span>{{ $t('articles') }}</span>
         </NuxtLink>
+        <NuxtLink id="grammar" to="/grammar" class="row">
+          <IconFluentTextGrammarCheckmark20Regular />
+          <span>{{ $t('grammar') }}</span>
+        </NuxtLink>
         <NuxtLink to="/feedback" class="row">
           <IconFluentCommentEdit20Regular />
           <span>{{ $t('feedback') }}</span>
@@ -130,6 +134,10 @@ function onMouseLeave() {
         <div class="nav-item" @click="router.push('/articles')" :class="{ active: route.path?.includes('/articles') }">
           <IconFluentBookLetter20Regular />
           <span>{{ $t('articles') }}</span>
+        </div>
+        <div class="nav-item" @click="router.push('/grammar')" :class="{ active: route.path?.includes('/grammar') }">
+          <IconFluentTextGrammarCheckmark20Regular />
+          <span>{{ $t('grammar') }}</span>
         </div>
         <div class="nav-item" @click="router.push('/setting')" :class="{ active: route.path === '/setting' }">
           <IconFluentSettings20Regular />

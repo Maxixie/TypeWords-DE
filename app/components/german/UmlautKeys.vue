@@ -1,11 +1,14 @@
 <script setup lang="ts">
 // 德语版：可点击输入的变音字母，点一下等于在键盘上打出这个字母
-const props = withDefaults(defineProps<{ upper?: boolean }>(), { upper: true })
+// emitOnly：只发出 input 事件，由页面自己插入到输入框（语法练习用）
+const props = withDefaults(defineProps<{ upper?: boolean; emitOnly?: boolean }>(), { upper: true, emitOnly: false })
+const emit = defineEmits<{ input: [char: string] }>()
 
 const lower = ['ä', 'ö', 'ü', 'ß']
 const upperKeys = ['Ä', 'Ö', 'Ü']
 
 function type(char: string) {
+  if (props.emitOnly) return emit('input', char)
   window.dispatchEvent(new KeyboardEvent('keydown', { key: char, bubbles: true, cancelable: true }))
   window.dispatchEvent(new KeyboardEvent('keyup', { key: char, bubbles: true, cancelable: true }))
   ;(document.querySelector('#typing-listener') as HTMLInputElement | null)?.focus()

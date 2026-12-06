@@ -22,6 +22,7 @@ import ContextMenu from '@imengyu/vue3-context-menu'
 import '@imengyu/vue3-context-menu/lib/vue3-context-menu.css'
 import { nanoid } from 'nanoid'
 import { inject, onMounted, onUnmounted, watch } from 'vue'
+import { lessonFromTitle, loadGrammarBook, topicsForLesson, type GrammarTopic } from '@/core/utils/grammar.ts'
 
 import { usePracticeArticlePersistence } from '@/core/composables/usePracticePersistence'
 import { PracticeArticleWordType, ShortcutKey } from '@/core/types'
@@ -77,6 +78,24 @@ let wrong = $ref('')
 //是否是输入空格
 let isSpace = $ref(false)
 let isEnd = $ref(false)
+// 德语版：文章学完后提示本课对应的语法点
+let lessonGrammar = $ref<GrammarTopic[]>([])
+watch(
+  () => props.article?.title,
+  async title => {
+    const lesson = lessonFromTitle(title)
+    if (!lesson) return (lessonGrammar = [])
+    try {
+      lessonGrammar = topicsForLesson(await loadGrammarBook(), lesson)
+    } catch {
+      lessonGrammar = []
+    }
+  },
+  { immediate: true }
+)
+function goGrammar(id: string) {
+  navigateTo({ path: '/grammar', query: { t: id, from: 'article' } })
+}
 let hoverIndex = $ref({
   sectionIndex: -1,
   sentenceIndex: -1,
@@ -864,6 +883,12 @@ const currentPractice = inject('currentPractice', [])
       <div class="cursor" v-if="!isEnd" :style="{ top: cursor.top + 'px', left: cursor.left + 'px' }"></div>
     </div>
 
+    <div class="grammar-hint" v-if="isEnd && lessonGrammar.length">
+      <div class="font-bold mb-2">📘 本课语法</div>
+      <div class="flex justify-center flex-wrap gap-2">
+        <BaseButton v-for="g in lessonGrammar" :key="g.id" type="info" @click="goGrammar(g.id)">{{ g.title }}</BaseButton>
+      </div>
+    </div>
     <div class="options flex justify-center" v-if="isEnd">
       <BaseButton @click="emit('replay')">{{ $t('restart_practice') }} </BaseButton>
       <BaseButton v-if="store.sbook.lastLearnIndex < store.sbook.articles.length - 1" @click="emit('next')"
@@ -1038,5 +1063,13 @@ $article-lh: 2.4;
   .typing-article {
     max-width: 100%;
   }
+}
+.grammar-hint {
+  text-align: center;
+  margin: 1.5rem auto 0;
+  padding: 1rem;
+  max-width: 40rem;
+  border-radius: 0.8rem;
+  border: 1px dashed var(--color-select-bg, #409eff);
 }
 </style>

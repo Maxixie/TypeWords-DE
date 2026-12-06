@@ -56,6 +56,14 @@ def collect_texts():
                 # 也按句号/问号/感叹号再切一次，防止网页断句与源文件不同
                 for part in re.split(r'(?<=[.!?])\s+', line):
                     texts.append(part)
+    # 语法模块的例句和练习答案
+    for f in sorted(glob.glob(os.path.join(ROOT, 'public', 'grammar', '*.json'))):
+        for u in json.load(open(f, encoding='utf-8'))['units']:
+            for t in u['topics']:
+                for e in t['examples']:
+                    texts.append(e['de'])
+                for e in t['exercises']:
+                    texts.append(e['de'])
     seen, out = set(), []
     for t in texts:
         t = norm(t)

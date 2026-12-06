@@ -1,0 +1,745 @@
+# 格式说明（原创内容，不摘抄任何教材）
+# ### 课号 | 文章标题
+# == 语法点id | 中文标题（德语术语） | 德语小标题
+# ? 讲解段落      ! 小提示
+# T 表格一行，单元格用 | 分隔，第一行是表头；空 T 行之间连续的为同一张表
+# E 例句 | 中文
+# C 跟打：德语 | 中文
+# F 填空：句子里用 [答案] 标出空，| 中文 | 提示
+# O 连词成句：词块用 / 分隔 | 正确句子（多个答案用 || 分隔）| 中文
+# R 中译德：中文 | 德语（多个答案用 || 分隔）
+
+### 1 | Hallo, ich bin Mei
+== a1-01 | 动词现在时变位（Konjugation） | ich komme, du kommst
+? 德语动词有“原形”（Infinitiv），通常以 -en 结尾，比如 kommen（来）、wohnen（住）。
+? 用在句子里时，要去掉 -en，留下“词干”，再根据主语加上不同的词尾，这就叫变位（Konjugation）。
+? A1 最先用到的是 ich（我）、du（你）、er/sie（他/她）和尊称 Sie（您）。
+! 尊称 Sie 永远大写，变位和复数 sie（他们）一样，都用原形。
+T 人称 | 词尾 | kommen | wohnen | heißen
+T ich | -e | komme | wohne | heiße
+T du | -st | kommst | wohnst | heißt
+T er / sie | -t | kommt | wohnt | heißt
+T wir | -en | kommen | wohnen | heißen
+T ihr | -t | kommt | wohnt | heißt
+T sie / Sie | -en | kommen | wohnen | heißen
+! 词干以 -s、-ß、-z 结尾（如 heißen），du 只加 -t：du heißt。
+E Ich komme aus China. | 我来自中国。
+E Du wohnst in Berlin. | 你住在柏林。
+E Er heißt Paul. | 他叫保罗。
+E Woher kommen Sie? | 您来自哪里？
+C Ich wohne jetzt in Deutschland. | 我现在住在德国。
+C Wir lernen zusammen Deutsch. | 我们一起学德语。
+F Ich [komme] aus Spanien. | 我来自西班牙。 | kommen
+F Du [wohnst] in Wien. | 你住在维也纳。 | wohnen
+F Er [heißt] Tom. | 他叫汤姆。 | heißen
+F Wir [lernen] Deutsch. | 我们学德语。 | lernen
+F Woher [kommt] ihr? | 你们来自哪里？ | kommen
+F Frau Lin, wo [wohnen] Sie? | 林女士，您住在哪里？ | wohnen
+F Sie [spricht] Englisch und Deutsch. | 她会说英语和德语。 | sprechen（注意：e→i）
+O ich / in / wohne / Hamburg | Ich wohne in Hamburg. | 我住在汉堡。
+R 你叫什么名字？ | Wie heißt du?
+R 我来自中国。 | Ich komme aus China.
+
+== a1-02 | 特殊疑问句（W-Fragen） | Wer? Wie? Woher? Wo?
+? 用疑问词提问的句子叫 W-Frage，因为德语疑问词大多以 W 开头。
+? 结构很固定：疑问词在第 1 位，变位动词在第 2 位，然后是主语。
+T 疑问词 | 意思 | 例句
+T Wer? | 谁 | Wer ist das?
+T Wie? | 怎么样 / 叫什么 | Wie heißen Sie?
+T Woher? | 从哪里来 | Woher kommst du?
+T Wo? | 在哪里 | Wo wohnt ihr?
+T Was? | 什么 | Was lernst du?
+! 句末用问号，语调通常下降。动词永远紧跟在疑问词后面。
+E Wer ist das? – Das ist Herr Wagner. | 这是谁？——这是瓦格纳先生。
+E Wie heißt du? – Ich heiße Mei. | 你叫什么？——我叫梅。
+E Wo wohnen Sie? – In Hamburg. | 您住在哪里？——在汉堡。
+C Woher kommen Sie? | 您来自哪里？
+C Wie ist Ihr Name? | 您叫什么名字？
+F [Woher] kommst du? – Aus China. | 你从哪里来？——从中国。 | 从哪里
+F [Wo] wohnt Anna? – In Berlin. | 安娜住在哪里？——在柏林。 | 在哪里
+F [Wer] ist das? – Das ist Paul. | 这是谁？——这是保罗。 | 谁
+F [Wie] heißen Sie? – Lin. | 您叫什么？——林。 | 怎么/叫什么
+F [Was] machst du? – Ich lerne. | 你在做什么？——我在学习。 | 什么
+O kommen / Sie / woher | Woher kommen Sie? | 您来自哪里？
+O wohnst / wo / du | Wo wohnst du? | 你住在哪里？
+O heißt / wie / er | Wie heißt er? | 他叫什么？
+R 你住在哪里？ | Wo wohnst du?
+R 这是谁？ | Wer ist das?
+
+### 2 | Meine Familie
+== a1-03 | 动词 sein 和 haben（sein und haben） | ich bin, ich habe
+? sein（是）和 haben（有）是德语里最常用的两个动词，变位不规则，需要单独记。
+T 人称 | sein | haben
+T ich | bin | habe
+T du | bist | hast
+T er / sie / es | ist | hat
+T wir | sind | haben
+T ihr | seid | habt
+T sie / Sie | sind | haben
+! 说年龄用 sein：Ich bin 25 Jahre alt.（不是 haben）
+E Ich bin Lehrerin. | 我是老师。
+E Mein Bruder ist ledig. | 我哥哥单身。
+E Wir haben zwei Kinder. | 我们有两个孩子。
+E Hast du Geschwister? | 你有兄弟姐妹吗？
+C Meine Eltern sind verheiratet. | 我的父母已婚。
+C Meine Schwester hat einen Sohn. | 我姐姐有一个儿子。
+F Ich [bin] 30 Jahre alt. | 我30岁。 | sein
+F Du [bist] sehr nett. | 你人很好。 | sein
+F Das [ist] meine Oma. | 这是我奶奶。 | sein
+F Wir [sind] aus China. | 我们来自中国。 | sein
+F [Seid] ihr verheiratet? | 你们结婚了吗？ | sein
+F Ich [habe] eine Schwester. | 我有一个姐姐。 | haben
+F [Hast] du Kinder? | 你有孩子吗？ | haben
+F Er [hat] eine Tochter. | 他有一个女儿。 | haben
+O alt / bist / wie / du | Wie alt bist du? | 你多大了？
+R 我有一个哥哥。 | Ich habe einen Bruder.
+R 他们住在汉堡。 | Sie wohnen in Hamburg.
+
+== a1-04 | 物主冠词 mein / dein / Ihr（Possessivartikel） | mein Vater, meine Mutter
+? 物主冠词表示“谁的”。它放在名词前面，词尾要跟着名词的性变化。
+? 阳性（der）和中性（das）名词前不加词尾；阴性（die）和复数名词前加 -e。
+T | der Vater | das Kind | die Mutter | die Eltern（复数）
+T 我的 | mein Vater | mein Kind | meine Mutter | meine Eltern
+T 你的 | dein Vater | dein Kind | deine Mutter | deine Eltern
+T 您的 | Ihr Vater | Ihr Kind | Ihre Mutter | Ihre Eltern
+! 尊称“您的” Ihr 永远大写。
+E Das ist mein Bruder. | 这是我哥哥。
+E Das ist meine Schwester. | 这是我姐姐。
+E Wie heißt deine Mutter? | 你妈妈叫什么？
+E Wie ist Ihre Telefonnummer? | 您的电话号码是多少？
+C Meine Großeltern wohnen in München. | 我的祖父母住在慕尼黑。
+C Ist das dein Sohn? | 这是你儿子吗？
+F Das ist [mein] Vater. | 这是我爸爸。 | 我的
+F Das ist [meine] Mutter. | 这是我妈妈。 | 我的
+F Wo wohnen [deine] Eltern? | 你父母住在哪里？ | 你的
+F Wie heißt [dein] Bruder? | 你哥哥叫什么？ | 你的
+F Wie ist [Ihr] Name? | 您叫什么名字？ | 您的
+F Ist das [Ihre] Tochter? | 这是您的女儿吗？ | 您的
+F [Meine] Kinder sind 5 und 8. | 我的孩子们5岁和8岁。 | 我的
+O meine / das / Familie / ist | Das ist meine Familie. | 这是我的家人。
+R 我妈妈叫萨拉。 | Meine Mutter heißt Sara.
+R 你爸爸多大了？ | Wie alt ist dein Vater?
+
+### 3 | Wir machen Pfannkuchen
+== a1-05 | 定冠词和不定冠词（Artikel） | der, das, die – ein, eine
+? 德语名词有三种性：阳性（maskulin）、中性（neutral）、阴性（feminin）。名词的性要和名词一起记。
+? 定冠词 der / das / die 指“这个、那个”（已知的东西）；不定冠词 ein / eine 指“一个”（第一次提到）。
+? 复数一律用 die，复数没有不定冠词。
+T | 阳性 | 中性 | 阴性 | 复数
+T 定冠词 | der Apfel | das Ei | die Banane | die Eier
+T 不定冠词 | ein Apfel | ein Ei | eine Banane | – Eier
+T 否定冠词 | kein Apfel | kein Ei | keine Banane | keine Eier
+! 名词首字母永远大写！学单词时连冠词一起背：die Milch，nicht nur Milch。
+E Das ist ein Apfel. Der Apfel ist rot. | 这是一个苹果。这个苹果是红的。
+E Ich brauche eine Tüte. | 我需要一个袋子。
+E Das ist kein Käse, das ist Butter. | 这不是奶酪，这是黄油。
+C Wo finde ich die Milch? | 牛奶在哪里？
+C Die Bananen sind heute billig. | 香蕉今天便宜。
+F Das ist [ein] Ei. | 这是一个鸡蛋。 | 不定冠词，das Ei
+F Das ist [eine] Tomate. | 这是一个西红柿。 | 不定冠词，die Tomate
+F [Die] Milch ist frisch. | 牛奶很新鲜。 | 定冠词
+F [Der] Kuchen schmeckt gut. | 这个蛋糕很好吃。 | 定冠词
+F [Das] Brot ist teuer. | 面包很贵。 | 定冠词
+F Das ist [kein] Apfel. | 这不是苹果。 | 否定冠词，der Apfel
+F Wir haben [keine] Eier. | 我们没有鸡蛋。 | 否定冠词，复数
+O kostet / die / Butter / was | Was kostet die Butter? | 黄油多少钱？
+R 这是一根香蕉。 | Das ist eine Banane.
+R 我们需要牛奶。 | Wir brauchen Milch.
+
+== a1-06 | 名词复数（Plural） | der Apfel – die Äpfel
+? 德语名词的复数形式有好几种，没有一条规则通吃，最好和单数一起记。
+? 复数的冠词永远是 die。
+T 类型 | 单数 | 复数
+T -e | der Tag | die Tage
+T ¨-e | die Wurst | die Würste
+T -(e)n | die Tomate | die Tomaten
+T -er / ¨-er | das Ei / das Glas | die Eier / die Gläser
+T -s | der Euro / das Foto | die Euros / die Fotos
+T 不变 / ¨ | der Lehrer / der Apfel | die Lehrer / die Äpfel
+! 很多阴性名词复数加 -n 或 -en：die Banane → die Bananen，die Frau → die Frauen。
+E Ich kaufe zwei Äpfel. | 我买两个苹果。
+E Die Tomaten sind frisch. | 西红柿很新鲜。
+E Wir brauchen drei Eier. | 我们需要三个鸡蛋。
+C Ich habe zwei Kinder. | 我有两个孩子。
+C Die Bananen kosten einen Euro. | 香蕉一欧元。
+F eine Banane – drei [Bananen] | 一根香蕉——三根香蕉 | 复数 -n
+F ein Ei – zehn [Eier] | 一个鸡蛋——十个鸡蛋 | 复数 -er
+F ein Apfel – zwei [Äpfel] | 一个苹果——两个苹果 | 复数加变音
+F eine Tomate – vier [Tomaten] | 一个西红柿——四个西红柿 | 复数 -n
+F ein Kind – zwei [Kinder] | 一个孩子——两个孩子 | 复数 -er
+F ein Foto – viele [Fotos] | 一张照片——很多照片 | 复数 -s
+F eine Flasche – sechs [Flaschen] | 一瓶——六瓶 | 复数 -n
+O kaufe / Äpfel / ich / drei | Ich kaufe drei Äpfel. | 我买三个苹果。
+R 我需要两个西红柿。 | Ich brauche zwei Tomaten.
+
+### 4 | Eine neue Wohnung
+== a1-07 | 人称代词 er / es / sie 指物（Personalpronomen） | Der Tisch? Er ist neu.
+? 德语里代词要和名词的性一致，指“东西”时也一样：
+? 阳性名词用 er，中性名词用 es，阴性名词用 sie，复数用 sie。
+T 名词 | 代词 | 例句
+T der Balkon | er | Der Balkon ist groß. → Er ist groß.
+T das Bad | es | Das Bad ist klein. → Es ist klein.
+T die Küche | sie | Die Küche ist modern. → Sie ist modern.
+T die Zimmer | sie | Die Zimmer sind hell. → Sie sind hell.
+! 中文都说“它”，德语要看名词的性：die Wohnung 用 sie，不是 es。
+E Wie ist die Wohnung? – Sie ist schön. | 公寓怎么样？——它很漂亮。
+E Und der Balkon? – Er ist leider klein. | 阳台呢？——可惜它很小。
+E Das Sofa ist neu. Es ist bequem. | 沙发是新的，它很舒服。
+C Die Lampe ist schön. Sie ist modern. | 这盏灯很漂亮，它很现代。
+C Der Schrank ist alt, aber er ist praktisch. | 柜子很旧，但很实用。
+F Der Tisch ist neu. [Er] ist schön. | 桌子是新的，它很漂亮。 | der Tisch
+F Das Bett ist groß. [Es] kostet 300 Euro. | 床很大，它300欧元。 | das Bett
+F Die Küche ist klein. [Sie] ist aber hell. | 厨房很小，不过很明亮。 | die Küche
+F Die Stühle sind alt. [Sie] sind billig. | 椅子是旧的，它们很便宜。 | 复数
+F Wie ist das Zimmer? – [Es] ist hell. | 房间怎么样？——很明亮。 | das Zimmer
+F Wo ist der Kühlschrank? – [Er] ist in der Küche. | 冰箱在哪里？——在厨房。 | der Kühlschrank
+O ist / sie / groß / sehr | Sie ist sehr groß. | 它非常大。
+R 公寓怎么样？它很漂亮。 | Wie ist die Wohnung? Sie ist schön.
+
+== a1-08 | 否定：nicht 和 kein（Negation） | Das ist nicht teuer. Das ist kein Sofa.
+? 否定有两个词：
+? kein 否定“没有冠词或带不定冠词 ein 的名词”，相当于“不是一个 / 没有”。
+? nicht 否定动词、形容词或其他内容，一般放在被否定的词前面。
+T 否定什么 | 用 | 例句
+T ein + 名词 | kein / keine | Das ist kein Balkon.
+T 无冠词名词 | kein / keine | Ich habe keine Zeit.
+T 形容词 | nicht | Die Wohnung ist nicht teuer.
+T 整个动作 | nicht（句末） | Ich wohne hier nicht.
+T 带定冠词的名词 | nicht | Das ist nicht die Küche.
+E Das ist kein Stuhl, das ist ein Sessel. | 这不是椅子，这是扶手椅。
+E Die Wohnung hat keinen Balkon. | 这套公寓没有阳台。
+E Die Miete ist nicht hoch. | 房租不高。
+C Das Zimmer ist nicht groß. | 房间不大。
+C Wir haben keine Waschmaschine. | 我们没有洗衣机。
+F Das ist [kein] Tisch. | 这不是桌子。 | der Tisch
+F Das ist [keine] Lampe. | 这不是灯。 | die Lampe
+F Die Küche ist [nicht] modern. | 厨房不现代。 | 否定形容词
+F Ich habe [keine] Zeit. | 我没时间。 | 无冠词名词
+F Tom wohnt [nicht] in Berlin. | 汤姆不住在柏林。 | 否定地点
+F Das ist [kein] Bad. | 这不是浴室。 | das Bad
+F Das Sofa ist [nicht] bequem. | 沙发不舒服。 | 否定形容词
+O nicht / ist / Wohnung / teuer / die | Die Wohnung ist nicht teuer. | 公寓不贵。
+R 这不是厨房。 | Das ist keine Küche. || Das ist nicht die Küche.
+
+### 5 | Ein Tag von Lena
+== a1-09 | 可分动词（trennbare Verben） | aufstehen → Ich stehe auf.
+? 有些动词由“前缀 + 动词”组成，比如 auf|stehen（起床）、ein|kaufen（购物）。
+? 在普通陈述句和疑问句里，动词变位后放第 2 位，前缀跑到句子最后。
+T 原形 | 句子
+T auf|stehen | Ich stehe um sieben Uhr auf.
+T ein|kaufen | Wir kaufen am Samstag ein.
+T ab|holen | Sie holt ihren Sohn ab.
+T auf|räumen | Er räumt die Küche auf.
+T an|rufen | Rufst du mich an?
+! 重音在前缀上：AUFstehen，EINkaufen。
+E Lena steht um halb sieben auf. | 莱娜六点半起床。
+E Wann kaufst du ein? | 你什么时候去买东西？
+E Ich rufe dich morgen an. | 我明天给你打电话。
+C Am Nachmittag holt sie ihren Sohn ab. | 下午她去接儿子。
+C Am Abend räumt er die Wohnung auf. | 晚上他收拾房子。
+F Ich [stehe] um sechs Uhr [auf]. | 我六点起床。 | aufstehen
+F Wir [kaufen] im Supermarkt [ein]. | 我们在超市买东西。 | einkaufen
+F Er [holt] die Kinder [ab]. | 他去接孩子。 | abholen
+F Wann [räumst] du dein Zimmer [auf]? | 你什么时候收拾房间？ | aufräumen
+F Sie [ruft] ihre Mutter [an]. | 她给妈妈打电话。 | anrufen
+F Der Kurs [fängt] um neun Uhr [an]. | 课程九点开始。 | anfangen（a→ä）
+O stehe / um sieben / ich / auf | Ich stehe um sieben auf. | 我七点起床。
+O kauft / am Samstag / ein / Lena | Lena kauft am Samstag ein. || Am Samstag kauft Lena ein. | 莱娜星期六去买东西。
+R 我早上六点半起床。 | Ich stehe um halb sieben auf.
+
+== a1-10 | 时间介词 am / um / von … bis（temporale Präpositionen） | am Montag, um acht Uhr
+? 说“什么时候”时，不同的时间要用不同的介词：
+T 介词 | 用于 | 例子
+T um | 钟点 | um acht Uhr, um halb neun
+T am | 星期几、一天中的时段 | am Montag, am Abend, am Wochenende
+T von … bis | 从……到…… | von acht bis vier Uhr
+T in der | 夜里 | in der Nacht
+! 例外：in der Nacht，不说 am Nacht。
+E Ich arbeite von neun bis fünf. | 我九点到五点上班。
+E Am Sonntag schlafe ich lange. | 星期天我睡懒觉。
+E Der Film beginnt um acht Uhr. | 电影八点开始。
+C Am Abend kocht Lena. | 晚上莱娜做饭。
+C Der Kurs ist von Montag bis Freitag. | 课程从周一到周五。
+F Ich stehe [um] sieben Uhr auf. | 我七点起床。 | 钟点
+F [Am] Montag habe ich frei. | 周一我休息。 | 星期几
+F Wir essen [am] Abend zusammen. | 我们晚上一起吃饭。 | 一天中的时段
+F Die Praxis ist [von] acht [bis] zwölf Uhr offen. | 诊所八点到十二点开门。 | 从……到……
+F [In] der Nacht schlafe ich. | 夜里我睡觉。 | 夜里
+F Wir treffen uns [um] halb drei. | 我们两点半见。 | 钟点
+O um / beginnt / der Kurs / neun Uhr | Der Kurs beginnt um neun Uhr. || Um neun Uhr beginnt der Kurs. | 课程九点开始。
+R 星期六我去买东西。 | Am Samstag kaufe ich ein.
+
+### 6 | Am Wochenende
+== a1-11 | 第四格（Akkusativ） | Ich lese einen Krimi.
+? 句子里“被做的东西”（宾语）要用第四格（Akkusativ）。
+? 好消息：只有阳性名词的冠词会变，der → den，ein → einen，kein → keinen。中性、阴性和复数不变。
+T | 阳性 | 中性 | 阴性 | 复数
+T 第一格（主语） | der / ein Tee | das / ein Buch | die / eine Jacke | die / – Bücher
+T 第四格（宾语） | den / einen Tee | das / ein Buch | die / eine Jacke | die / – Bücher
+! 常带第四格的动词：haben, brauchen, kaufen, essen, trinken, lesen, sehen, suchen, möchten。
+E Max liest einen Krimi. | 马克斯在读一本侦探小说。
+E Ich trinke den Tee gern. | 我喜欢喝这种茶。
+E Wir machen einen Ausflug. | 我们去郊游。
+C Hast du einen Stift? | 你有笔吗？
+C Er braucht einen Regenschirm. | 他需要一把雨伞。
+F Ich habe [einen] Bruder. | 我有一个哥哥。 | der Bruder
+F Wir kaufen [ein] Fahrrad. | 我们买一辆自行车。 | das Fahrrad
+F Sie sucht [eine] Wohnung. | 她在找一套公寓。 | die Wohnung
+F Ich trinke [den] Kaffee ohne Zucker. | 我喝咖啡不加糖。 | der Kaffee
+F Hast du [keinen] Hunger? | 你不饿吗？ | der Hunger，否定
+F Er sieht [den] Film am Abend. | 他晚上看这部电影。 | der Film
+O einen / ich / Salat / möchte | Ich möchte einen Salat. | 我想要一份沙拉。
+R 我需要一张桌子。 | Ich brauche einen Tisch.
+
+== a1-12 | 词干元音变化的动词（Vokalwechsel） | ich fahre, du fährst
+? 有些常用动词在 du 和 er/sie/es 时，词干元音会变：a → ä，e → i 或 e → ie。其他人称照常。
+T | fahren（a→ä） | schlafen（a→ä） | essen（e→i） | lesen（e→ie）
+T ich | fahre | schlafe | esse | lese
+T du | fährst | schläfst | isst | liest
+T er / sie | fährt | schläft | isst | liest
+T wir | fahren | schlafen | essen | lesen
+! 同类：sprechen → spricht，nehmen → nimmt，sehen → sieht，treffen → trifft。
+E Max fährt mit dem Fahrrad. | 马克斯骑自行车。
+E Was isst du gern? | 你喜欢吃什么？
+E Sie liest gern Krimis. | 她喜欢读侦探小说。
+C Am Wochenende schläft er lange. | 周末他睡懒觉。
+C Nimmst du einen Tee? | 你要一杯茶吗？
+F Du [fährst] nach Berlin. | 你去柏林。 | fahren
+F Er [isst] gern Pizza. | 他喜欢吃比萨。 | essen
+F [Liest] du die Zeitung? | 你在看报纸吗？ | lesen
+F Sie [spricht] gut Deutsch. | 她德语说得好。 | sprechen
+F Das Kind [schläft] noch. | 孩子还在睡。 | schlafen
+F Was [nimmst] du? | 你要点什么？ | nehmen
+F Paul [sieht] einen Film. | 保罗在看电影。 | sehen
+O fährt / mit dem Zug / Anna | Anna fährt mit dem Zug. | 安娜坐火车。
+R 他喜欢读书。 | Er liest gern.
+
+### 7 | Ich kann das lernen
+== a1-13 | 情态动词 können / wollen / möchten（Modalverben） | Ich kann schwimmen.
+? 情态动词表达“能、想要”等态度：können（能、会）、wollen（想、要）、möchten（想要，更礼貌）。
+? ich 和 er/sie 的形式相同，而且没有词尾。
+T | können | wollen | möchten
+T ich | kann | will | möchte
+T du | kannst | willst | möchtest
+T er / sie | kann | will | möchte
+T wir | können | wollen | möchten
+T ihr | könnt | wollt | möchtet
+T sie / Sie | können | wollen | möchten
+E Paul kann gut lesen. | 保罗能读得很好。
+E Ich will Ärztin werden. | 我想当医生。
+E Möchtest du einen Kaffee? | 你想喝咖啡吗？
+C Kannst du schwimmen? | 你会游泳吗？
+C Wir möchten Fußball spielen. | 我们想踢足球。
+F Ich [kann] gut kochen. | 我很会做饭。 | können
+F [Kannst] du Klavier spielen? | 你会弹钢琴吗？ | können
+F Er [will] eine gute Note. | 他想得个好分数。 | wollen
+F Wir [wollen] am Sonntag schwimmen. | 我们星期天想去游泳。 | wollen
+F [Möchten] Sie etwas trinken? | 您想喝点什么吗？ | möchten
+F Sie [möchte] Deutsch lernen. | 她想学德语。 | möchten
+F Ihr [könnt] das schon gut. | 你们已经做得很好了。 | können
+R 我会说一点德语。 | Ich kann ein bisschen Deutsch sprechen.
+
+== a1-14 | 句框结构（Satzklammer） | Ich kann gut schwimmen.
+? 有情态动词时，句子像一个“框”：情态动词变位放第 2 位，另一个动词用原形放到句子最后。
+T 第 1 位 | 第 2 位（变位） | 中间 | 句末（原形）
+T Ich | kann | gut | schwimmen.
+T Paul | muss | zuerst die Hausaufgaben | machen.
+T Am Nachmittag | möchte | er Fußball | spielen.
+T Was | willst | du heute | machen?
+! 疑问句（是非问）把情态动词放第 1 位：Kannst du Ski fahren?
+E Er kann schon gut schreiben. | 他已经能写得很好了。
+E Am Abend will ich ein Buch lesen. | 晚上我想读书。
+E Kannst du mir helfen? | 你能帮我吗？
+C Ich möchte heute Pizza essen. | 我今天想吃比萨。
+C Wir können morgen zusammen lernen. | 我们明天可以一起学习。
+F Ich kann gut [tanzen]. | 我很会跳舞。 | 原形放句末：跳舞
+F Paul will Fußball [spielen]. | 保罗想踢足球。 | 原形：玩、踢
+O kann / ich / schwimmen / gut | Ich kann gut schwimmen. | 我游泳游得很好。
+O möchte / einen Kuchen / sie / backen | Sie möchte einen Kuchen backen. | 她想烤个蛋糕。
+O du / Gitarre / kannst / spielen | Kannst du Gitarre spielen? | 你会弹吉他吗？
+O am Sonntag / wir / wollen / Rad fahren | Am Sonntag wollen wir Rad fahren. || Wir wollen am Sonntag Rad fahren. | 星期天我们想骑车。
+R 我想喝一杯茶。 | Ich möchte einen Tee trinken.
+R 你会做饭吗？ | Kannst du kochen?
+
+### 8 | Mein Beruf
+== a1-15 | sein 和 haben 的过去式（Präteritum） | ich war, ich hatte
+? 讲过去的事情时，sein 和 haben 通常用过去式（Präteritum），口语书面都常用。
+T 人称 | sein → | haben →
+T ich | war | hatte
+T du | warst | hattest
+T er / sie | war | hatte
+T wir | waren | hatten
+T ihr | wart | hattet
+T sie / Sie | waren | hatten
+! ich 和 er/sie 形式相同：ich war / er war，ich hatte / sie hatte。
+E Früher war ich Student. | 以前我是大学生。
+E Gestern hatte ich viel Stress. | 昨天我压力很大。
+E Wo warst du letzte Woche? | 你上周在哪儿？
+C Meine Mutter war Lehrerin. | 我妈妈以前是老师。
+C Wir hatten keine Zeit. | 我们当时没时间。
+F Gestern [war] ich krank. | 昨天我病了。 | sein
+F [Warst] du schon in Berlin? | 你去过柏林吗？ | sein
+F Wir [waren] im Kino. | 我们去看电影了。 | sein
+F Ich [hatte] keine Zeit. | 我当时没时间。 | haben
+F Er [hatte] einen Job in Wien. | 他以前在维也纳有份工作。 | haben
+F [Hattet] ihr Urlaub? | 你们放假了吗？ | haben
+F Frau Becker [war] früher Köchin. | 贝克尔女士以前是厨师。 | sein
+O ich / Kellner / früher / war | Früher war ich Kellner. || Ich war früher Kellner. | 我以前是服务员。
+R 昨天我很累。 | Gestern war ich müde.
+
+== a1-16 | 时间介词 seit / vor / für（temporale Präpositionen） | seit drei Jahren
+? seit 表示“从过去某时开始一直到现在”，动词用现在时。
+? vor 表示“……以前”。两个介词后面都用第三格（Dativ），复数名词还要加 -n。
+T 介词 | 意思 | 例子
+T seit | 自从、已经……了 | seit einem Jahr, seit drei Jahren
+T vor | ……以前 | vor einer Woche, vor zwei Jahren
+T für | 为期 | für drei Monate
+! 中文说“我在德国住了两年了”，德语用现在时：Ich wohne seit zwei Jahren in Deutschland.
+E Ich arbeite seit drei Jahren hier. | 我在这里工作三年了。
+E Vor zwei Jahren war ich in China. | 两年前我在中国。
+E Ich lerne seit einem Monat Deutsch. | 我学德语一个月了。
+C Er ist seit Montag krank. | 他从周一开始生病。
+C Vor einer Woche hatte ich Urlaub. | 一周前我在休假。
+F Ich wohne [seit] zwei Jahren in Köln. | 我在科隆住了两年了。 | 自从
+F [Vor] einem Jahr war ich Student. | 一年前我是大学生。 | ……以前
+F Sie arbeitet [seit] Mai als Kellnerin. | 她从五月起当服务员。 | 自从
+F Wir waren [vor] drei Tagen in Bonn. | 我们三天前在波恩。 | ……以前
+F Ich lerne seit drei [Jahren] Deutsch. | 我学德语三年了。 | das Jahr，复数第三格
+O seit / Deutsch / ich / lerne / einem Jahr | Ich lerne seit einem Jahr Deutsch. || Seit einem Jahr lerne ich Deutsch. | 我学德语一年了。
+R 我在这家医院工作两年了。 | Ich arbeite seit zwei Jahren in diesem Krankenhaus. || Ich arbeite seit zwei Jahren in dem Krankenhaus.
+
+### 9 | Auf dem Amt
+== a1-17 | 情态动词 müssen / dürfen（Modalverben） | Ich muss warten. Hier darf man nicht rauchen.
+? müssen = 必须、得；dürfen = 被允许、可以。nicht dürfen = 不准、禁止。
+? 和其他情态动词一样，ich 和 er/sie 无词尾，另一个动词用原形放句末。
+T | müssen | dürfen
+T ich | muss | darf
+T du | musst | darfst
+T er / sie / man | muss | darf
+T wir | müssen | dürfen
+T ihr | müsst | dürft
+T sie / Sie | müssen | dürfen
+! man（人们）用 er/sie 的变位：Man darf hier nicht parken.
+E Sie muss zum Amt gehen. | 她得去政府办事处。
+E Darf ich hier parken? | 我可以在这里停车吗？
+E Hier darf man nicht rauchen. | 这里禁止吸烟。
+C Sie müssen das Formular ausfüllen. | 您得填写这张表格。
+C Im Kurs darf man nicht telefonieren. | 上课时不准打电话。
+F Ich [muss] heute arbeiten. | 我今天得上班。 | müssen
+F [Musst] du lange warten? | 你要等很久吗？ | müssen
+F Wir [müssen] den Antrag unterschreiben. | 我们得在申请表上签字。 | müssen
+F [Darf] ich hier fotografieren? | 我可以在这儿拍照吗？ | dürfen
+F Hier [darf] man nicht parken. | 这里禁止停车。 | dürfen
+F Kinder [dürfen] hier spielen. | 孩子们可以在这里玩。 | dürfen
+F Ihr [müsst] leise sein. | 你们得安静。 | müssen
+O muss / zum Arzt / ich / gehen | Ich muss zum Arzt gehen. | 我得去看医生。
+R 这里不可以抽烟。 | Hier darf man nicht rauchen.
+
+== a1-18 | 动词第二位（Verbposition） | Zuerst ziehe ich eine Nummer.
+? 德语陈述句最重要的规则：变位动词永远在第 2 位。
+? 第 1 位不一定是主语，可以是时间、地点或 zuerst / dann / danach 等词。这时主语移到动词后面。
+T 第 1 位 | 第 2 位（动词） | 其他
+T Ich | warte | zwanzig Minuten.
+T Dann | warte | ich zwanzig Minuten.
+T Zuerst | zieht | sie eine Nummer.
+T Danach | füllt | sie das Formular aus.
+T Am Montag | gehe | ich zum Amt.
+! 中文“然后我等”，德语不能说 Dann ich warte ✗，要说 Dann warte ich ✓。
+E Zuerst nehme ich eine Nummer. | 我先取一个号。
+E Dann warte ich im Wartezimmer. | 然后我在等候室等着。
+E Heute habe ich keine Zeit. | 今天我没时间。
+C Danach bezahle ich an der Kasse. | 之后我在收银处付款。
+C Morgen fährt sie nach München. | 明天她去慕尼黑。
+O dann / ich / warte | Dann warte ich. | 然后我等着。
+O zuerst / sie / eine Nummer / zieht | Zuerst zieht sie eine Nummer. | 她先取一个号。
+O heute / Deutschkurs / ich / habe | Heute habe ich Deutschkurs. | 今天我有德语课。
+O danach / er / nach Hause / geht | Danach geht er nach Hause. | 之后他回家。
+O am Samstag / wir / ein / kaufen | Am Samstag kaufen wir ein. | 星期六我们去买东西。
+F Dann [warte] ich. | 然后我等。 | warten
+F Morgen [habe] ich frei. | 明天我休息。 | haben
+R 然后我签名。 | Dann unterschreibe ich.
+
+### 10 | Ich bin krank
+== a1-19 | 命令式（Imperativ） | Kommen Sie! Komm! Kommt!
+? 命令式用来请求、建议或指示。
+? Sie 形式：动词原形 + Sie，放在句首。du 形式：用 du 的变位去掉 -st（也去掉 du）。ihr 形式：和 ihr 的变位一样，去掉 ihr。
+T 原形 | Sie | du | ihr
+T kommen | Kommen Sie! | Komm! | Kommt!
+T trinken | Trinken Sie! | Trink! | Trinkt!
+T nehmen | Nehmen Sie! | Nimm! | Nehmt!
+T schlafen | Schlafen Sie! | Schlaf! | Schlaft!
+T sein | Seien Sie! | Sei! | Seid!
+! du 形式没有 a→ä 的变音：du schläfst → Schlaf!（但 e→i 保留：Nimm!）
+! 可分动词：前缀放句末：Rufen Sie an! Ruf an!
+E Kommen Sie um elf Uhr. | 请您十一点来。
+E Trink viel Tee! | 多喝茶！
+E Nimm die Tabletten! | 吃药！
+C Bleiben Sie im Bett. | 请您卧床休息。
+C Ruf bitte den Arzt an! | 请给医生打电话！
+F [Kommen] Sie bitte morgen. | 请您明天来。 | kommen，Sie 形式
+F [Trink] viel Wasser! | 多喝水！ | trinken，du 形式
+F [Nimm] die Salbe! | 用这个药膏！ | nehmen，du 形式
+F [Schlaf] gut! | 睡个好觉！ | schlafen，du 形式
+F [Seid] bitte leise! | 请你们安静！ | sein，ihr 形式
+F [Bleiben] Sie zu Hause. | 请您待在家里。 | bleiben，Sie 形式
+F [Ruf] mich bitte [an]! | 请给我打电话！ | anrufen，du 形式
+O Sie / bitte / warten | Warten Sie bitte. || Bitte warten Sie. | 请您稍等。
+R 请您多喝水！ | Trinken Sie viel Wasser!
+
+== a1-20 | 情态动词 sollen（Modalverb） | Sie sollen im Bett bleiben.
+? sollen = 应该（通常是别人的要求或建议，比如医生说的话）。
+T 人称 | sollen
+T ich | soll
+T du | sollst
+T er / sie | soll
+T wir | sollen
+T ihr | sollt
+T sie / Sie | sollen
+! 转述命令：医生说“Bleiben Sie im Bett!” → Ich soll im Bett bleiben.
+E Ich soll viel Tee trinken. | 我应该多喝茶。
+E Der Arzt sagt, du sollst nicht rauchen. | 医生说你不应该抽烟。
+E Was soll ich machen? | 我该怎么办？
+C Sie sollen drei Tage im Bett bleiben. | 您应该卧床三天。
+F Ich [soll] die Tabletten nehmen. | 我应该吃药。 | sollen
+F Du [sollst] viel schlafen. | 你应该多睡觉。 | sollen
+F Er [soll] nicht arbeiten. | 他不应该上班。 | sollen
+F Wir [sollen] um neun Uhr kommen. | 我们应该九点来。 | sollen
+F [Sollt] ihr zu Hause bleiben? | 你们应该待在家里吗？ | sollen
+O ich / im Bett / soll / bleiben | Ich soll im Bett bleiben. | 我应该卧床休息。
+R 我应该多喝水。 | Ich soll viel Wasser trinken.
+
+== a1-21 | 物主冠词 sein / ihr / unser / euer（Possessivartikel） | sein Kopf, ihre Hand
+? 第三人称和复数的物主冠词，变化规则和 mein 一样：阴性和复数名词前加 -e。
+T 谁的 | der Kopf | das Bein | die Hand / 复数
+T 他的（er） | sein Kopf | sein Bein | seine Hand
+T 她的（sie） | ihr Kopf | ihr Bein | ihre Hand
+T 我们的（wir） | unser Kopf | unser Bein | unsere Hand
+T 你们的（ihr） | euer Kopf | euer Bein | eure Hand
+T 他们的（sie） | ihr Kopf | ihr Bein | ihre Hand
+! euer 加 -e 时变成 eure（去掉中间的 e）。
+E Jan ist krank. Sein Hals tut weh. | 扬病了。他的喉咙疼。
+E Anna hat Fieber. Ihr Kopf tut weh. | 安娜发烧了。她头疼。
+E Unser Sohn hat Husten. | 我们的儿子咳嗽。
+C Wo ist eure Praxis? | 你们的诊所在哪里？
+F Paul hat Schmerzen. [Sein] Bein tut weh. | 保罗疼，他的腿疼。 | er，das Bein
+F Lisa ist beim Arzt. [Ihr] Arm tut weh. | 莉萨在看医生，她的手臂疼。 | sie，der Arm
+F Lisa und Tom, ist das [euer] Auto? | 莉萨、汤姆，这是你们的车吗？ | ihr，das Auto
+F Das ist [unsere] Ärztin. | 这是我们的医生。 | wir，die Ärztin
+F Max sucht [seine] Brille. | 马克斯在找他的眼镜。 | er，die Brille
+F Die Kinder spielen mit [ihrem] Hund. | 孩子们在和他们的狗玩。 | sie（复数），mit + 第三格 der Hund
+R 他的头疼。 | Sein Kopf tut weh.
+
+### 11 | Wie komme ich zum Bahnhof?
+== a1-22 | 地点介词 + 第三格：在哪里？（Wo? + Dativ） | neben der Post
+? 回答“在哪里？（Wo?）”时，介词 an, auf, hinter, neben, in, über, unter, vor, zwischen 后面用第三格（Dativ）。
+T | 阳性 der | 中性 das | 阴性 die | 复数 die
+T 第三格 | dem Bahnhof | dem Hotel | der Post | den Häusern
+! 常见缩写：in dem → im，an dem → am。复数第三格名词加 -n。
+T 介词 | 例子
+T neben | neben der Post
+T vor | vor dem Bahnhof
+T hinter | hinter dem Hotel
+T in | im Park
+T an | am Fenster
+T zwischen | zwischen der Bank und dem Kiosk
+E Die Haltestelle ist neben der Post. | 车站在邮局旁边。
+E Das Café ist im Bahnhof. | 咖啡馆在火车站里。
+E Der Kiosk ist vor dem Museum. | 报亭在博物馆前面。
+C Das Fahrrad steht hinter dem Haus. | 自行车在房子后面。
+C Wir warten am Gleis 7. | 我们在7号站台等。
+F Die Apotheke ist neben [der] Bank. | 药店在银行旁边。 | die Bank
+F Der Parkplatz ist hinter [dem] Hotel. | 停车场在酒店后面。 | das Hotel
+F Wir treffen uns vor [dem] Bahnhof. | 我们在火车站前见。 | der Bahnhof
+F Das Buch liegt auf [dem] Tisch. | 书在桌子上。 | der Tisch
+F Die Lampe hängt über [dem] Sofa. | 灯挂在沙发上方。 | das Sofa
+F Das Kind sitzt [im] Bus. | 孩子坐在公交车上。 | in + dem 缩写
+F Die Post ist zwischen [dem] Kino und [der] Bank. | 邮局在电影院和银行之间。 | das Kino / die Bank
+O ist / die Haltestelle / neben / der Post | Die Haltestelle ist neben der Post. | 车站在邮局旁边。
+R 酒店在火车站旁边。 | Das Hotel ist neben dem Bahnhof.
+
+== a1-23 | 去哪里：zu / nach / mit（Wohin? Wie?） | zum Bahnhof, nach Köln, mit dem Bus
+? zu（去某地点、某人那里）、mit（乘坐、和……一起）后面永远用第三格。
+? 去城市和国家用 nach（不加冠词）。
+T 介词 | 用于 | 例子
+T zu | 地点、人 | zum Bahnhof, zur Post, zum Arzt
+T nach | 城市、国家、回家 | nach Köln, nach China, nach Hause
+T mit | 交通工具 | mit dem Bus, mit der U-Bahn, mit dem Zug
+! 缩写：zu dem → zum，zu der → zur。
+E Wie komme ich zum Bahnhof? | 我怎么去火车站？
+E Ich fahre mit der Straßenbahn zur Arbeit. | 我坐有轨电车去上班。
+E Morgen fährt Emma nach Köln. | 明天艾玛去科隆。
+C Ich gehe jetzt nach Hause. | 我现在回家。
+C Fahren Sie mit dem Bus Linie 4. | 请您坐4路公交车。
+F Wie komme ich [zum] Museum? | 我怎么去博物馆？ | zu + das Museum
+F Ich gehe [zur] Post. | 我去邮局。 | zu + die Post
+F Wir fahren [nach] Berlin. | 我们去柏林。 | 城市
+F Er fährt mit [dem] Zug. | 他坐火车。 | der Zug
+F Ich fahre mit [der] U-Bahn. | 我坐地铁。 | die U-Bahn
+F Morgen muss ich [zum] Arzt. | 明天我得去看医生。 | zu + der Arzt
+F Um fünf gehe ich [nach] Hause. | 五点我回家。 | 回家
+O mit dem Fahrrad / ich / zur Arbeit / fahre | Ich fahre mit dem Fahrrad zur Arbeit. | 我骑自行车上班。
+R 我怎么去邮局？ | Wie komme ich zur Post?
+
+### 12 | Der Drucker ist kaputt
+== a1-24 | 礼貌请求：könnten / würden（höfliche Bitten） | Könnten Sie mir helfen?
+? 请别人帮忙时，用 könnten 或 würden 比直接用命令式更客气。
+? 结构：Könnten / Würden + Sie + （其他）+ 动词原形放句末？
+T 直接 | 客气
+T Helfen Sie mir! | Könnten Sie mir bitte helfen?
+T Rufen Sie zurück! | Würden Sie bitte zurückrufen?
+T Kommen Sie morgen! | Könnten Sie morgen kommen?
+! könnten 的变位：ich könnte, du könntest, er/sie könnte, wir/sie/Sie könnten。
+! 回答：Ja, gern. / Natürlich. / Tut mir leid, das geht nicht.
+E Könnten Sie das bitte wiederholen? | 您能再说一遍吗？
+E Würden Sie mich bitte zurückrufen? | 您能给我回个电话吗？
+E Könntest du das Fenster aufmachen? | 你能开一下窗吗？
+C Könnten Sie mir bitte helfen? | 您能帮我一下吗？
+C Würden Sie bitte langsam sprechen? | 您能说慢一点吗？
+F [Könnten] Sie mir bitte helfen? | 您能帮帮我吗？ | können，客气
+F [Würden] Sie bitte die Tür zumachen? | 您能把门关上吗？ | werden，客气
+F [Könntest] du mir das Buch geben? | 你能把书给我吗？ | du 形式
+F Könnten Sie den Drucker [reparieren]? | 您能修一下打印机吗？ | 动词原形放句末
+O Sie / könnten / bitte / zurückrufen | Könnten Sie bitte zurückrufen? | 您能回个电话吗？
+O würden / das Licht / Sie / anmachen | Würden Sie das Licht anmachen? | 您能开一下灯吗？
+R 您能帮我吗？ | Könnten Sie mir helfen? || Könnten Sie mir bitte helfen?
+
+== a1-25 | 人称代词第四格（Personalpronomen im Akkusativ） | Ich rufe Sie zurück.
+? 代词做宾语（第四格）时形式会变：
+T 第一格 | ich | du | er | sie | es | wir | ihr | sie / Sie
+T 第四格 | mich | dich | ihn | sie | es | uns | euch | sie / Sie
+! 只有 ich、du、er、wir、ihr 变了；sie、es、Sie 保持不变。
+E Ich rufe Sie morgen zurück. | 我明天给您回电话。
+E Der Drucker? Ich bringe ihn morgen vorbei. | 打印机？我明天把它送过来。
+E Kannst du mich hören? | 你能听到我说话吗？
+C Ich verstehe dich nicht. | 我听不懂你说的。
+C Wir besuchen euch am Sonntag. | 我们星期天去看你们。
+F Der Techniker repariert den Drucker. Er repariert [ihn]. | 技术员修打印机。他修它。 | der Drucker → er
+F Ich rufe [dich] morgen an. | 我明天给你打电话。 | du
+F Besuchst du [uns]? | 你来看我们吗？ | wir
+F Die Lampe ist schön. Ich kaufe [sie]. | 这盏灯很漂亮，我买了。 | die Lampe
+F Kannst du [mich] abholen? | 你能来接我吗？ | ich
+F Herr Schulz, ich verbinde [Sie]. | 舒尔茨先生，我给您转接。 | Sie
+F Kinder, ich liebe [euch]! | 孩子们，我爱你们！ | ihr
+R 我明天给您回电话。 | Ich rufe Sie morgen zurück.
+
+### 13 | Neue Kleidung
+== a1-26 | 比较级和最高级（Komparativ und Superlativ） | billig – billiger – am billigsten
+? 比较级：形容词 + -er（比……更）；最高级：am + 形容词 + -sten（最……）。
+? 比较时用 als：Die Jacke ist billiger als der Mantel.
+T 原级 | 比较级 | 最高级
+T billig | billiger | am billigsten
+T schön | schöner | am schönsten
+T alt | älter | am ältesten
+T groß | größer | am größten
+T gut | besser | am besten
+T gern | lieber | am liebsten
+T viel | mehr | am meisten
+! 单音节形容词常加变音：alt → älter，groß → größer，jung → jünger。
+E Die grüne Jacke ist günstiger. | 绿色的夹克更便宜。
+E Der Mantel ist teurer als die Jacke. | 大衣比夹克贵。
+E Am liebsten trage ich Jeans. | 我最喜欢穿牛仔裤。
+C Welches Kleid gefällt dir besser? | 你更喜欢哪条连衣裙？
+C Das blaue Hemd steht dir am besten. | 那件蓝衬衫最适合你。
+F Die Hose ist [billiger] als der Rock. | 裤子比裙子便宜。 | billig，比较级
+F Mein Bruder ist [älter] als ich. | 我哥哥比我大。 | alt，比较级
+F Das Hemd gefällt mir [besser]. | 我更喜欢这件衬衫。 | gut，比较级
+F Ich trinke [lieber] Tee als Kaffee. | 比起咖啡我更喜欢喝茶。 | gern，比较级
+F Die Schuhe sind am [teuersten]. | 这双鞋最贵。 | teuer，最高级
+F Was isst du am [liebsten]? | 你最喜欢吃什么？ | gern，最高级
+F Berlin ist [größer] als Bonn. | 柏林比波恩大。 | groß，比较级
+O ist / der Mantel / als / teurer / die Jacke | Der Mantel ist teurer als die Jacke. | 大衣比夹克贵。
+R 我更喜欢绿色的夹克。 | Die grüne Jacke gefällt mir besser.
+
+== a1-27 | 疑问冠词 welcher 和指示冠词 dieser（Frage- und Demonstrativartikel） | Welche Jacke? – Diese!
+? welch-（哪个）和 dies-（这个）的词尾和定冠词 der / das / die 一致。
+T 定冠词 | der | das | die | die（复数）
+T 第一格 | welcher / dieser | welches / dieses | welche / diese | welche / diese
+T 第四格 | welchen / diesen | welches / dieses | welche / diese | welche / diese
+! 记法：der → dieser，den → diesen，das → dieses，die → diese。
+E Welche Jacke gefällt dir? – Diese hier. | 你喜欢哪件夹克？——这件。
+E Welchen Rock nimmst du? | 你要哪条裙子？
+E Dieses Kleid ist sehr schön. | 这条连衣裙很漂亮。
+C Welche Größe haben Sie? | 您穿多大码？
+C Dieser Mantel ist zu teuer. | 这件大衣太贵了。
+F [Welche] Farbe gefällt dir? | 你喜欢哪种颜色？ | die Farbe
+F [Welcher] Pullover ist billiger? | 哪件毛衣更便宜？ | der Pullover，第一格
+F [Welches] Hemd nimmst du? | 你要哪件衬衫？ | das Hemd
+F Ich nehme [diesen] Rock. | 我要这条裙子。 | der Rock，第四格
+F [Diese] Schuhe sind bequem. | 这双鞋很舒服。 | 复数
+F [Dieses] T-Shirt ist zu klein. | 这件T恤太小了。 | das T-Shirt
+F [Welchen] Mantel möchtest du? | 你想要哪件大衣？ | der Mantel，第四格
+O gefällt / welche / dir / Jacke | Welche Jacke gefällt dir? | 你喜欢哪件夹克？
+R 我要这件夹克。 | Ich nehme diese Jacke.
+
+== a1-28 | 人称代词第三格（Personalpronomen im Dativ） | Die Jacke gefällt mir.
+? 有些动词后面接第三格（Dativ），比如 gefallen（喜欢）、passen（合身）、stehen（适合）、gehören（属于）、helfen（帮助）。
+T 第一格 | ich | du | er | sie | es | wir | ihr | sie / Sie
+T 第三格 | mir | dir | ihm | ihr | ihm | uns | euch | ihnen / Ihnen
+! “我喜欢这件夹克”德语是 Die Jacke gefällt mir.——夹克是主语，“我”用第三格。
+E Die Jacke gefällt mir. | 我喜欢这件夹克。
+E Die Hose passt ihm nicht. | 这条裤子他穿不合身。
+E Das Kleid steht dir gut. | 这条连衣裙很适合你。
+C Gehört der Koffer Ihnen? | 这个行李箱是您的吗？
+C Kannst du mir helfen? | 你能帮我吗？
+F Die Schuhe gefallen [mir]. | 我喜欢这双鞋。 | ich
+F Die Farbe steht [dir] gut. | 这个颜色很适合你。 | du
+F Der Rock passt [ihr] nicht. | 这条裙子她穿不合身。 | sie（她）
+F Das Buch gehört [ihm]. | 这本书是他的。 | er
+F Wie geht es [Ihnen]? | 您好吗？ | Sie
+F Ich helfe [euch]. | 我帮你们。 | ihr
+F Gefällt [dir] das Hemd? | 你喜欢这件衬衫吗？ | du
+O gefällt / mir / die Jacke / sehr | Die Jacke gefällt mir sehr. | 我非常喜欢这件夹克。
+R 这条裤子很适合你。 | Die Hose steht dir gut.
+
+### 14 | Eine Einladung
+== a1-29 | 现在完成时（Perfekt） | Ich habe gefeiert. Ich bin gefahren.
+? 口语里讲过去的事情，大多数动词用现在完成时：haben 或 sein 的变位（第 2 位）+ 过去分词（句末）。
+? 过去分词：规则动词 ge- + 词干 + -t（machen → gemacht）；很多不规则动词 ge- + … + -en（kommen → gekommen）。
+T 原形 | 助动词 | 过去分词
+T machen | haben | gemacht
+T feiern | haben | gefeiert
+T kaufen | haben | gekauft
+T essen | haben | gegessen
+T fahren | sein | gefahren
+T kommen | sein | gekommen
+T einkaufen | haben | eingekauft
+! 表示位置移动（gehen, fahren, kommen, fliegen）或状态变化的动词用 sein，其余大多用 haben。
+E Gestern habe ich Geburtstag gefeiert. | 昨天我庆祝了生日。
+E Wir haben im Garten gegrillt. | 我们在花园里烧烤了。
+E Am Wochenende bin ich nach Hamburg gefahren. | 周末我去了汉堡。
+C Was hast du gestern gemacht? | 你昨天做了什么？
+C Lea ist um acht Uhr gekommen. | 莉娅八点来的。
+F Ich [habe] Kuchen gebacken. | 我烤了蛋糕。 | 助动词
+F Wir [sind] ins Kino gegangen. | 我们去看电影了。 | 助动词，gehen
+F Was hast du gestern [gemacht]? | 你昨天做了什么？ | machen
+F Wir haben die ganze Nacht [getanzt]. | 我们跳了一整夜的舞。 | tanzen
+F Er [ist] mit dem Zug gefahren. | 他坐火车去的。 | 助动词，fahren
+F Ich habe am Samstag [eingekauft]. | 我星期六买了东西。 | einkaufen
+F Hast du schon [gegessen]? | 你吃过饭了吗？ | essen
+O habe / gefeiert / ich / gestern | Gestern habe ich gefeiert. || Ich habe gestern gefeiert. | 我昨天庆祝了。
+R 你昨天做了什么？ | Was hast du gestern gemacht?
+
+== a1-30 | 序数词和日期（Ordinalzahlen und Datum） | am zwölften Mai
+? 序数词表示“第几”：1–19 加 -te，20 以上加 -ste。几个特殊的要单独记。
+? 说日期“在几号”用 am + 序数词 + -en：am ersten Mai。写成数字时加一个点：am 1. Mai。
+T 数字 | 第……（der） | 在……号（am）
+T 1 | der erste | am ersten
+T 2 | der zweite | am zweiten
+T 3 | der dritte | am dritten
+T 7 | der siebte | am siebten
+T 12 | der zwölfte | am zwölften
+T 20 | der zwanzigste | am zwanzigsten
+! 特殊：erste, dritte, siebte。问日期：Der Wievielte ist heute? / Wann hast du Geburtstag?
+E Heute ist der erste Mai. | 今天是五月一日。
+E Am zwölften Mai habe ich Geburtstag. | 我五月十二日过生日。
+E Die Party ist am dritten Juni. | 聚会在六月三日。
+C Wann hast du Geburtstag? | 你什么时候过生日？
+C Am dritten Oktober ist ein Feiertag. | 十月三日是节日。
+F Heute ist der [erste] April. | 今天是四月一日。 | 1
+F Ich habe am [zweiten] Mai Geburtstag. | 我五月二日过生日。 | 2
+F Die Hochzeit ist am [dritten] Juli. | 婚礼在七月三日。 | 3
+F Wir feiern am [siebten] Dezember. | 我们十二月七日庆祝。 | 7
+F Heute ist der [zwanzigste] März. | 今天是三月二十日。 | 20
+F Weihnachten ist am [fünfundzwanzigsten] Dezember. | 圣诞节在十二月二十五日。 | 25
+O Geburtstag / am ersten Mai / ich / habe | Ich habe am ersten Mai Geburtstag. || Am ersten Mai habe ich Geburtstag. | 我五月一日过生日。
+R 今天是五月三日。 | Heute ist der dritte Mai.

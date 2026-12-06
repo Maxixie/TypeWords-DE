@@ -23,6 +23,12 @@
 
 *Schritte plus Neu* 是 Hueber Verlag 的注册商标，本项目与 Hueber Verlag 没有任何关联。如果你在用这套教材，建议配合正版教材学习。
 
+## 语法模块（A1）
+
+德语版新增，原版没有。导航栏「语法」进入，按 Schritte plus Neu A1 第 1–14 课分成 30 个语法点，每课文章学完后会提示跳转到本课语法。每个语法点先看规则卡（中文讲解，关键术语附德语），再做打字练习：跟打 → 填空 → 连词成句 → 中译德，大小写和变音严格判定，做错的题按遗忘曲线进入错题复习。
+
+规则说明、表格、例句和练习全部原创（`data/original/grammar/a1.txt` → `scripts/build_grammar.py` → `public/grammar/a1.json`）。参考书只用来确定语法点的范围和顺序，不摘抄书中内容。
+
 ## 课本 PDF 转 Markdown
 
 `tools/pdf2md/` 里有一个调用开源项目 [Docling](https://github.com/docling-project/docling)（MIT 许可）的转换脚本，可以把课本 PDF 转成 Markdown，方便整理词表。转换结果保存在 `data/private/`，这个目录已被 `.gitignore` 忽略，只能留在本地或私有仓库，不要公开。用法见 [tools/pdf2md/README.md](tools/pdf2md/README.md)。

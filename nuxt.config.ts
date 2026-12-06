@@ -65,6 +65,7 @@ export default defineNuxtConfig({
   routeRules: {
     '/words': { ssr: false },
     '/articles': { ssr: false },
+    '/grammar': { ssr: false },
     '/setting': { ssr: false },
   },
   vite: {
