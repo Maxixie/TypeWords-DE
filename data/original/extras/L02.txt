@@ -1,0 +1,81 @@
+@ | 家庭成员 | die Familie/der Vater/die Mutter/die Eltern/der Bruder/die Schwester/die Geschwister/der Sohn/die Tochter/die Großeltern/die Oma/der Opa/der Enkel/die Enkelin
+@ | 夫妻 | der Mann/die Frau/der Ehemann/die Ehefrau
+@ | 婚姻状况 | der Familienstand/ledig/verheiratet/geschieden/verwitwet
+@ | 方位 | der Norden/der Osten/der Süden/der Westen
+@ | 人称代词 | ich/du/er/sie/wir/ihr/Sie
+@ | 物主代词 | mein/dein/Ihr
+@ | 个人信息 | der Geburtsort/der Wohnort/das Alter/der Familienstand
+@ | 男女成对 | der Lehrer/die Lehrerin/der Deutsche/die Deutsche/der Enkel/die Enkelin
+lernen | s | Ich lerne Deutsch. | 我学德语。
+lernen | p | Deutsch lernen | 学德语
+der Park | s | Die Kinder sind im Park. | 孩子们在公园里。
+die Pause | s | Wir machen eine Pause. | 我们休息一下。
+die Pause | p | eine Pause machen | 休息一下
+die Familie | s | Das ist meine Familie. | 这是我的家人。
+die Familie | p | eine große Familie | 一个大家庭
+der Vater | s | Mein Vater heißt Peter. | 我爸爸叫彼得。
+die Großeltern | s | Meine Großeltern wohnen in Österreich. | 我的祖父母住在奥地利。
+die Mutter | s | Meine Mutter kommt aus Polen. | 我妈妈来自波兰。
+die Eltern | s | Meine Eltern leben in Hamburg. | 我的父母住在汉堡。
+der Bruder | s | Ich habe einen Bruder. | 我有一个哥哥（弟弟）。
+die Geschwister | s | Hast du Geschwister? | 你有兄弟姐妹吗？
+das Jahr | s | Ich bin 30 Jahre alt. | 我 30 岁。
+das Jahr | p | … Jahre alt sein | ……岁
+leben | s | Wir leben in der Schweiz. | 我们生活在瑞士。
+in | s | Ich wohne in Berlin. | 我住在柏林。
+gut | s | Wie geht's? – Gut, danke! | 你好吗？——很好，谢谢！
+super | s | Der Park ist super! | 这个公园超棒！
+na ja | s | Wie geht's? – Na ja, es geht. | 你好吗？——嗯，还行吧。
+ach | s | Ach so, Sie sind Lehrerin! | 啊，原来您是老师！
+so | s | Ach so! Jetzt verstehe ich. | 原来如此！现在我明白了。
+so | p | ach so | 原来如此
+sehr | s | Danke, sehr gut! | 谢谢，非常好！
+sehr | p | sehr gut | 非常好
+der Enkel | s | Der Enkel heißt Max. | 孙子叫马克斯。
+die Enkelin | s | Oma und ihre Enkelin sind im Park. | 奶奶和孙女在公园里。
+die Tochter | s | Meine Tochter ist acht Jahre alt. | 我女儿八岁。
+der Sohn | s | Unser Sohn lernt Deutsch. | 我们的儿子在学德语。
+die Schwester | s | Meine Schwester wohnt in Wien. | 我姐姐住在维也纳。
+die Oma | s | Meine Oma ist 80 Jahre alt. | 我奶奶 80 岁了。
+der Mann | s | Das ist mein Mann Jonas. | 这是我丈夫约纳斯。
+der Opa | s | Mein Opa kommt aus Ungarn. | 我爷爷来自匈牙利。
+dein | s | Wie heißt dein Bruder? | 你哥哥叫什么名字？
+mein | s | Mein Name ist Lin. | 我姓林。
+Ihr | s | Wie ist Ihr Vorname? | 您的名字是什么？
+der Ehemann | s | Ihr Ehemann kommt aus Spanien. | 她的丈夫来自西班牙。
+die Ehefrau | s | Seine Ehefrau ist Lehrerin. | 他的妻子是老师。
+falsch | s | Das ist falsch. Das ist nicht mein Name. | 这不对。这不是我的名字。
+falsch | p | richtig oder falsch | 对还是错
+sie | s | Das ist Anna. Sie kommt aus Deutschland. | 这是安娜。她来自德国。
+sie | s | Das sind meine Eltern. Sie wohnen in Polen. | 这是我的父母。他们住在波兰。
+zusammen | s | Wir wohnen zusammen. | 我们住在一起。
+geschieden | s | Meine Eltern sind geschieden. | 我的父母离婚了。
+er | s | Das ist Tom. Er ist mein Bruder. | 这是汤姆。他是我的兄弟。
+wohnen | s | Wo wohnst du? – Ich wohne in München. | 你住在哪里？——我住在慕尼黑。
+wohnen | p | in … wohnen | 住在……
+jetzt | s | Ich wohne jetzt in Deutschland. | 我现在住在德国。
+ihr | s | Woher kommt ihr? | 你们从哪里来？
+wir | s | Wir sind eine große Familie. | 我们是一个大家庭。
+die Zahl | s | Die Zahlen von eins bis zehn sind leicht. | 一到十的数字很简单。
+wo | s | Wo wohnen Ihre Eltern? | 您的父母住在哪里？
+geboren | s | Ich bin in Shanghai geboren. | 我出生在上海。
+geboren | p | in … geboren sein | 出生在……
+die Nummer | s | Wie ist Ihre Telefonnummer? | 您的电话号码是多少？
+verheiratet | s | Sind Sie verheiratet? – Ja, seit zehn Jahren. | 您结婚了吗？——是的，结婚十年了。
+haben | s | Ich habe zwei Kinder. | 我有两个孩子。
+haben | p | ich habe, du hast, er hat | 我有，你有，他有
+der Geburtsort | s | Mein Geburtsort ist Peking. | 我的出生地是北京。
+der Wohnort | s | Mein Wohnort ist Köln. | 我的居住地是科隆。
+der Familienstand | s | Familienstand: ledig | 婚姻状况：未婚
+ledig | s | Mein Bruder ist ledig. | 我哥哥未婚。
+verwitwet | s | Meine Oma ist verwitwet. | 我奶奶丧偶了。
+das Alter | s | Alter: 35 Jahre | 年龄：35 岁
+der Norden | s | Hamburg liegt im Norden von Deutschland. | 汉堡位于德国北部。
+der Osten | s | Dresden liegt im Osten. | 德累斯顿位于东部。
+der Süden | s | München liegt im Süden. | 慕尼黑位于南部。
+der Westen | s | Köln liegt im Westen. | 科隆位于西部。
+die Hauptstadt | s | Berlin ist die Hauptstadt von Deutschland. | 柏林是德国的首都。
+der Lehrer | s | Der Lehrer heißt Herr Wagner. | 老师叫瓦格纳先生。
+die Lehrerin | s | Meine Mutter ist Lehrerin. | 我妈妈是老师。
+der Deutsche | s | Er ist Deutscher und wohnt in Bonn. | 他是德国人，住在波恩。
+die Deutsche | s | Sie ist Deutsche, aber sie lebt in Spanien. | 她是德国人，但住在西班牙。

@@ -1,0 +1,90 @@
+# 格式：单词 | s(例句)/p(搭配) | 德语 | 中文；@ | 分组名 | 词1/词2/...
+@ | 问候与告别 | Guten Morgen/Guten Tag/Guten Abend/Gute Nacht/hallo/Auf Wiedersehen/Auf Wiederhören/tschüs
+@ | 国家 | Deutschland/Österreich/die Schweiz/Polen/die Türkei/Spanien/Ungarn
+@ | 疑问词 | wie/wer/was/woher
+@ | 名字 | der Name/der Vorname/der Familienname
+@ | 人称 | ich/du/Sie
+@ | 地址信息 | die Adresse/die Straße/die Postleitzahl/die Stadt/das Land
+ich | s | Ich heiße Mei. | 我叫梅。
+ich | s | Ich komme aus China. | 我来自中国。
+heißen | s | Wie heißen Sie? | 您叫什么名字？
+heißen | p | Ich heiße … | 我叫……
+der Name | s | Mein Name ist Paul Weber. | 我的名字是保罗·韦伯。
+der Name | p | Wie ist Ihr Name? | 您叫什么名字？
+kommen | s | Woher kommst du? – Ich komme aus Spanien. | 你从哪里来？——我来自西班牙。
+kommen | p | aus … kommen | 来自……
+Deutschland | s | Anna kommt aus Deutschland. | 安娜来自德国。
+sprechen | s | Sprechen Sie Deutsch? | 您说德语吗？
+sprechen | p | Deutsch sprechen | 说德语
+Deutsch | s | Ich spreche ein bisschen Deutsch. | 我会说一点德语。
+und | s | Ich komme aus Polen und wohne in Berlin. | 我来自波兰，住在柏林。
+ein bisschen | s | Ich spreche ein bisschen Englisch. | 我会说一点英语。
+Guten Tag | s | Guten Tag, Frau Müller! | 您好，米勒女士！
+hallo | s | Hallo, ich bin Tom. | 你好，我是汤姆。
+Auf Wiedersehen | s | Auf Wiedersehen, Herr Klein! | 再见，克莱因先生！
+tschüs | s | Tschüs, bis morgen! | 再见，明天见！
+der Herr | s | Das ist Herr Schmidt. | 这是施密特先生。
+der Herr | p | Guten Tag, Herr … | 您好，……先生
+das Kind | s | Das Kind heißt Lili. | 这个孩子叫莉莉。
+Guten Abend | s | Guten Abend, meine Damen und Herren! | 女士们先生们，晚上好！
+die Dame | s | Die Dame kommt aus Österreich. | 这位女士来自奥地利。
+willkommen | s | Herzlich willkommen in Deutschland! | 热烈欢迎来到德国！
+willkommen | p | Herzlich willkommen! | 热烈欢迎！
+bei | s | Ich bin bei Anna. | 我在安娜那里。
+die Musik | s | Die Musik ist toll! | 这音乐很棒！
+international | s | Der Kurs ist international. | 这个课程是国际化的。
+Guten Morgen | s | Guten Morgen! Wie geht es Ihnen? | 早上好！您好吗？
+die Frau | s | Das ist Frau Wagner. | 这是瓦格纳女士。
+die Frau | p | Guten Tag, Frau … | 您好，……女士
+danke | s | Danke, gut. Und Ihnen? | 谢谢，很好。您呢？
+danke | p | Danke schön! | 非常感谢！
+Gute Nacht | s | Gute Nacht, Papa! | 晚安，爸爸！
+der Papa | s | Mein Papa kommt aus Ungarn. | 我爸爸来自匈牙利。
+sein | s | Ich bin Mei. Wer sind Sie? | 我是梅。您是谁？
+sein | p | ich bin, du bist, Sie sind | 我是，你是，您是
+die Entschuldigung | s | Entschuldigung, wie heißen Sie? | 打扰一下，您叫什么名字？
+wie | s | Wie geht es dir? | 你好吗？
+wie | p | Wie geht's? | 你好吗？（口语）
+Sie | s | Kommen Sie aus Österreich? | 您来自奥地利吗？
+wer | s | Wer ist das? – Das ist Herr Klein. | 这是谁？——这是克莱因先生。
+ja | s | Ja, ich spreche Deutsch. | 是的，我说德语。
+nein | s | Nein, ich komme nicht aus Polen. | 不，我不是来自波兰。
+woher | s | Woher kommen Sie? | 您来自哪里？
+aus | s | Ich komme aus der Türkei. | 我来自土耳其。
+du | s | Wie heißt du? | 你叫什么名字？
+Österreich | s | Wien ist in Österreich. | 维也纳在奥地利。
+die Schweiz | s | Ich komme aus der Schweiz. | 我来自瑞士。
+aha | s | Aha, Sie kommen aus Spanien! | 啊哈，您来自西班牙！
+toll | s | Berlin ist toll! | 柏林很棒！
+interessant | s | Der Kurs ist sehr interessant. | 这个课程很有意思。
+was | s | Was sprechen Sie? | 您说什么语言？
+auch | s | Ich spreche auch Englisch. | 我也说英语。
+die Sprache | s | Deutsch ist eine interessante Sprache. | 德语是一门有趣的语言。
+die Sprache | p | Welche Sprachen sprechen Sie? | 您会说哪些语言？
+der Buchstabe | s | Das Wort hat fünf Buchstaben. | 这个词有五个字母。
+das Alphabet | s | Das deutsche Alphabet hat 26 Buchstaben und ä, ö, ü, ß. | 德语字母表有 26 个字母，外加 ä、ö、ü、ß。
+Wie bitte? | s | Wie bitte? Wie heißen Sie? | 您说什么？您叫什么名字？
+buchstabieren | s | Können Sie das bitte buchstabieren? | 您能拼一下吗？
+die Firma | s | Ich arbeite bei der Firma Bauer. | 我在鲍尔公司工作。
+Vielen Dank | s | Vielen Dank für die Hilfe! | 非常感谢您的帮助！
+Auf Wiederhören | s | Danke für den Anruf. Auf Wiederhören! | 谢谢您的来电。再见！
+die Adresse | s | Wie ist Ihre Adresse? | 您的地址是什么？
+die Visitenkarte | s | Hier ist meine Visitenkarte. | 这是我的名片。
+der Vorname | s | Mein Vorname ist Mei. | 我的名字是梅。
+der Familienname | s | Mein Familienname ist Lin. | 我姓林。
+die Straße | s | Ich wohne in der Goethestraße. | 我住在歌德街。
+die Stadt | s | Wien ist eine schöne Stadt. | 维也纳是一座美丽的城市。
+das Land | s | Woher kommen Sie? Aus welchem Land? | 您来自哪里？哪个国家？
+die E-Mail | s | Wie ist Ihre E-Mail-Adresse? | 您的电子邮件地址是什么？
+das Telefon | s | Das Telefon klingelt. | 电话响了。
+das Telefon | p | die Telefonnummer | 电话号码
+das Formular | s | Bitte füllen Sie das Formular aus. | 请填写这张表格。
+der Kurs | s | Der Deutschkurs ist am Montag. | 德语课在星期一。
+der Kurs | p | einen Kurs machen | 上一门课
+die Fremdsprache | s | Englisch ist meine erste Fremdsprache. | 英语是我的第一外语。
+die Anmeldung | s | Die Anmeldung für den Kurs ist hier. | 课程报名在这里。
+die Postleitzahl | s | Wie ist die Postleitzahl von Hamburg? | 汉堡的邮政编码是多少？
+Polen | s | Warschau ist die Hauptstadt von Polen. | 华沙是波兰的首都。
+die Türkei | s | Mein Kollege kommt aus der Türkei. | 我的同事来自土耳其。
+Spanien | s | Maria kommt aus Spanien. | 玛丽亚来自西班牙。
+Ungarn | s | Budapest ist in Ungarn. | 布达佩斯在匈牙利。
