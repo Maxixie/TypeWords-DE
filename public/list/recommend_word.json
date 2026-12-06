@@ -2,14 +2,14 @@
   {
     "id": "spn-a11",
     "enName": "spn-a11",
-    "name": "Schritte plus Neu A1.1（全册）",
-    "description": "Schritte plus Neu A1.1 Lektion 1–7 学习词汇（Lernwortschatz），共 496 词，按课次排列",
+    "name": "德语 A1.1 综合词表",
+    "description": "合并 Schritte plus Neu A1.1、Das Leben A1.1 和 Goethe A1 词表并去重，共 774 词。先按 Schritte 第 1–7 课排列，后接其他教材新增词",
     "categoryId": 1,
     "url": "spn-a11.json",
-    "length": 496,
+    "length": 774,
     "language": "de",
     "translateLanguage": "zh_CN",
-    "version": 1,
+    "version": 2,
     "type": "word",
     "isDefault": false,
     "recommended": true,
@@ -18,7 +18,7 @@
     "updatedAt": "2026-12-06 00:00:00",
     "cover": null,
     "hidden": false,
-    "category": "Schritte plus Neu",
+    "category": "德语 A1",
     "tags": [
       "A1.1"
     ]
@@ -26,14 +26,14 @@
   {
     "id": "spn-a12",
     "enName": "spn-a12",
-    "name": "Schritte plus Neu A1.2（全册）",
-    "description": "Schritte plus Neu A1.2 Lektion 8–14 学习词汇（Lernwortschatz），共 547 词，按课次排列",
+    "name": "德语 A1.2 综合词表",
+    "description": "合并 Schritte plus Neu A1.2、Das Leben A1.2 和 Goethe A1 词表并去重（不含 A1.1 已有的词），共 920 词。先按 Schritte 第 8–14 课排列，后接其他教材新增词",
     "categoryId": 1,
     "url": "spn-a12.json",
-    "length": 547,
+    "length": 920,
     "language": "de",
     "translateLanguage": "zh_CN",
-    "version": 1,
+    "version": 2,
     "type": "word",
     "isDefault": false,
     "recommended": true,
@@ -42,7 +42,7 @@
     "updatedAt": "2026-12-06 00:00:00",
     "cover": null,
     "hidden": false,
-    "category": "Schritte plus Neu",
+    "category": "德语 A1",
     "tags": [
       "A1.2"
     ]

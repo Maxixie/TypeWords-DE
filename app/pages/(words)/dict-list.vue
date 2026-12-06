@@ -88,7 +88,7 @@ watch(dict_list, val => {
     })
     tour.addStep({
       id: 'step2',
-      text: '选一本要学的单词本，比如 Schritte plus Neu A1.1（全册），或者某一课',
+      text: '选一本要学的单词本：A1.1 综合词表（入门先学这本）或 A1.2 综合词表',
       attachTo: { element: `#dict-${cet4.id}`, on: 'bottom' },
       buttons: [
         {
