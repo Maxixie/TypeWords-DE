@@ -5,7 +5,7 @@ import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'data/original/grammar/a1.txt')
 OUT = os.path.join(ROOT, 'public/grammar/a1.json')
-ORDER = {'copy': 0, 'fill': 1, 'order': 2, 'trans': 3}
+ORDER = {'conj': 0, 'copy': 1, 'fill': 2, 'order': 3, 'trans': 4}
 
 
 def split(s):
@@ -70,6 +70,14 @@ def parse():
             chunks, ans, cn = split(rest)
             answers = alts(ans)
             topic['exercises'].append({'type': 'order', 'chunks': [c.strip() for c in chunks.split('/')], 'answers': answers, 'de': answers[0], 'cn': cn})
+        elif tag == 'K':
+            verb, cn, forms = split(rest)
+            rows = []
+            for part in forms.split(';'):
+                pron, ans = part.split('=')
+                rows.append({'p': pron.strip(), 'a': ans.strip()})
+            de = ', '.join(f"{r['p'].split('/')[0]} {r['a']}" for r in rows)
+            topic['exercises'].append({'type': 'conj', 'verb': verb, 'cn': cn, 'rows': rows, 'de': de})
         elif tag == 'R':
             cn, ans = split(rest)
             answers = alts(ans)

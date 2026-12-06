@@ -9,13 +9,15 @@ export interface GrammarBlock {
 }
 export interface GrammarExercise {
   id: string
-  type: 'copy' | 'fill' | 'order' | 'trans'
+  type: 'conj' | 'copy' | 'fill' | 'order' | 'trans'
   de: string
   cn: string
   segs?: { s?: string; a?: string }[]
   chunks?: string[]
   answers?: string[]
   hint?: string
+  verb?: string
+  rows?: { p: string; a: string }[]
 }
 export interface GrammarTopic {
   id: string

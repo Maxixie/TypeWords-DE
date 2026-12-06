@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // 德语版：语法打字练习（跟打 / 填空 / 连词成句 / 中译德），大小写和变音严格区分
-import { computed, nextTick, onMounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { BaseButton } from '@/base'
 import UmlautKeys from '@/components/german/UmlautKeys.vue'
 import { usePlayCorrect, useTTsPlayAudio } from '@/core/hooks/sound.ts'
@@ -9,15 +9,16 @@ import { gradeExercise, isCorrect, isLooseMatch, type GrammarExercise } from '@/
 const props = defineProps<{ exercises: GrammarExercise[] }>()
 const emit = defineEmits<{ done: [result: { correct: number; total: number; wrong: GrammarExercise[] }] }>()
 
-const TYPE_LABEL = { copy: '跟打', fill: '填空', order: '连词成句', trans: '中译德' } as const
+const TYPE_LABEL = { conj: '变位', copy: '跟打', fill: '填空', order: '连词成句', trans: '中译德' } as const
 const TYPE_TIP = {
+  conj: '写出每个人称的变位形式，空格 / 回车跳到下一格',
   copy: '照着上面的句子打一遍',
-  fill: '在空格里填入正确的形式',
+  fill: '在空格里填入正确的形式，空格键跳到下一个空',
   order: '把词块排成正确的句子，打出整句',
   trans: '只看中文，打出德语句子',
 } as const
 
-const tts = useTTsPlayAudio()
+const playTts = useTTsPlayAudio()
 const playCorrect = usePlayCorrect()
 
 const idx = ref(0)
@@ -35,11 +36,15 @@ const ex = computed(() => props.exercises[idx.value])
 const answers = computed(() => {
   const e = ex.value
   if (!e) return []
-  if (e.type === 'fill') return [(e.segs ?? []).filter(s => s.a).map(s => s.a!).join(' | ')]
+  if (e.type === 'fill' || e.type === 'conj') return [blankAnswers.value.join(' | ')]
   if (e.type === 'copy') return [e.de]
   return e.answers ?? [e.de]
 })
-const blankAnswers = computed(() => (ex.value?.segs ?? []).filter(s => s.a).map(s => s.a!))
+const blankAnswers = computed(() =>
+  ex.value?.type === 'conj' ? (ex.value.rows ?? []).map(r => r.a) : (ex.value?.segs ?? []).filter(s => s.a).map(s => s.a!)
+)
+const isBlanks = computed(() => ex.value?.type === 'fill' || ex.value?.type === 'conj')
+const rowState = ref<('right' | 'wrong' | '')[]>([])
 
 // 连词成句：每道题固定打乱一次
 const shuffled = computed(() => {
@@ -57,6 +62,7 @@ function reset() {
   phase.value = 'answer'
   text.value = ''
   blanks.value = blankAnswers.value.map(() => '')
+  rowState.value = blankAnswers.value.map(() => '')
   lastWrong.value = ''
   looseHint.value = false
   firstTry = true
@@ -72,12 +78,13 @@ watch(() => ex.value?.id, reset)
 onMounted(reset)
 
 function userAnswer() {
-  return ex.value?.type === 'fill' ? blanks.value.join(' | ') : text.value
+  return isBlanks.value ? blanks.value.join(' | ') : text.value
 }
 
 function check(): boolean {
-  if (ex.value?.type === 'fill') {
-    return blankAnswers.value.every((a, i) => isCorrect(blanks.value[i] ?? '', [a]))
+  if (isBlanks.value) {
+    rowState.value = blankAnswers.value.map((a, i) => (isCorrect(blanks.value[i] ?? '', [a]) ? 'right' : 'wrong'))
+    return rowState.value.every(r => r === 'right')
   }
   return isCorrect(text.value, answers.value)
 }
@@ -92,7 +99,7 @@ function submit() {
     gradeExercise(ex.value.id, firstTry)
     phase.value = 'right'
     playCorrect()
-    tts.play(ex.value.de)
+    playTts(ex.value.de)
     return
   }
   if (firstTry) {
@@ -102,14 +109,19 @@ function submit() {
   firstTry = false
   lastWrong.value = value
   looseHint.value =
-    ex.value.type === 'fill'
+    isBlanks.value
       ? blankAnswers.value.every((a, i) => isLooseMatch(blanks.value[i] ?? '', [a]))
       : isLooseMatch(text.value, answers.value)
   phase.value = 'wrong'
   text.value = ''
-  blanks.value = blankAnswers.value.map(() => '')
-  tts.play(ex.value.de)
-  nextTick(focusFirst)
+  blanks.value = blanks.value.map((v, i) => (rowState.value[i] === 'right' ? v : ''))
+  playTts(ex.value.de)
+  nextTick(focusFirstEmpty)
+}
+
+function focusFirstEmpty() {
+  const els = [...document.querySelectorAll('.gp-input')] as HTMLInputElement[]
+  ;(els.find(el => !el.value) ?? els[0])?.focus()
 }
 
 function next() {
@@ -120,12 +132,44 @@ function next() {
   idx.value++
 }
 
+// 和背单词一样：答对后按空格（或回车）进入下一题；填空/变位表里按空格跳到下一个空
 function onKeydown(e: KeyboardEvent) {
+  const isSpace = e.key === ' ' || e.code === 'Space'
+  if (phase.value === 'right' && (isSpace || e.key === 'Enter')) {
+    e.preventDefault()
+    return next()
+  }
+  if (isSpace && (e.target as HTMLElement)?.classList?.contains('gp-blank')) {
+    e.preventDefault()
+    const els = [...document.querySelectorAll('.gp-blank')] as HTMLInputElement[]
+    const i = els.indexOf(e.target as HTMLInputElement)
+    if (i >= 0 && i < els.length - 1) els[i + 1].focus()
+    else submit()
+    return
+  }
   if (e.key === 'Enter') {
     e.preventDefault()
+    if (isBlanks.value) {
+      const els = [...document.querySelectorAll('.gp-blank')] as HTMLInputElement[]
+      const i = els.indexOf(e.target as HTMLInputElement)
+      const empty = els.findIndex(el => !el.value)
+      if (empty >= 0 && i >= 0 && i < els.length - 1) return els[i + 1].focus()
+    }
     submit()
   }
 }
+
+// 答对后焦点留在只读输入框里，也可能不在任何输入框里，所以在窗口上也监听一次
+function onWindowKey(e: KeyboardEvent) {
+  if (phase.value !== 'right') return
+  if ((e.target as HTMLElement)?.closest?.('.gp')) return
+  if (e.key === ' ' || e.key === 'Enter') {
+    e.preventDefault()
+    next()
+  }
+}
+onMounted(() => window.addEventListener('keydown', onWindowKey))
+onUnmounted(() => window.removeEventListener('keydown', onWindowKey))
 
 function insertChar(c: string) {
   const el = lastFocused.value ?? (document.querySelector('.gp-input') as HTMLInputElement | null)
@@ -158,7 +202,7 @@ function blankWidth(i: number) {
       <template v-if="ex.type === 'copy'">
         <div class="gp-de">
           {{ ex.de }}
-          <span class="gp-sound" title="朗读" @click="tts.play(ex.de)">🔊</span>
+          <span class="gp-sound" title="朗读" @click="playTts(ex.de)">🔊</span>
         </div>
         <div class="gp-cn">{{ ex.cn }}</div>
       </template>
@@ -170,6 +214,29 @@ function blankWidth(i: number) {
           <span class="gp-chunk" v-for="(c, i) in shuffled" :key="i">{{ c }}</span>
         </div>
         <div class="gp-cn">{{ ex.cn }}</div>
+      </template>
+
+      <!-- 变位表 -->
+      <template v-if="ex.type === 'conj'">
+        <div class="gp-de">{{ ex.verb }}<span class="gp-verb-cn">（{{ ex.cn }}）</span></div>
+        <table class="gp-conj">
+          <tr v-for="(r, i) in ex.rows" :key="i">
+            <td class="gp-pron">{{ r.p }}</td>
+            <td>
+              <input
+                class="gp-input gp-blank"
+                :class="phase === 'right' ? 'right' : rowState[i]"
+                v-model="blanks[i]"
+                @focus="lastFocused = $event.target as HTMLInputElement"
+                :readonly="phase === 'right'"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+              />
+              <span class="gp-row-ans" v-if="phase === 'wrong' && rowState[i] === 'wrong'">{{ r.a }}</span>
+            </td>
+          </tr>
+        </table>
       </template>
 
       <!-- 填空 -->
@@ -195,7 +262,7 @@ function blankWidth(i: number) {
         <div class="gp-hint" v-if="ex.hint">提示：{{ ex.hint }}</div>
       </template>
       <input
-        v-else
+        v-else-if="ex.type !== 'conj'"
         class="gp-input gp-line"
         :class="phase"
         v-model="text"
@@ -211,21 +278,21 @@ function blankWidth(i: number) {
 
       <!-- 反馈 -->
       <div class="gp-feedback right" v-if="phase === 'right'">
-        <div>✓ 正确！<span class="gp-sound" @click="tts.play(ex.de)">🔊</span> {{ ex.de }}</div>
+        <div>✓ 正确！<span v-if="ex.type === 'conj'">{{ ex.verb }}：</span><span class="gp-sound" @click="playTts(ex.de)">🔊</span> {{ ex.de }}</div>
         <div class="text-sm color-gray mt-1">{{ ex.cn }}</div>
       </div>
       <div class="gp-feedback wrong" v-if="phase === 'wrong'">
         <div>
-          正确答案：<b>{{ ex.type === 'fill' ? blankAnswers.join(' … ') : answers[0] }}</b>
-          <span class="gp-sound" @click="tts.play(ex.de)">🔊</span>
+          正确答案：<b>{{ ex.type === 'conj' ? '见上表红字' : ex.type === 'fill' ? blankAnswers.join(' … ') : answers[0] }}</b>
+          <span class="gp-sound" @click="playTts(ex.de)">🔊</span>
         </div>
-        <div class="text-sm mt-1">你的答案：<s>{{ lastWrong }}</s></div>
+        <div class="text-sm mt-1" v-if="ex.type !== 'conj'">你的答案：<s>{{ lastWrong }}</s></div>
         <div class="text-sm mt-1" v-if="looseHint">只差大小写或变音（ä ö ü ß），德语里这些都要写对哦。</div>
         <div class="text-sm color-gray mt-1">请照着正确答案再打一遍，记得更牢。</div>
       </div>
 
       <div class="flex justify-center mt-6">
-        <BaseButton @click="submit">{{ phase === 'right' ? '下一题（回车）' : '提交（回车）' }}</BaseButton>
+        <BaseButton @click="submit">{{ phase === 'right' ? '下一题（空格）' : '提交（回车）' }}</BaseButton>
       </div>
     </div>
   </div>
@@ -309,6 +376,34 @@ function blankWidth(i: number) {
   &.wrong {
     border-bottom-color: #e5484d;
   }
+}
+.gp-verb-cn {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--color-font-3, #888);
+}
+.gp-conj {
+  margin: 1rem auto 0.5rem;
+  border-collapse: collapse;
+  td {
+    padding: 0.25rem 0.6rem;
+    font-size: 1.4rem;
+    text-align: left;
+  }
+  .gp-pron {
+    text-align: right;
+    color: var(--color-font-3, #888);
+    min-width: 6rem;
+  }
+  .gp-blank {
+    width: 10ch;
+    text-align: left;
+  }
+}
+.gp-row-ans {
+  margin-left: 0.6rem;
+  color: #e5484d;
+  font-weight: 600;
 }
 .gp-blank {
   margin: 0 0.3rem;

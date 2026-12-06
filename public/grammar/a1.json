@@ -104,20 +104,133 @@
       {
        "de": "Woher kommen Sie?",
        "cn": "您来自哪里？"
+      },
+      {
+       "de": "Ich wohne jetzt in Deutschland.",
+       "cn": "我现在住在德国。"
+      },
+      {
+       "de": "Wir lernen zusammen Deutsch.",
+       "cn": "我们一起学德语。"
       }
      ],
      "exercises": [
       {
-       "type": "copy",
-       "de": "Ich wohne jetzt in Deutschland.",
-       "cn": "我现在住在德国。",
+       "type": "conj",
+       "verb": "wohnen",
+       "cn": "住",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "wohne"
+        },
+        {
+         "p": "du",
+         "a": "wohnst"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "wohnt"
+        },
+        {
+         "p": "wir",
+         "a": "wohnen"
+        },
+        {
+         "p": "ihr",
+         "a": "wohnt"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "wohnen"
+        }
+       ],
+       "de": "ich wohne, du wohnst, er wohnt, wir wohnen, ihr wohnt, sie wohnen",
        "id": "a1-01-1"
       },
       {
-       "type": "copy",
-       "de": "Wir lernen zusammen Deutsch.",
-       "cn": "我们一起学德语。",
+       "type": "conj",
+       "verb": "kommen",
+       "cn": "来",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "komme"
+        },
+        {
+         "p": "du",
+         "a": "kommst"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "kommt"
+        },
+        {
+         "p": "wir",
+         "a": "kommen"
+        },
+        {
+         "p": "ihr",
+         "a": "kommt"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "kommen"
+        }
+       ],
+       "de": "ich komme, du kommst, er kommt, wir kommen, ihr kommt, sie kommen",
        "id": "a1-01-2"
+      },
+      {
+       "type": "conj",
+       "verb": "heißen",
+       "cn": "叫（名字）",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "heiße"
+        },
+        {
+         "p": "du",
+         "a": "heißt"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "heißt"
+        },
+        {
+         "p": "wir",
+         "a": "heißen"
+        },
+        {
+         "p": "ihr",
+         "a": "heißt"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "heißen"
+        }
+       ],
+       "de": "ich heiße, du heißt, er heißt, wir heißen, ihr heißt, sie heißen",
+       "id": "a1-01-3"
+      },
+      {
+       "type": "fill",
+       "segs": [
+        {
+         "s": "Ich "
+        },
+        {
+         "a": "wohne"
+        },
+        {
+         "s": " jetzt in Deutschland."
+        }
+       ],
+       "de": "Ich wohne jetzt in Deutschland.",
+       "cn": "我现在住在德国。",
+       "hint": "wohnen",
+       "id": "a1-01-4"
       },
       {
        "type": "fill",
@@ -135,7 +248,7 @@
        "de": "Ich komme aus Spanien.",
        "cn": "我来自西班牙。",
        "hint": "kommen",
-       "id": "a1-01-3"
+       "id": "a1-01-5"
       },
       {
        "type": "fill",
@@ -153,7 +266,7 @@
        "de": "Du wohnst in Wien.",
        "cn": "你住在维也纳。",
        "hint": "wohnen",
-       "id": "a1-01-4"
+       "id": "a1-01-6"
       },
       {
        "type": "fill",
@@ -171,7 +284,7 @@
        "de": "Er heißt Tom.",
        "cn": "他叫汤姆。",
        "hint": "heißen",
-       "id": "a1-01-5"
+       "id": "a1-01-7"
       },
       {
        "type": "fill",
@@ -189,7 +302,7 @@
        "de": "Wir lernen Deutsch.",
        "cn": "我们学德语。",
        "hint": "lernen",
-       "id": "a1-01-6"
+       "id": "a1-01-8"
       },
       {
        "type": "fill",
@@ -207,7 +320,7 @@
        "de": "Woher kommt ihr?",
        "cn": "你们来自哪里？",
        "hint": "kommen",
-       "id": "a1-01-7"
+       "id": "a1-01-9"
       },
       {
        "type": "fill",
@@ -225,7 +338,7 @@
        "de": "Frau Lin, wo wohnen Sie?",
        "cn": "林女士，您住在哪里？",
        "hint": "wohnen",
-       "id": "a1-01-8"
+       "id": "a1-01-10"
       },
       {
        "type": "fill",
@@ -243,7 +356,7 @@
        "de": "Sie spricht Englisch und Deutsch.",
        "cn": "她会说英语和德语。",
        "hint": "sprechen（注意：e→i）",
-       "id": "a1-01-9"
+       "id": "a1-01-11"
       },
       {
        "type": "order",
@@ -258,7 +371,7 @@
        ],
        "de": "Ich wohne in Hamburg.",
        "cn": "我住在汉堡。",
-       "id": "a1-01-10"
+       "id": "a1-01-12"
       },
       {
        "type": "trans",
@@ -267,7 +380,7 @@
         "Wie heißt du?"
        ],
        "de": "Wie heißt du?",
-       "id": "a1-01-11"
+       "id": "a1-01-13"
       },
       {
        "type": "trans",
@@ -276,7 +389,7 @@
         "Ich komme aus China."
        ],
        "de": "Ich komme aus China.",
-       "id": "a1-01-12"
+       "id": "a1-01-14"
       }
      ]
     },
@@ -576,19 +689,81 @@
       {
        "de": "Hast du Geschwister?",
        "cn": "你有兄弟姐妹吗？"
+      },
+      {
+       "de": "Meine Eltern sind verheiratet.",
+       "cn": "我的父母已婚。"
+      },
+      {
+       "de": "Meine Schwester hat einen Sohn.",
+       "cn": "我姐姐有一个儿子。"
       }
      ],
      "exercises": [
       {
-       "type": "copy",
-       "de": "Meine Eltern sind verheiratet.",
-       "cn": "我的父母已婚。",
+       "type": "conj",
+       "verb": "sein",
+       "cn": "是",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "bin"
+        },
+        {
+         "p": "du",
+         "a": "bist"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "ist"
+        },
+        {
+         "p": "wir",
+         "a": "sind"
+        },
+        {
+         "p": "ihr",
+         "a": "seid"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "sind"
+        }
+       ],
+       "de": "ich bin, du bist, er ist, wir sind, ihr seid, sie sind",
        "id": "a1-03-1"
       },
       {
-       "type": "copy",
-       "de": "Meine Schwester hat einen Sohn.",
-       "cn": "我姐姐有一个儿子。",
+       "type": "conj",
+       "verb": "haben",
+       "cn": "有",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "habe"
+        },
+        {
+         "p": "du",
+         "a": "hast"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "hat"
+        },
+        {
+         "p": "wir",
+         "a": "haben"
+        },
+        {
+         "p": "ihr",
+         "a": "habt"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "haben"
+        }
+       ],
+       "de": "ich habe, du hast, er hat, wir haben, ihr habt, sie haben",
        "id": "a1-03-2"
       },
       {
@@ -2676,20 +2851,115 @@
       {
        "de": "Sie liest gern Krimis.",
        "cn": "她喜欢读侦探小说。"
+      },
+      {
+       "de": "Am Wochenende schläft er lange.",
+       "cn": "周末他睡懒觉。"
+      },
+      {
+       "de": "Nimmst du einen Tee?",
+       "cn": "你要一杯茶吗？"
       }
      ],
      "exercises": [
       {
-       "type": "copy",
-       "de": "Am Wochenende schläft er lange.",
-       "cn": "周末他睡懒觉。",
+       "type": "conj",
+       "verb": "fahren",
+       "cn": "乘车去",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "fahre"
+        },
+        {
+         "p": "du",
+         "a": "fährst"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "fährt"
+        },
+        {
+         "p": "wir",
+         "a": "fahren"
+        },
+        {
+         "p": "ihr",
+         "a": "fahrt"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "fahren"
+        }
+       ],
+       "de": "ich fahre, du fährst, er fährt, wir fahren, ihr fahrt, sie fahren",
        "id": "a1-12-1"
       },
       {
-       "type": "copy",
-       "de": "Nimmst du einen Tee?",
-       "cn": "你要一杯茶吗？",
+       "type": "conj",
+       "verb": "essen",
+       "cn": "吃",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "esse"
+        },
+        {
+         "p": "du",
+         "a": "isst"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "isst"
+        },
+        {
+         "p": "wir",
+         "a": "essen"
+        },
+        {
+         "p": "ihr",
+         "a": "esst"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "essen"
+        }
+       ],
+       "de": "ich esse, du isst, er isst, wir essen, ihr esst, sie essen",
        "id": "a1-12-2"
+      },
+      {
+       "type": "conj",
+       "verb": "lesen",
+       "cn": "读",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "lese"
+        },
+        {
+         "p": "du",
+         "a": "liest"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "liest"
+        },
+        {
+         "p": "wir",
+         "a": "lesen"
+        },
+        {
+         "p": "ihr",
+         "a": "lest"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "lesen"
+        }
+       ],
+       "de": "ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen",
+       "id": "a1-12-3"
       },
       {
        "type": "fill",
@@ -2707,7 +2977,7 @@
        "de": "Du fährst nach Berlin.",
        "cn": "你去柏林。",
        "hint": "fahren",
-       "id": "a1-12-3"
+       "id": "a1-12-4"
       },
       {
        "type": "fill",
@@ -2725,7 +2995,7 @@
        "de": "Er isst gern Pizza.",
        "cn": "他喜欢吃比萨。",
        "hint": "essen",
-       "id": "a1-12-4"
+       "id": "a1-12-5"
       },
       {
        "type": "fill",
@@ -2740,7 +3010,7 @@
        "de": "Liest du die Zeitung?",
        "cn": "你在看报纸吗？",
        "hint": "lesen",
-       "id": "a1-12-5"
+       "id": "a1-12-6"
       },
       {
        "type": "fill",
@@ -2758,7 +3028,7 @@
        "de": "Sie spricht gut Deutsch.",
        "cn": "她德语说得好。",
        "hint": "sprechen",
-       "id": "a1-12-6"
+       "id": "a1-12-7"
       },
       {
        "type": "fill",
@@ -2776,7 +3046,7 @@
        "de": "Das Kind schläft noch.",
        "cn": "孩子还在睡。",
        "hint": "schlafen",
-       "id": "a1-12-7"
+       "id": "a1-12-8"
       },
       {
        "type": "fill",
@@ -2794,7 +3064,7 @@
        "de": "Was nimmst du?",
        "cn": "你要点什么？",
        "hint": "nehmen",
-       "id": "a1-12-8"
+       "id": "a1-12-9"
       },
       {
        "type": "fill",
@@ -2812,7 +3082,7 @@
        "de": "Paul sieht einen Film.",
        "cn": "保罗在看电影。",
        "hint": "sehen",
-       "id": "a1-12-9"
+       "id": "a1-12-10"
       },
       {
        "type": "order",
@@ -2826,7 +3096,7 @@
        ],
        "de": "Anna fährt mit dem Zug.",
        "cn": "安娜坐火车。",
-       "id": "a1-12-10"
+       "id": "a1-12-11"
       },
       {
        "type": "trans",
@@ -2835,7 +3105,7 @@
         "Er liest gern."
        ],
        "de": "Er liest gern.",
-       "id": "a1-12-11"
+       "id": "a1-12-12"
       }
      ]
     }
@@ -2920,20 +3190,115 @@
       {
        "de": "Möchtest du einen Kaffee?",
        "cn": "你想喝咖啡吗？"
+      },
+      {
+       "de": "Kannst du schwimmen?",
+       "cn": "你会游泳吗？"
+      },
+      {
+       "de": "Wir möchten Fußball spielen.",
+       "cn": "我们想踢足球。"
       }
      ],
      "exercises": [
       {
-       "type": "copy",
-       "de": "Kannst du schwimmen?",
-       "cn": "你会游泳吗？",
+       "type": "conj",
+       "verb": "können",
+       "cn": "能、会",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "kann"
+        },
+        {
+         "p": "du",
+         "a": "kannst"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "kann"
+        },
+        {
+         "p": "wir",
+         "a": "können"
+        },
+        {
+         "p": "ihr",
+         "a": "könnt"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "können"
+        }
+       ],
+       "de": "ich kann, du kannst, er kann, wir können, ihr könnt, sie können",
        "id": "a1-13-1"
       },
       {
-       "type": "copy",
-       "de": "Wir möchten Fußball spielen.",
-       "cn": "我们想踢足球。",
+       "type": "conj",
+       "verb": "wollen",
+       "cn": "想要",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "will"
+        },
+        {
+         "p": "du",
+         "a": "willst"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "will"
+        },
+        {
+         "p": "wir",
+         "a": "wollen"
+        },
+        {
+         "p": "ihr",
+         "a": "wollt"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "wollen"
+        }
+       ],
+       "de": "ich will, du willst, er will, wir wollen, ihr wollt, sie wollen",
        "id": "a1-13-2"
+      },
+      {
+       "type": "conj",
+       "verb": "möchten",
+       "cn": "想要（礼貌）",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "möchte"
+        },
+        {
+         "p": "du",
+         "a": "möchtest"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "möchte"
+        },
+        {
+         "p": "wir",
+         "a": "möchten"
+        },
+        {
+         "p": "ihr",
+         "a": "möchtet"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "möchten"
+        }
+       ],
+       "de": "ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten",
+       "id": "a1-13-3"
       },
       {
        "type": "fill",
@@ -2951,7 +3316,7 @@
        "de": "Ich kann gut kochen.",
        "cn": "我很会做饭。",
        "hint": "können",
-       "id": "a1-13-3"
+       "id": "a1-13-4"
       },
       {
        "type": "fill",
@@ -2966,7 +3331,7 @@
        "de": "Kannst du Klavier spielen?",
        "cn": "你会弹钢琴吗？",
        "hint": "können",
-       "id": "a1-13-4"
+       "id": "a1-13-5"
       },
       {
        "type": "fill",
@@ -2984,7 +3349,7 @@
        "de": "Er will eine gute Note.",
        "cn": "他想得个好分数。",
        "hint": "wollen",
-       "id": "a1-13-5"
+       "id": "a1-13-6"
       },
       {
        "type": "fill",
@@ -3002,7 +3367,7 @@
        "de": "Wir wollen am Sonntag schwimmen.",
        "cn": "我们星期天想去游泳。",
        "hint": "wollen",
-       "id": "a1-13-6"
+       "id": "a1-13-7"
       },
       {
        "type": "fill",
@@ -3017,7 +3382,7 @@
        "de": "Möchten Sie etwas trinken?",
        "cn": "您想喝点什么吗？",
        "hint": "möchten",
-       "id": "a1-13-7"
+       "id": "a1-13-8"
       },
       {
        "type": "fill",
@@ -3035,7 +3400,7 @@
        "de": "Sie möchte Deutsch lernen.",
        "cn": "她想学德语。",
        "hint": "möchten",
-       "id": "a1-13-8"
+       "id": "a1-13-9"
       },
       {
        "type": "fill",
@@ -3053,7 +3418,7 @@
        "de": "Ihr könnt das schon gut.",
        "cn": "你们已经做得很好了。",
        "hint": "können",
-       "id": "a1-13-9"
+       "id": "a1-13-10"
       },
       {
        "type": "trans",
@@ -3062,7 +3427,7 @@
         "Ich kann ein bisschen Deutsch sprechen."
        ],
        "de": "Ich kann ein bisschen Deutsch sprechen.",
-       "id": "a1-13-10"
+       "id": "a1-13-11"
       }
      ]
     },
@@ -3334,19 +3699,81 @@
       {
        "de": "Wo warst du letzte Woche?",
        "cn": "你上周在哪儿？"
+      },
+      {
+       "de": "Meine Mutter war Lehrerin.",
+       "cn": "我妈妈以前是老师。"
+      },
+      {
+       "de": "Wir hatten keine Zeit.",
+       "cn": "我们当时没时间。"
       }
      ],
      "exercises": [
       {
-       "type": "copy",
-       "de": "Meine Mutter war Lehrerin.",
-       "cn": "我妈妈以前是老师。",
+       "type": "conj",
+       "verb": "sein（过去式）",
+       "cn": "是（过去）",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "war"
+        },
+        {
+         "p": "du",
+         "a": "warst"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "war"
+        },
+        {
+         "p": "wir",
+         "a": "waren"
+        },
+        {
+         "p": "ihr",
+         "a": "wart"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "waren"
+        }
+       ],
+       "de": "ich war, du warst, er war, wir waren, ihr wart, sie waren",
        "id": "a1-15-1"
       },
       {
-       "type": "copy",
-       "de": "Wir hatten keine Zeit.",
-       "cn": "我们当时没时间。",
+       "type": "conj",
+       "verb": "haben（过去式）",
+       "cn": "有（过去）",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "hatte"
+        },
+        {
+         "p": "du",
+         "a": "hattest"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "hatte"
+        },
+        {
+         "p": "wir",
+         "a": "hatten"
+        },
+        {
+         "p": "ihr",
+         "a": "hattet"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "hatten"
+        }
+       ],
+       "de": "ich hatte, du hattest, er hatte, wir hatten, ihr hattet, sie hatten",
        "id": "a1-15-2"
       },
       {
@@ -3761,19 +4188,81 @@
       {
        "de": "Hier darf man nicht rauchen.",
        "cn": "这里禁止吸烟。"
+      },
+      {
+       "de": "Sie müssen das Formular ausfüllen.",
+       "cn": "您得填写这张表格。"
+      },
+      {
+       "de": "Im Kurs darf man nicht telefonieren.",
+       "cn": "上课时不准打电话。"
       }
      ],
      "exercises": [
       {
-       "type": "copy",
-       "de": "Sie müssen das Formular ausfüllen.",
-       "cn": "您得填写这张表格。",
+       "type": "conj",
+       "verb": "müssen",
+       "cn": "必须",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "muss"
+        },
+        {
+         "p": "du",
+         "a": "musst"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "muss"
+        },
+        {
+         "p": "wir",
+         "a": "müssen"
+        },
+        {
+         "p": "ihr",
+         "a": "müsst"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "müssen"
+        }
+       ],
+       "de": "ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen",
        "id": "a1-17-1"
       },
       {
-       "type": "copy",
-       "de": "Im Kurs darf man nicht telefonieren.",
-       "cn": "上课时不准打电话。",
+       "type": "conj",
+       "verb": "dürfen",
+       "cn": "可以、允许",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "darf"
+        },
+        {
+         "p": "du",
+         "a": "darfst"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "darf"
+        },
+        {
+         "p": "wir",
+         "a": "dürfen"
+        },
+        {
+         "p": "ihr",
+         "a": "dürft"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "dürfen"
+        }
+       ],
+       "de": "ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen",
        "id": "a1-17-2"
       },
       {
@@ -4419,13 +4908,44 @@
       {
        "de": "Was soll ich machen?",
        "cn": "我该怎么办？"
+      },
+      {
+       "de": "Sie sollen drei Tage im Bett bleiben.",
+       "cn": "您应该卧床三天。"
       }
      ],
      "exercises": [
       {
-       "type": "copy",
-       "de": "Sie sollen drei Tage im Bett bleiben.",
-       "cn": "您应该卧床三天。",
+       "type": "conj",
+       "verb": "sollen",
+       "cn": "应该",
+       "rows": [
+        {
+         "p": "ich",
+         "a": "soll"
+        },
+        {
+         "p": "du",
+         "a": "sollst"
+        },
+        {
+         "p": "er/sie/es",
+         "a": "soll"
+        },
+        {
+         "p": "wir",
+         "a": "sollen"
+        },
+        {
+         "p": "ihr",
+         "a": "sollt"
+        },
+        {
+         "p": "sie/Sie",
+         "a": "sollen"
+        }
+       ],
+       "de": "ich soll, du sollst, er soll, wir sollen, ihr sollt, sie sollen",
        "id": "a1-20-1"
       },
       {

@@ -27,7 +27,7 @@ useSeoMeta({ title: `语法 - ${APP_NAME}` })
 
 const route = useRoute()
 const router = useRouter()
-const tts = useTTsPlayAudio()
+const playTts = useTTsPlayAudio()
 
 const book = ref<GrammarBook | null>(null)
 const loadError = ref(false)
@@ -133,7 +133,7 @@ function isHeader(rows: string[][], i: number) {
           </div>
         </div>
         <div class="text-sm color-gray mb-6">
-          每个语法点先看规则卡，再做打字练习：跟打 → 填空 → 连词成句 → 中译德。和单词一样，大小写和变音都要打对。做错的题会按遗忘曲线安排复习<span
+          每个语法点先看规则卡，再做打字练习：变位表 → 跟打 → 填空 → 连词成句 → 中译德。和单词一样，大小写和变音都要打对。做错的题会按遗忘曲线安排复习<span
             v-if="reviewTotal"
           >（当前错题本 {{ reviewTotal }} 题）</span
           >。每课文章学完后，也可以直接跳到这里练本课语法。
@@ -182,7 +182,7 @@ function isHeader(rows: string[][], i: number) {
             </div>
           </template>
           <div class="text-lg font-bold mt-6 mb-2">例句</div>
-          <div v-for="(e, i) in topic.examples" :key="i" class="example" @click="tts.play(e.de)">
+          <div v-for="(e, i) in topic.examples" :key="i" class="example" @click="playTts(e.de)">
             <div><span class="mr-2">🔊</span>{{ e.de }}</div>
             <div class="text-sm color-gray">{{ e.cn }}</div>
           </div>
@@ -206,7 +206,7 @@ function isHeader(rows: string[][], i: number) {
           <div class="color-gray mb-6">一次做对 {{ result.correct }} / {{ result.total }} 题</div>
           <div v-if="result.wrong.length" class="wrong-list">
             <div class="font-bold mb-2">做错的题（已加入错题复习）</div>
-            <div v-for="w in result.wrong" :key="w.id" class="example" @click="tts.play(w.de)">
+            <div v-for="w in result.wrong" :key="w.id" class="example" @click="playTts(w.de)">
               <div><span class="mr-2">🔊</span>{{ w.de }}</div>
               <div class="text-sm color-gray">{{ w.cn }}</div>
             </div>

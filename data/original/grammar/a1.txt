@@ -8,6 +8,7 @@
 # F 填空：句子里用 [答案] 标出空，| 中文 | 提示
 # O 连词成句：词块用 / 分隔 | 正确句子（多个答案用 || 分隔）| 中文
 # R 中译德：中文 | 德语（多个答案用 || 分隔）
+# K 变位表：动词原形 | 中文 | ich=… ; du=… ; …（有变位表的语法点不再出跟打题，跟打句放进例句）
 
 ### 1 | Hallo, ich bin Mei
 == a1-01 | 动词现在时变位（Konjugation） | ich komme, du kommst
@@ -27,8 +28,12 @@ E Ich komme aus China. | 我来自中国。
 E Du wohnst in Berlin. | 你住在柏林。
 E Er heißt Paul. | 他叫保罗。
 E Woher kommen Sie? | 您来自哪里？
-C Ich wohne jetzt in Deutschland. | 我现在住在德国。
-C Wir lernen zusammen Deutsch. | 我们一起学德语。
+E Ich wohne jetzt in Deutschland. | 我现在住在德国。
+E Wir lernen zusammen Deutsch. | 我们一起学德语。
+K wohnen | 住 | ich=wohne; du=wohnst; er/sie/es=wohnt; wir=wohnen; ihr=wohnt; sie/Sie=wohnen
+K kommen | 来 | ich=komme; du=kommst; er/sie/es=kommt; wir=kommen; ihr=kommt; sie/Sie=kommen
+K heißen | 叫（名字） | ich=heiße; du=heißt; er/sie/es=heißt; wir=heißen; ihr=heißt; sie/Sie=heißen
+F Ich [wohne] jetzt in Deutschland. | 我现在住在德国。 | wohnen
 F Ich [komme] aus Spanien. | 我来自西班牙。 | kommen
 F Du [wohnst] in Wien. | 你住在维也纳。 | wohnen
 F Er [heißt] Tom. | 他叫汤姆。 | heißen
@@ -81,8 +86,10 @@ E Ich bin Lehrerin. | 我是老师。
 E Mein Bruder ist ledig. | 我哥哥单身。
 E Wir haben zwei Kinder. | 我们有两个孩子。
 E Hast du Geschwister? | 你有兄弟姐妹吗？
-C Meine Eltern sind verheiratet. | 我的父母已婚。
-C Meine Schwester hat einen Sohn. | 我姐姐有一个儿子。
+E Meine Eltern sind verheiratet. | 我的父母已婚。
+E Meine Schwester hat einen Sohn. | 我姐姐有一个儿子。
+K sein | 是 | ich=bin; du=bist; er/sie/es=ist; wir=sind; ihr=seid; sie/Sie=sind
+K haben | 有 | ich=habe; du=hast; er/sie/es=hat; wir=haben; ihr=habt; sie/Sie=haben
 F Ich [bin] 30 Jahre alt. | 我30岁。 | sein
 F Du [bist] sehr nett. | 你人很好。 | sein
 F Das [ist] meine Oma. | 这是我奶奶。 | sein
@@ -302,8 +309,11 @@ T wir | fahren | schlafen | essen | lesen
 E Max fährt mit dem Fahrrad. | 马克斯骑自行车。
 E Was isst du gern? | 你喜欢吃什么？
 E Sie liest gern Krimis. | 她喜欢读侦探小说。
-C Am Wochenende schläft er lange. | 周末他睡懒觉。
-C Nimmst du einen Tee? | 你要一杯茶吗？
+E Am Wochenende schläft er lange. | 周末他睡懒觉。
+E Nimmst du einen Tee? | 你要一杯茶吗？
+K fahren | 乘车去 | ich=fahre; du=fährst; er/sie/es=fährt; wir=fahren; ihr=fahrt; sie/Sie=fahren
+K essen | 吃 | ich=esse; du=isst; er/sie/es=isst; wir=essen; ihr=esst; sie/Sie=essen
+K lesen | 读 | ich=lese; du=liest; er/sie/es=liest; wir=lesen; ihr=lest; sie/Sie=lesen
 F Du [fährst] nach Berlin. | 你去柏林。 | fahren
 F Er [isst] gern Pizza. | 他喜欢吃比萨。 | essen
 F [Liest] du die Zeitung? | 你在看报纸吗？ | lesen
@@ -328,8 +338,11 @@ T sie / Sie | können | wollen | möchten
 E Paul kann gut lesen. | 保罗能读得很好。
 E Ich will Ärztin werden. | 我想当医生。
 E Möchtest du einen Kaffee? | 你想喝咖啡吗？
-C Kannst du schwimmen? | 你会游泳吗？
-C Wir möchten Fußball spielen. | 我们想踢足球。
+E Kannst du schwimmen? | 你会游泳吗？
+E Wir möchten Fußball spielen. | 我们想踢足球。
+K können | 能、会 | ich=kann; du=kannst; er/sie/es=kann; wir=können; ihr=könnt; sie/Sie=können
+K wollen | 想要 | ich=will; du=willst; er/sie/es=will; wir=wollen; ihr=wollt; sie/Sie=wollen
+K möchten | 想要（礼貌） | ich=möchte; du=möchtest; er/sie/es=möchte; wir=möchten; ihr=möchtet; sie/Sie=möchten
 F Ich [kann] gut kochen. | 我很会做饭。 | können
 F [Kannst] du Klavier spielen? | 你会弹钢琴吗？ | können
 F Er [will] eine gute Note. | 他想得个好分数。 | wollen
@@ -375,8 +388,10 @@ T sie / Sie | waren | hatten
 E Früher war ich Student. | 以前我是大学生。
 E Gestern hatte ich viel Stress. | 昨天我压力很大。
 E Wo warst du letzte Woche? | 你上周在哪儿？
-C Meine Mutter war Lehrerin. | 我妈妈以前是老师。
-C Wir hatten keine Zeit. | 我们当时没时间。
+E Meine Mutter war Lehrerin. | 我妈妈以前是老师。
+E Wir hatten keine Zeit. | 我们当时没时间。
+K sein（过去式） | 是（过去） | ich=war; du=warst; er/sie/es=war; wir=waren; ihr=wart; sie/Sie=waren
+K haben（过去式） | 有（过去） | ich=hatte; du=hattest; er/sie/es=hatte; wir=hatten; ihr=hattet; sie/Sie=hatten
 F Gestern [war] ich krank. | 昨天我病了。 | sein
 F [Warst] du schon in Berlin? | 你去过柏林吗？ | sein
 F Wir [waren] im Kino. | 我们去看电影了。 | sein
@@ -423,8 +438,10 @@ T sie / Sie | müssen | dürfen
 E Sie muss zum Amt gehen. | 她得去政府办事处。
 E Darf ich hier parken? | 我可以在这里停车吗？
 E Hier darf man nicht rauchen. | 这里禁止吸烟。
-C Sie müssen das Formular ausfüllen. | 您得填写这张表格。
-C Im Kurs darf man nicht telefonieren. | 上课时不准打电话。
+E Sie müssen das Formular ausfüllen. | 您得填写这张表格。
+E Im Kurs darf man nicht telefonieren. | 上课时不准打电话。
+K müssen | 必须 | ich=muss; du=musst; er/sie/es=muss; wir=müssen; ihr=müsst; sie/Sie=müssen
+K dürfen | 可以、允许 | ich=darf; du=darfst; er/sie/es=darf; wir=dürfen; ihr=dürft; sie/Sie=dürfen
 F Ich [muss] heute arbeiten. | 我今天得上班。 | müssen
 F [Musst] du lange warten? | 你要等很久吗？ | müssen
 F Wir [müssen] den Antrag unterschreiben. | 我们得在申请表上签字。 | müssen
@@ -499,7 +516,8 @@ T sie / Sie | sollen
 E Ich soll viel Tee trinken. | 我应该多喝茶。
 E Der Arzt sagt, du sollst nicht rauchen. | 医生说你不应该抽烟。
 E Was soll ich machen? | 我该怎么办？
-C Sie sollen drei Tage im Bett bleiben. | 您应该卧床三天。
+E Sie sollen drei Tage im Bett bleiben. | 您应该卧床三天。
+K sollen | 应该 | ich=soll; du=sollst; er/sie/es=soll; wir=sollen; ihr=sollt; sie/Sie=sollen
 F Ich [soll] die Tabletten nehmen. | 我应该吃药。 | sollen
 F Du [sollst] viel schlafen. | 你应该多睡觉。 | sollen
 F Er [soll] nicht arbeiten. | 他不应该上班。 | sollen
