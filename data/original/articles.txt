@@ -13,6 +13,49 @@ Wie ist Ihr Familienname? | 您姓什么？
 Lin. Ich buchstabiere: L – I – N. | 林。我拼一下：L-I-N。
 Vielen Dank! Auf Wiedersehen! | 非常感谢！再见！
 
+### 1b · Im Deutschkurs | 在德语课上
+Hallo! Ich heiße Ali. Und wie heißt du? | 你好！我叫阿里。你叫什么？
+Ich heiße Ana. | 我叫安娜。
+Woher kommst du, Ana? | 安娜，你来自哪里？
+Ich komme aus Spanien. Und du? | 我来自西班牙。你呢？
+Ich komme aus der Türkei. | 我来自土耳其。
+
+Sprichst du Englisch? | 你会说英语吗？
+Ja, und ein bisschen Deutsch. | 会，还会一点德语。
+Ich spreche Türkisch, Englisch und ein bisschen Deutsch. | 我会说土耳其语、英语和一点德语。
+
+Guten Morgen! Ich bin Frau Becker, die Lehrerin. | 早上好！我是贝克尔女士，你们的老师。
+Herzlich willkommen im Kurs! | 欢迎来上课！
+
+### 1c · Die Anmeldung | 报名表
+Anmeldung – Deutschkurs A1 | 报名表——德语课 A1
+Familienname: Novak | 姓：诺瓦克
+Vorname: Petra | 名：佩特拉
+Land: Ungarn | 国家：匈牙利
+Sprachen: Ungarisch, Englisch | 语言：匈牙利语、英语
+Straße: Gartenstraße 12 | 街道：花园街12号
+Postleitzahl und Stadt: 80331 München | 邮编和城市：80331 慕尼黑
+Telefon: 0176 4498 1203 | 电话：0176 4498 1203
+E-Mail: petra.novak@web.de | 电子邮箱：petra.novak@web.de
+
+Entschuldigung, wie ist Ihr Familienname? | 对不起，您姓什么？
+Novak. Ich buchstabiere: N – O – V – A – K. | 诺瓦克。我拼一下：N-O-V-A-K。
+Vielen Dank, Frau Novak! | 非常感谢，诺瓦克女士！
+
+### 1d · Am Telefon | 打电话
+Firma Lange, guten Tag! | 朗格公司，您好！
+Guten Tag, hier ist Tom Weber. | 您好，我是汤姆·韦伯。
+Wie bitte? Wer ist da? | 什么？请问是谁？
+Tom Weber. W – E – B – E – R. | 汤姆·韦伯。W-E-B-E-R。
+
+Ah, Herr Weber! Wie ist Ihre Adresse? | 啊，韦伯先生！您的地址是？
+Bergstraße 5, in Salzburg, in Österreich. | 山街5号，在萨尔茨堡，在奥地利。
+Und Ihre E-Mail? | 那您的电子邮箱呢？
+tom.weber@mail.at | tom.weber@mail.at
+
+Danke, Herr Weber. Auf Wiederhören! | 谢谢，韦伯先生。再见！
+Auf Wiederhören! | 再见！
+
 ### 2 · Meine Familie | 我的家庭
 Das ist meine Familie. | 这是我的家人。
 Mein Vater heißt Jonas, meine Mutter heißt Sara. | 我爸爸叫约纳斯，我妈妈叫萨拉。
@@ -25,6 +68,42 @@ Meine Schwester hat eine Tochter und einen Sohn. | 我姐姐有一个女儿和�
 Meine Großeltern wohnen im Süden, in München. | 我的祖父母住在南部的慕尼黑。
 Die Oma ist 80, der Opa ist 83. | 奶奶80岁，爷爷83岁。
 Wir sind nicht oft zusammen, aber wir telefonieren jede Woche. | 我们不常在一起，但每周都通电话。
+
+### 2b · Das ist meine Familie | 这是我的家人
+Ist das deine Familie, Ana? | 安娜，这是你的家人吗？
+Ja. Das ist mein Vater und das ist meine Mutter. | 是的。这是我爸爸，这是我妈妈。
+Und wer ist das? | 那这是谁？
+Das ist mein Bruder Pablo. Er ist 25 Jahre alt. | 这是我哥哥巴勃罗。他25岁。
+Ist er verheiratet? | 他结婚了吗？
+Nein, er ist ledig. Er wohnt in Madrid. | 没有，他单身。他住在马德里。
+
+Hast du Geschwister, Ali? | 阿里，你有兄弟姐妹吗？
+Ja, ich habe zwei Schwestern. | 有，我有两个姐妹。
+Wo leben deine Eltern? | 你父母住在哪里？
+Meine Eltern leben in Izmir. Das ist im Westen von der Türkei. | 我父母住在伊兹密尔。那是在土耳其西部。
+
+### 2c · Das Formular | 个人信息表
+Familienname: Schulz | 姓：舒尔茨
+Vorname: Maria | 名：玛丽亚
+Geboren in: Graz, Österreich | 出生地：奥地利格拉茨
+Alter: 34 Jahre | 年龄：34岁
+Wohnort: Hamburg | 居住地：汉堡
+Familienstand: verheiratet | 婚姻状况：已婚
+Kinder: ein Sohn (6 Jahre) und eine Tochter (3 Jahre) | 孩子：一个儿子（6岁）和一个女儿（3岁）
+
+Frau Schulz, wo wohnen Sie jetzt? | 舒尔茨女士，您现在住在哪里？
+Ich wohne jetzt in Hamburg. Hamburg ist im Norden. | 我现在住在汉堡。汉堡在北部。
+Und Ihr Mann? | 那您丈夫呢？
+Mein Mann ist Lehrer. Wir wohnen zusammen in Hamburg. | 我丈夫是老师。我们一起住在汉堡。
+
+### 2d · Oma und Opa | 奶奶和爷爷
+Das sind meine Großeltern, Oma Rosa und Opa Karl. | 这是我的祖父母，罗莎奶奶和卡尔爷爷。
+Sie leben in Leipzig. Leipzig ist im Osten von Deutschland. | 他们住在莱比锡。莱比锡在德国东部。
+Oma Rosa ist 78 Jahre alt, Opa Karl ist 81. | 罗莎奶奶78岁，卡尔爷爷81岁。
+Sie haben drei Kinder und fünf Enkel. | 他们有三个孩子和五个孙辈。
+Ich bin die Enkelin. Ich heiße Lisa. | 我是孙女。我叫丽莎。
+Meine Oma sagt: „Lisa, du lernst sehr gut!" | 我奶奶说：“丽莎，你学得很好！”
+Ach, Oma! Na ja, ich lerne Englisch und ein bisschen Spanisch. | 哎呀，奶奶！嗯，我在学英语和一点西班牙语。
 
 ### 3 · Wir machen Pfannkuchen | 我们做煎饼
 Heute machen wir Pfannkuchen. | 今天我们做煎饼。
@@ -40,6 +119,39 @@ Ein Euro und zwanzig Cent. | 一欧元二十分。
 Die Bananen sind heute im Sonderangebot. | 香蕉今天特价。
 Gut, dann kaufe ich auch ein Kilo Bananen. | 好，那我也买一公斤香蕉。
 
+### 3b · Im Supermarkt | 在超市
+Entschuldigung, wo finde ich den Reis? | 打扰一下，大米在哪里？
+Der Reis ist da, im Regal links. | 大米在那边，左边的货架上。
+Danke. Und haben Sie auch Fisch? | 谢谢。你们也有鱼吗？
+Nein, leider nicht. Aber wir haben Fleisch und Wurst. | 没有，很遗憾。但我们有肉和香肠。
+
+Was kostet die Butter? | 黄油多少钱？
+Die Butter kostet 1,99 Euro. | 黄油1.99欧元。
+Und die Milch? | 那牛奶呢？
+Ein Liter Milch kostet 1,19 Euro. Heute ist die Milch im Sonderangebot. | 一升牛奶1.19欧元。今天牛奶特价。
+Super! Dann brauche ich zwei Liter. | 太好了！那我要两升。
+
+### 3c · Der Einkaufszettel | 购物清单
+Hallo Tom, wir brauchen noch: | 嗨汤姆，我们还需要：
+1 Kilo Kartoffeln | 1公斤土豆
+6 Eier | 6个鸡蛋
+500 Gramm Hackfleisch | 500克肉末
+1 Flasche Mineralwasser | 1瓶矿泉水
+Sahne | 奶油
+Obst: Äpfel und Bananen | 水果：苹果和香蕉
+Bitte kauf auch Brötchen in der Bäckerei. Danke! Lisa | 也请在面包店买些小面包。谢谢！丽莎
+
+### 3d · Auf dem Markt | 在市场
+Guten Tag! Was möchten Sie? | 您好！您想要什么？
+Ich möchte ein Pfund Tomaten, bitte. | 我想要一磅西红柿。
+Gern. Noch etwas? | 好的。还要别的吗？
+Ja, haben Sie Birnen? | 要，你们有梨吗？
+Ja, die Birnen hier. Ein Kilo kostet 2,50 Euro. | 有，这里的梨。一公斤2.50欧元。
+Dann nehme ich ein Kilo. Wie viel kostet das alles? | 那我要一公斤。一共多少钱？
+Das macht 4,30 Euro. | 一共4.30欧元。
+Hier, bitte. Fünf Euro. | 给您，五欧元。
+Und 70 Cent zurück. Danke und auf Wiedersehen! | 找您70分。谢谢，再见！
+
 ### 4 · Eine neue Wohnung | 新公寓
 Tom sucht eine Wohnung. | 汤姆在找公寓。
 Er findet eine Anzeige im Internet. | 他在网上找到一则广告。
@@ -54,6 +166,35 @@ Die Küche ist klein, aber modern. | 厨房很小，但很现代。
 Ein Kühlschrank und ein Herd sind schon da. | 冰箱和灶台已经有了。
 Die Wohnung gefällt Tom sehr. | 汤姆很喜欢这套公寓。
 
+### 4b · Die Anzeige | 租房广告
+Schöne 2-Zimmer-Wohnung in Köln zu vermieten | 科隆漂亮的两居室出租
+Ca. 55 Quadratmeter, 3. Stock, mit Balkon | 约55平方米，四楼，带阳台
+Helle Küche mit Herd und Kühlschrank | 明亮的厨房，带灶台和冰箱
+Bad mit Dusche und Toilette | 浴室有淋浴和马桶
+Miete: 650 Euro im Monat | 租金：每月650欧元
+Ab sofort frei. Nur für Nichtraucher. | 即日起可入住。只租给不吸烟者。
+Anruf ab 18 Uhr: 0221 / 34 56 78 | 18点以后来电：0221 / 34 56 78
+
+### 4c · Wie gefällt dir die Wohnung? | 你喜欢这套公寓吗？
+Hallo Paul! Das ist also deine neue Wohnung. | 你好保罗！这就是你的新公寓啊。
+Ja, komm rein! Hier ist das Wohnzimmer. | 是的，进来吧！这里是客厅。
+Oh, das Zimmer ist schön groß und hell! | 哦，这个房间又大又亮，真好！
+Und wie gefällt dir das Sofa? | 你觉得这个沙发怎么样？
+Hm, die Farbe ist sehr modern. Aber ist das Sofa nicht ein bisschen klein? | 嗯，颜色很时髦。不过这个沙发是不是有点小？
+Nein, das finde ich nicht. Es ist sehr bequem. | 不，我不觉得。它很舒服。
+Und was kostet die Wohnung? | 这套公寓多少钱？
+Die Miete ist 700 Euro. Das ist nicht billig, aber auch nicht teuer. | 租金700欧元。不便宜，但也不贵。
+
+### 4d · Ich verkaufe ... | 我出售……
+Verkaufe Schreibtisch, weiß, 120 cm lang, 60 cm breit, 30 Euro | 出售书桌，白色，长120厘米，宽60厘米，30欧元
+Verkaufe Sessel, grün, fast neu, nur 45 Euro | 出售扶手椅，绿色，几乎全新，仅45欧元
+Verkaufe Kühlschrank, ca. 5 Jahre alt, funktioniert gut, 80 Euro | 出售冰箱，约5年，运转良好，80欧元
+Fragen? Bitte schreiben Sie eine E-Mail an moebel.mueller@web.de | 有问题？请发邮件到 moebel.mueller@web.de
+
+Guten Tag, ich habe eine Frage. Ist der Sessel noch da? | 您好，我有个问题。扶手椅还在吗？
+Ja, der Sessel ist noch da. Möchten Sie ihn sehen? | 在的，扶手椅还在。您想来看看吗？
+Ja, gern. Ich komme morgen um 17 Uhr. | 好的。我明天17点过来。
+
 ### 5 · Ein Tag von Lena | 莱娜的一天
 Lena steht um halb sieben auf. | 莱娜六点半起床。
 Sie frühstückt mit ihrem Sohn. | 她和儿子一起吃早餐。
@@ -66,6 +207,36 @@ Dann kaufen sie zusammen ein. | 然后他们一起去买东西。
 Am Abend kocht Lena und räumt auf. | 晚上莱娜做饭、收拾屋子。
 Um zehn Uhr ist sie sehr müde. | 十点钟她很累了。
 Am Wochenende schläft sie lange. | 周末她睡懒觉。
+
+### 5b · Wann hast du Zeit? | 你什么时候有空？
+Hallo Mia, hier ist Jonas. Gehen wir heute ins Kino? | 你好米娅，我是约纳斯。我们今天去看电影吗？
+Heute? Nein, heute habe ich keine Zeit. Ich muss lernen. | 今天？不行，今天我没时间。我得学习。
+Und morgen? | 那明天呢？
+Morgen arbeite ich bis 18 Uhr. | 明天我工作到18点。
+Der Film beginnt um Viertel nach acht. | 电影八点一刻开始。
+Ah, das geht! Wann treffen wir uns? | 啊，这样可以！我们几点见？
+Um acht vor dem Kino? | 八点在电影院门口？
+Super, bis morgen! | 好的，明天见！
+
+### 5c · Öffnungszeiten | 营业时间
+Bibliothek am Markt | 市场旁图书馆
+Montag bis Freitag: 10 bis 19 Uhr | 周一至周五：10点到19点
+Samstag: 10 bis 14 Uhr | 周六：10点到14点
+Sonntag: geschlossen | 周日：闭馆
+
+Praxis Dr. Klein | 克莱因医生诊所
+Montag, Dienstag, Donnerstag: 8 bis 12 Uhr und 15 bis 18 Uhr | 周一、周二、周四：8点到12点和15点到18点
+Mittwoch und Freitag: 8 bis 12 Uhr | 周三和周五：8点到12点
+Bitte rufen Sie an und machen Sie einen Termin. | 请打电话预约。
+
+### 5d · Eine Nachricht von Mama | 妈妈的留言
+Hallo Leon, | 你好莱昂，
+ich arbeite heute bis halb sechs. | 我今天工作到五点半。
+Bitte hol Lili um drei Uhr im Kindergarten ab. | 请三点去幼儿园接莉莉。
+Im Kühlschrank ist Pizza. | 冰箱里有披萨。
+Und bitte räum dein Zimmer auf! | 还有请收拾你的房间！
+Am Abend kochen wir zusammen. | 晚上我们一起做饭。
+Bis später, Mama | 回头见，妈妈
 
 ### 6 · Am Wochenende | 在周末
 Am Samstag scheint die Sonne. | 星期六阳光明媚。
@@ -80,6 +251,37 @@ Am Sonntag regnet es leider. | 可惜星期天下雨了。
 Max bleibt zu Hause. | 马克斯待在家里。
 Er liest einen Krimi und trinkt Tee. | 他读一本侦探小说，喝茶。
 
+### 6b · Der Wetterbericht | 天气预报
+Und jetzt das Wetter für morgen, Samstag: | 现在是明天周六的天气：
+Im Norden ist es bewölkt und windig, es regnet ein bisschen. | 北部多云有风，有小雨。
+Die Temperaturen: 12 bis 15 Grad. | 气温：12到15度。
+Im Süden scheint die Sonne. Es ist warm, bis 22 Grad. | 南部阳光明媚。天气暖和，最高22度。
+In der Mitte ist es sonnig und leicht bewölkt. | 中部晴间多云。
+Am Sonntag steigen die Temperaturen überall. | 周日各地气温都会上升。
+Ein schönes Wochenende! | 祝周末愉快！
+
+### 6c · Im Restaurant | 在餐馆
+Guten Abend! Was möchten Sie trinken? | 晚上好！您想喝点什么？
+Ich nehme eine Cola, bitte. | 我要一杯可乐。
+Und ich ein Mineralwasser. | 我要一杯矿泉水。
+Und was möchten Sie essen? | 那您想吃点什么？
+Ich möchte einen Hamburger mit Pommes frites. | 我要一个汉堡配薯条。
+Mit Ketchup? | 要番茄酱吗？
+Ja, bitte. | 要，谢谢。
+Und ich nehme den Salat mit Schinken. | 我要火腿沙拉。
+Möchten Sie keine Pommes? | 您不要薯条吗？
+Doch, eine kleine Portion, bitte! | 要的，请来一小份！
+
+### 6d · Mein Hobby | 我的爱好
+Hallo, ich heiße Ben und ich bin 16 Jahre alt. | 你好，我叫本，16岁。
+Mein Hobby ist Fotografieren. | 我的爱好是摄影。
+Ich fotografiere oft am Wochenende im Park. | 我周末常在公园拍照。
+Ich finde Bäume, Hunde und Menschen interessant. | 我觉得树、狗和人都很有趣。
+Ich fotografiere mit dem Smartphone. Das ist einfach und schnell. | 我用智能手机拍照。这样简单又快。
+Ich sammle auch alte Fotos von meiner Familie. | 我也收集家里的老照片。
+Meine Schwester sagt: „Fotos sind langweilig!" | 我姐姐说：“照片很无聊！”
+Ich meine: Nein, Fotos machen viel Spaß! | 我觉得：不，拍照很有意思！
+
 ### 7 · Ich kann das lernen | 我能学会
 Paul ist acht Jahre alt und geht in die Grundschule. | 保罗八岁，上小学。
 Er kann schon gut lesen und schreiben. | 他已经能很好地读和写了。
@@ -93,6 +295,36 @@ Am Nachmittag möchte Paul Fußball spielen. | 下午保罗想踢足球。
 Aber zuerst muss er die Hausaufgaben machen. | 但他得先做作业。
 Endlich ist er fertig. Prima! | 他终于做完了。太棒了！
 
+### 7b · Was kannst du gut? | 你擅长什么？
+Kannst du schwimmen, Emma? | 艾玛，你会游泳吗？
+Ja, ich kann sehr gut schwimmen. Und du? | 会，我游得很好。你呢？
+Ich kann nicht so gut schwimmen. Aber ich kann gut Tennis spielen. | 我游得不太好。但我网球打得很好。
+Kannst du auch Ski fahren? | 你也会滑雪吗？
+Nein, das kann ich nicht. Aber ich will es lernen! | 不，我不会。但我想学！
+Ich kann Klavier spielen und singen. | 我会弹钢琴和唱歌。
+Toll! Singst du ein Lied für mich? | 太棒了！你给我唱首歌吗？
+Jetzt? Nein, nicht jetzt! Vielleicht später. | 现在？不，现在不行！也许晚点吧。
+
+### 7c · Ein Brief an die Lehrerin | 给老师的信
+Liebe Frau Wagner, | 亲爱的瓦格纳老师：
+mein Sohn Max ist krank. | 我儿子马克斯生病了。
+Er kann heute und morgen nicht in die Schule kommen. | 他今天和明天不能来上学。
+Er geht heute zum Arzt. | 他今天去看医生。
+Er kann leider auch den Mathematiktest nicht schreiben. | 很遗憾他也不能参加数学考试了。
+Kann er den Test später schreiben? | 他可以晚点补考吗？
+Viele Grüße | 致以问候
+Sandra Becker | 桑德拉·贝克尔
+
+### 7d · Der Ausflug ins Schwimmbad | 去游泳池郊游
+Liebe Eltern, | 亲爱的家长们：
+am Freitag macht die Klasse 3b einen Ausflug ins Schwimmbad. | 周五3b班去游泳池郊游。
+Wir fahren um 8 Uhr mit dem Bus los. | 我们8点坐大巴出发。
+Wir kommen um 13 Uhr zurück. | 我们13点回来。
+Der Eintritt kostet 3 Euro. | 门票3欧元。
+Bitte geben Sie Ihrem Kind das Geld, ein Handtuch und ein Frühstück mit. | 请给孩子带上钱、一条毛巾和早餐。
+Kann Ihr Kind noch nicht gut schwimmen? Bitte sagen Sie es mir. | 您的孩子还不太会游泳？请告诉我。
+Viele Grüße, Ihre Klassenlehrerin Frau Wagner | 祝好，班主任瓦格纳老师
+
 ### 8 · Mein Beruf | 我的职业
 Ich heiße Ali und bin Krankenpfleger von Beruf. | 我叫阿里，职业是男护士。
 Ich arbeite seit drei Jahren in einem Krankenhaus. | 我在一家医院工作了三年。
@@ -104,6 +336,36 @@ Dann habe ich in Deutschland eine Ausbildung gemacht. | 后来我在德国参加
 Meine Kollegen sind nett. | 我的同事们很友好。
 Meine Chefin heißt Frau Becker. | 我的女上司叫贝克尔女士。
 Später möchte ich vielleicht im Ausland arbeiten. | 以后我也许想去国外工作。
+
+### 8b · Was sind Sie von Beruf? | 您是做什么工作的？
+Was sind Sie von Beruf, Herr Kaya? | 卡亚先生，您是做什么工作的？
+Ich bin Koch. Ich arbeite in einem Restaurant. | 我是厨师。我在一家餐馆工作。
+Wie lange arbeiten Sie schon dort? | 您在那里工作多久了？
+Seit drei Jahren. Die Arbeit macht Spaß, aber ich habe oft Stress. | 三年了。工作很有意思，但我经常有压力。
+Und Sie, Frau Lind? | 那您呢，林德女士？
+Ich bin Krankenschwester. Ich arbeite im Krankenhaus. | 我是护士。我在医院工作。
+Arbeiten Sie Vollzeit? | 您是全职吗？
+Nein, zurzeit arbeite ich Teilzeit, nur vormittags. | 不是，我目前做兼职，只上午上班。
+
+### 8c · Stellenanzeigen | 招聘广告
+Café Sonne sucht ab sofort Kellner/Kellnerin | 太阳咖啡馆即日起招聘服务员
+Teilzeit, abends und samstags, 13 Euro pro Stunde | 兼职，晚上和周六，每小时13欧元
+Sie haben Berufserfahrung? Dann rufen Sie uns an: 030 / 22 41 80 | 有工作经验？请给我们打电话：030 / 22 41 80
+
+Aushilfe für Büro gesucht! | 招聘办公室临时帮工！
+Montags und donnerstags, 9 bis 13 Uhr | 每周一和周四，9点到13点
+Gute Computerkenntnisse wichtig. | 熟练使用电脑很重要。
+Bitte schicken Sie Ihre Bewerbung an: info@firma-berg.de | 请将您的求职申请发到：info@firma-berg.de
+
+### 8d · Mein Lebenslauf | 我的经历
+Ich heiße Elena und ich komme aus der Ukraine. | 我叫埃莱娜，来自乌克兰。
+Ich habe in Kiew eine Ausbildung als Sekretärin gemacht. | 我在基辅受过秘书培训。
+Dann habe ich zehn Jahre in einem Büro gearbeitet. | 然后我在一家办公室工作了十年。
+2022 bin ich nach Deutschland gekommen. | 2022年我来到了德国。
+Zuerst war ich arbeitslos. Das war nicht leicht. | 一开始我失业了。那时不容易。
+Ich habe einen Deutschkurs gemacht und viel gelernt. | 我上了德语课，学到了很多。
+Jetzt habe ich eine Stelle in einer Firma. | 现在我在一家公司有了工作。
+Mein Traum: Später möchte ich selbstständig arbeiten. | 我的梦想：以后我想自己创业。
 
 ### 9 · Auf dem Amt | 在政府办事处
 Sofia ist neu in der Stadt. | 索菲亚刚来这座城市。
@@ -118,6 +380,35 @@ Sofia füllt das Formular aus und unterschreibt. | 索菲亚填好表格并签�
 Die Gebühr bezahlt sie bar an der Kasse. | 她在收银处用现金支付了费用。
 Im Wartezimmer darf man nicht laut telefonieren. | 在等候室里不可以大声打电话。
 
+### 9b · Am Fahrkartenautomaten | 在售票机前
+Entschuldigung, können Sie mir helfen? | 打扰一下，您能帮帮我吗？
+Der Automat funktioniert nicht. | 这台售票机不好用。
+Doch, er funktioniert. Zuerst wählen Sie das Ziel. | 好用的。首先您选择目的地。
+Ah, ich möchte nach Potsdam fahren. | 啊，我想去波茨坦。
+Dann drücken Sie hier: „Erwachsene". | 然后您按这里：“成人”。
+Danach zahlen Sie. Bar oder mit Karte. | 然后付款。现金或刷卡都行。
+Und wo ist das Ticket? | 票在哪里？
+Das Ticket ist hier unten. Gute Fahrt! | 票在下面这里。一路顺风！
+
+### 9c · Im Bürgeramt | 在市民办事处
+Guten Tag, ich möchte einen Ausweis beantragen. | 您好，我想申请身份证。
+Haben Sie einen Termin? | 您有预约吗？
+Ja, um 10 Uhr. | 有，10点。
+Gut. Bitte füllen Sie zuerst den Antrag aus. | 好的。请先填写申请表。
+Ich verstehe das Wort hier nicht. Was bedeutet „Geburtsname"? | 我不懂这个词。“出生姓氏”是什么意思？
+Das ist Ihr Familienname bei der Geburt. | 就是您出生时的姓。
+Ah, danke. Muss ich auch ein Foto mitbringen? | 啊，谢谢。我还需要带照片吗？
+Ja, und Sie müssen eine Gebühr bezahlen. Die Kasse ist dort. | 需要，而且您得付一笔费用。收费处在那边。
+Dann unterschreiben Sie bitte hier. | 然后请在这里签字。
+
+### 9d · Hier darf man das nicht | 这里不允许
+Im Zug: Bitte nicht rauchen! | 火车上：请勿吸烟！
+Im Krankenhaus: Bitte leise sein! Handys bitte ausmachen. | 医院里：请保持安静！请关闭手机。
+Im Park: Hunde sind hier verboten. | 公园里：这里禁止带狗。
+Vor dem Supermarkt: Parken nur für Kunden erlaubt. Maximal 1 Stunde. | 超市门口：仅限顾客停车，最多1小时。
+Am Flughafen: Achtung! Lassen Sie Ihr Gepäck nicht allein. | 机场：注意！请勿让行李无人看管。
+In der Bibliothek: Hier darf man nicht essen und nicht trinken. | 图书馆里：这里不许吃东西，也不许喝东西。
+
 ### 10 · Ich bin krank | 我生病了
 Heute geht es Jan nicht gut. | 今天扬不太舒服。
 Er hat Kopfschmerzen und Fieber. | 他头疼，还发烧。
@@ -130,6 +421,37 @@ Ja, kommen Sie um elf Uhr, die Sprechstunde beginnt dann. | 可以，请您十�
 Die Ärztin sagt: Sie haben eine Grippe. | 医生说：您得了流感。
 Sie sollen drei Tage im Bett bleiben und viel Tee trinken. | 您应该卧床三天，多喝茶。
 In der Apotheke holt Jan ein Medikament. | 扬在药店取了药。
+
+### 10b · Beim Arzt | 看医生
+Guten Tag, Frau Novak. Was fehlt Ihnen? | 您好，诺瓦克女士。您哪里不舒服？
+Ich habe Kopfschmerzen und mein Hals tut weh. | 我头疼，嗓子也疼。
+Haben Sie auch Fieber? | 您也发烧吗？
+Ja, ein bisschen. 38 Grad. | 是的，有一点。38度。
+Und Husten? | 咳嗽吗？
+Ja, besonders in der Nacht. | 咳，特别是在夜里。
+Sie haben eine Grippe. Sie sollen viel trinken und im Bett bleiben. | 您得了流感。您应该多喝水，卧床休息。
+Hier ist ein Rezept für Tabletten. Nehmen Sie dreimal am Tag eine Tablette. | 这是药片的处方。一天三次，每次一片。
+Gute Besserung! | 祝早日康复！
+
+### 10c · Eine Krankmeldung | 请病假
+Hallo Herr Schmidt, | 施密特先生，您好：
+leider bin ich krank. Ich habe Fieber und starke Schmerzen im Rücken. | 很遗憾我生病了。我发烧，背也疼得厉害。
+Ich war heute Morgen beim Arzt. | 我今天早上去看了医生。
+Ich soll bis Freitag zu Hause bleiben. | 我应该在家休息到周五。
+Der Kurs am Mittwoch muss leider ausfallen. | 周三的课只好取消了。
+Ich schicke Ihnen die Krankmeldung per Post. | 我会把病假条邮寄给您。
+Viele Grüße | 祝好
+Jana Wolf | 雅娜·沃尔夫
+
+### 10d · In der Apotheke | 在药店
+Guten Tag! Ich habe Schnupfen und Husten. Haben Sie etwas dagegen? | 您好！我感冒流鼻涕还咳嗽。有什么药吗？
+Ja, hier, diese Tabletten sind gut. | 有，这个药片效果不错。
+Wie oft soll ich sie nehmen? | 我应该多久吃一次？
+Zweimal am Tag, morgens und abends. | 一天两次，早晚各一次。
+Und mein Sohn hatte einen Unfall mit dem Fahrrad. Sein Bein tut weh. | 还有我儿子骑自行车出了个小事故。他腿疼。
+Dann nehmen Sie diese Salbe. Bitte verwenden Sie sie dreimal am Tag. | 那您用这个药膏。请一天涂三次。
+Danke. Was kostet das? | 谢谢。多少钱？
+Zusammen 12,40 Euro. | 一共12.40欧元。
 
 ### 11 · Wie komme ich zum Bahnhof? | 我怎么去火车站？
 Entschuldigung, ich bin fremd hier. | 打扰一下，我对这里不熟。
@@ -144,6 +466,35 @@ Ihr Zug nach Köln hat zehn Minuten Verspätung. | 她去科隆的火车晚点�
 Der Zug fährt von Gleis 7 ab. | 火车从7号站台出发。
 In Frankfurt muss sie umsteigen. | 她得在法兰克福换车。
 
+### 11b · Wo ist hier die Post? | 这附近邮局在哪里？
+Entschuldigung, ich bin fremd hier. Wo ist die Post? | 打扰一下，我对这里不熟。邮局在哪里？
+Die Post? Gehen Sie hier geradeaus bis zur Ampel. | 邮局？您沿着这里一直走到红绿灯。
+Dann links. Die Post ist neben der Bank. | 然后左转。邮局在银行旁边。
+Ist das weit? | 远吗？
+Nein, nur fünf Minuten zu Fuß. | 不远，走路只要五分钟。
+Und gibt es hier auch eine Buchhandlung? | 这里也有书店吗？
+Ja, in der Fußgängerzone, zwischen dem Café und dem Kiosk. | 有，在步行街上，咖啡馆和报亭之间。
+Vielen Dank! | 非常感谢！
+
+### 11c · Die Durchsage am Bahnhof | 火车站广播
+Achtung an Gleis 7! | 7号站台请注意！
+Der ICE nach München, Abfahrt 14:32 Uhr, hat heute circa 20 Minuten Verspätung. | 开往慕尼黑的城际快车，14:32发车，今天晚点约20分钟。
+Reisende nach Salzburg: Bitte steigen Sie in München um. | 去萨尔茨堡的旅客：请在慕尼黑换乘。
+Ihr Anschluss wartet. | 您的接续列车会等候。
+Achtung an Gleis 3! | 3号站台请注意！
+Der Zug aus Frankfurt kommt heute auf Gleis 5 an. | 来自法兰克福的列车今天停靠5号站台。
+Bitte nicht mehr einsteigen, die Türen schließen. | 请勿再上车，车门即将关闭。
+
+### 11d · Eine Nachricht an Tim | 给蒂姆的消息
+Hi Tim, ich komme morgen um 15:10 Uhr in Hamburg an. | 嗨蒂姆，我明天15:10到汉堡。
+Kannst du mich am Bahnhof abholen? | 你能来火车站接我吗？
+Ich warte am Bahnsteig, Gleis 12. | 我在12号站台等你。
+Oder soll ich mit der U-Bahn fahren? | 还是我坐地铁过去？
+Hallo Lea, leider muss ich bis 16 Uhr arbeiten. | 你好莉娅，很遗憾我得工作到16点。
+Nimm die U3 bis Station „Feldstraße". Dann steig aus. | 坐U3到“Feldstraße”站下车。
+Meine Wohnung ist direkt an der Ecke, neben der Bäckerei. | 我家就在拐角处，面包店旁边。
+Der Schlüssel liegt bei Frau Kohl im Erdgeschoss. | 钥匙放在一楼科尔女士那里。
+
 ### 12 · Der Drucker ist kaputt | 打印机坏了
 Herr Schulz hat ein Problem. | 舒尔茨先生遇到一个问题。
 Sein Drucker ist neu, aber er funktioniert nicht. | 他的打印机是新的，但不工作。
@@ -156,6 +507,36 @@ Haben Sie den Stecker in der Steckdose? | 您的插头插在插座里了吗？
 Ja, natürlich. | 是的，当然。
 Dann bringen Sie den Drucker bitte vorbei. | 那请您把打印机送过来。
 Sie haben zwei Jahre Garantie, die Reparatur kostet nichts. | 您有两年保修，维修免费。
+
+### 12b · Die Heizung ist kaputt | 暖气坏了
+Hausverwaltung Meyer, guten Tag. | 迈耶物业，您好。
+Guten Tag, hier ist Kim, Bergstraße 4. Meine Heizung ist kaputt. | 您好，我是金，山街4号。我家暖气坏了。
+Oh, seit wann? | 哦，从什么时候开始？
+Seit gestern. Es ist sehr kalt in der Wohnung. | 从昨天。家里非常冷。
+Ich schicke Ihnen einen Techniker. Wann sind Sie zu Hause? | 我给您派一个技术员。您什么时候在家？
+Morgen ab 14 Uhr. | 明天14点以后。
+Gut, der Techniker kommt morgen zwischen 14 und 16 Uhr. | 好，技术员明天14点到16点之间过来。
+Können Sie mir bitte noch Ihre Telefonnummer geben? | 能再给我您的电话号码吗？
+
+### 12c · Auf dem Anrufbeantworter | 电话答录机
+Guten Tag, Sie sind verbunden mit Elektro Krause. | 您好，这里是克劳泽电器。
+Leider ist unser Geschäft jetzt geschlossen. | 很遗憾我们现在已经下班了。
+Wir sind von Montag bis Freitag von 8 bis 17 Uhr für Sie da. | 我们周一至周五8点到17点为您服务。
+Bitte hinterlassen Sie Ihren Namen und Ihre Telefonnummer. | 请留下您的姓名和电话号码。
+Wir rufen Sie zurück. | 我们会给您回电。
+
+Hallo, hier ist Tom Weber. Mein Drucker ist kaputt. Er hat noch Garantie. | 你好，我是汤姆·韦伯。我的打印机坏了。还在保修期内。
+Bitte rufen Sie mich zurück: 0176 / 55 23 41. Danke! | 请给我回电：0176 / 55 23 41。谢谢！
+
+### 12d · Gebrauchsanweisung: Kaffeemaschine | 使用说明：咖啡机
+So machen Sie Kaffee: | 这样做咖啡：
+1. Füllen Sie oben Wasser in die Maschine. | 1. 从机器上方加水。
+2. Stecken Sie den Stecker in die Steckdose. | 2. 把插头插进插座。
+3. Drücken Sie die Taste „Start". | 3. 按“开始”键。
+4. Warten Sie circa 30 Sekunden. | 4. 等大约30秒。
+5. Fertig! Guten Appetit! | 5. 好了！请享用！
+Wichtig: Nach dem Kaffee bitte immer den Stecker ziehen. | 重要：喝完咖啡后请务必拔掉插头。
+Bitte die Maschine nicht in die Spülmaschine geben! | 请不要把机器放进洗碗机！
 
 ### 13 · Neue Kleidung | 新衣服
 Nächste Woche fährt Anna an die Nordsee. | 安娜下周去北海。
@@ -170,6 +551,33 @@ Welche Jacke gefällt dir besser? | 你更喜欢哪件夹克？
 Die grüne steht dir am besten! | 绿色的最适合你！
 Anna ist zufrieden und kauft auch noch einen Regenschirm. | 安娜很满意，还买了一把雨伞。
 
+### 13b · Im Kaufhaus | 在百货商店
+Entschuldigung, wo finde ich Hosen für Herren? | 打扰一下，男裤在哪里？
+Im ersten Stock, gleich neben der Rolltreppe. | 在二楼，就在扶梯旁边。
+Und Schuhe? | 鞋呢？
+Schuhe sind im Untergeschoss. | 鞋在地下层。
+Danke. Gibt es hier auch eine Drogerie? | 谢谢。这里也有药妆店吗？
+Ja, im Erdgeschoss, beim Ausgang. Dort finden Sie Seife, Zahnpasta und Kosmetik. | 有，在一楼出口旁。在那里能买到肥皂、牙膏和化妆品。
+
+### 13c · Welche Jacke nehme ich? | 我买哪件夹克？
+Wie findest du die Jacke hier? | 你觉得这件夹克怎么样？
+Welche? Die blaue? | 哪件？蓝色的那件？
+Ja. Sie ist günstig, nur 49 Euro. | 对。很便宜，才49欧元。
+Hm, die Farbe ist ein bisschen langweilig. Die rote gefällt mir besser. | 嗯，颜色有点无聊。我更喜欢红色那件。
+Aber die rote ist zu dünn. Es ist schon kalt. | 可是红色那件太薄了。天已经冷了。
+Probier doch die schwarze an! | 那你试试黑色那件！
+Oh, die passt perfekt! Und sie steht mir gut, oder? | 哦，这件正合身！而且我穿着好看，对吧？
+Ja, die steht dir am besten! | 对，这件你穿最好看！
+
+### 13d · Mein Lieblingsort | 我最喜欢的地方
+Ich wohne in Berlin. Berlin ist toll, aber am liebsten bin ich am Meer. | 我住在柏林。柏林很棒，但我最喜欢待在海边。
+Jeden Sommer fahre ich an die Nordsee. | 每年夏天我都去北海。
+Dort ist ein kleines Dorf mit einem Hafen. | 那里有一个带港口的小村庄。
+Ich gehe gern am Strand spazieren und ich fahre viel Rad. | 我喜欢在海滩散步，也经常骑车。
+Das Wetter ist nicht immer gut. Manchmal regnet es. | 天气不总是好。有时会下雨。
+Dann brauche ich einen Regenschirm und eine warme Jacke. | 那时我需要一把伞和一件暖和的夹克。
+Die Berge sind auch schön, aber das Meer mag ich mehr. | 山也很美，但我更喜欢海。
+
 ### 14 · Eine Einladung | 一份邀请
 Liebe Freunde, | 亲爱的朋友们，
 am 12. Mai habe ich Geburtstag. | 5月12日是我的生日。
@@ -182,3 +590,36 @@ Bitte gebt mir bis Mittwoch Bescheid. | 请在星期三之前告诉我。
 Ich freue mich auf euch! | 期待见到你们！
 Herzliche Grüße | 衷心的问候
 eure Lea | 你们的莉娅
+
+### 14b · Die Einladung | 邀请
+Liebe Freunde, | 亲爱的朋友们：
+am 14. März werde ich 30 Jahre alt! | 3月14日我就30岁了！
+Das möchte ich mit euch feiern. | 我想和你们一起庆祝。
+Die Party beginnt am Samstag, den 15. März, um 19 Uhr. | 派对在3月15日周六19点开始。
+Wo? Bei mir zu Hause, Gartenstraße 12. | 地点？在我家，花园街12号。
+Bitte gebt mir bis zum 10. März Bescheid. | 请在3月10日前告诉我。
+Ich freue mich auf euch! | 期待见到你们！
+Eure Sara | 你们的萨拉
+
+### 14c · Eine Antwort | 回复
+Liebe Sara, | 亲爱的萨拉：
+vielen Dank für die Einladung! | 非常感谢你的邀请！
+Ich komme sehr gern. | 我很乐意去。
+Soll ich etwas mitbringen? Vielleicht einen Nachtisch? | 要我带点什么吗？也许带个甜点？
+Darf ich auch meinen Freund mitbringen? | 我可以带我男朋友一起去吗？
+Bis bald und liebe Grüße | 回头见，爱你的
+Nina | 妮娜
+
+Liebe Sara, | 亲爱的萨拉：
+herzlichen Dank für die Einladung. | 衷心感谢你的邀请。
+Leider kann ich nicht kommen. Am 15. März fliege ich nach Wien. | 很遗憾我去不了。3月15日我飞去维也纳。
+Ich wünsche dir eine schöne Feier und alles Gute zum Geburtstag! | 祝你派对愉快，生日快乐！
+Dein Paul | 你的保罗
+
+### 14d · Feste im Jahr | 一年中的节日
+Im Januar feiern wir Neujahr. Am 31. Dezember ist Silvester. | 一月我们庆祝新年。12月31日是除夕（跨年夜）。
+Im Februar ist Karneval. Viele Menschen machen mit und tanzen auf der Straße. | 二月是狂欢节。很多人参加，在街上跳舞。
+Im März oder April ist Ostern. Die Kinder suchen Eier im Garten. | 三月或四月是复活节。孩子们在花园里找彩蛋。
+Am 24. Dezember ist Weihnachten. | 12月24日是圣诞节。
+Die Familie feiert zusammen und es gibt Geschenke. | 家人一起庆祝，还有礼物。
+Und welches Fest feierst du am liebsten? | 你最喜欢过哪个节日？
