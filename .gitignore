@@ -42,3 +42,7 @@ apps/TypeWordsMiniApp
 *.tsbuildinfo
 .piper/
 .venv-audio/
+
+# 课本 PDF 转换结果（受版权保护，不要提交）
+data/private/
+.venv-pdf/
