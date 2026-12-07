@@ -2,7 +2,7 @@
 /**
  * TypingSentence — 句子练习包装组件
  */
-import { getGermanDictUrl, getSentenceTranslateUrl } from '@/core/utils/german.ts'
+import { getSentenceTranslateUrl, getYoudaoUrl } from '@/core/utils/german.ts'
 import { Toast, VolumeIcon } from '@/base'
 import { useSettingStore } from '@/core/stores/setting.ts'
 import type { ArticleWord, Sentence, WordSubContent } from '@/core/types/types.ts'
@@ -104,7 +104,7 @@ function onContextMenu(e: MouseEvent, word: ArticleWord, wordIndex: number) {
           {
             label: $t('translate_word'),
             onClick: () => {
-              window.open(getGermanDictUrl(word.word), '_blank')
+              window.open(getYoudaoUrl(word.word), '_blank')
             },
           },
           {

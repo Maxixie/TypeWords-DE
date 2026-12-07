@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { getGermanDictUrl, getSentenceTranslateUrl } from '@/core/utils/german.ts'
+import { getSentenceTranslateUrl, getYoudaoUrl } from '@/core/utils/german.ts'
 import { isGermanCharMatch, resolveTypedChar } from '@/core/utils/german.ts'
 import { BaseButton, Toast, VolumeIcon } from '@/base'
 import { openWordCollectPicker } from '@/core/hooks/useWordCollectPicker.ts'
@@ -679,7 +679,7 @@ function onContextMenu(e: MouseEvent, sentence: Sentence, i, j, w) {
             label: $t('translate_word'),
             onClick: () => {
               let word = props.article.sections[i][j].words[w]
-              window.open(getGermanDictUrl(word.word), '_blank')
+              window.open(getYoudaoUrl(word.word), '_blank')
             },
           },
           {

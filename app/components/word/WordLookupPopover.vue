@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { getDwdsUrl, getGermanDictUrl } from '@/core/utils/german.ts'
+import { getDehelperUrl, getDwdsUrl, getGermanDictUrl, getYoudaoUrl } from '@/core/utils/german.ts'
 import { BaseIcon, Close, VolumeIcon } from '@/base'
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
@@ -15,14 +15,25 @@ const settingStore = useSettingStore()
 const playWordAudio = usePlayWordAudio()
 const popover = ref<HTMLElement | null>(null)
 const dictionaryTabs = [
+  { value: 'youdao', label: '有道' },
+  { value: 'dehelper', label: '德语助手' },
   { value: 'leo', label: 'LEO 德汉' },
   { value: 'dwds', label: 'DWDS 德德' },
 ] as const
-const activeDictionary = ref<(typeof dictionaryTabs)[number]['value']>('leo')
+const activeDictionary = ref<(typeof dictionaryTabs)[number]['value']>('youdao')
 const dictionaryLabel = computed(() => dictionaryTabs.find(tab => tab.value === activeDictionary.value)!.label)
 const dictionaryUrl = computed(() => {
   const word = wordLookupState.queryWord
-  return activeDictionary.value === 'dwds' ? getDwdsUrl(word) : getGermanDictUrl(word)
+  switch (activeDictionary.value) {
+    case 'youdao':
+      return getYoudaoUrl(word)
+    case 'dehelper':
+      return getDehelperUrl(word)
+    case 'dwds':
+      return getDwdsUrl(word)
+    default:
+      return getGermanDictUrl(word)
+  }
 })
 
 const isExternalLookup = computed(() => !wordLookupState.loading && wordLookupState.notFound)
@@ -111,7 +122,7 @@ onUnmounted(() => {
 watch(
   () => [wordLookupState.visible, wordLookupState.loading, wordLookupState.queryWord],
   () => {
-    activeDictionary.value = 'leo'
+    activeDictionary.value = 'youdao'
   }
 )
 

@@ -72,6 +72,16 @@ export function getGermanDictUrl(word: string) {
   return `https://dict.leo.org/chinesisch-deutsch/${encodeURIComponent(getLookupForm(word))}`
 }
 
+/** 有道词典（德汉，国内访问快） */
+export function getYoudaoUrl(word: string) {
+  return `https://www.youdao.com/result?word=${encodeURIComponent(getLookupForm(word))}&lang=de`
+}
+
+/** 德语助手（欧路，德汉） */
+export function getDehelperUrl(word: string) {
+  return `https://www.godic.net/dicts/de/${encodeURIComponent(getLookupForm(word))}`
+}
+
 /** 德德词典（DWDS） */
 export function getDwdsUrl(word: string) {
   return `https://www.dwds.de/wb/${encodeURIComponent(getLookupForm(word))}`
