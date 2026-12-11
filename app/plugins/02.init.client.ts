@@ -3,7 +3,6 @@ import VueVirtualScroller from 'vue-virtual-scroller'
 import { watch } from 'vue'
 import { useSettingStore } from '@/core/stores/setting.ts'
 import { setLooseUmlaut } from '@/core/utils/german.ts'
-import { withAppBaseURL } from '@/core/utils/base-url'
 
 export default defineNuxtPlugin(async nuxtApp => {
   // 德语版：已移除上游项目的统计脚本（51.la / 百度统计 / umami），如需统计请自行添加
@@ -18,18 +17,7 @@ export default defineNuxtPlugin(async nuxtApp => {
     )
   })
 
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker
-        .register(withAppBaseURL('/service-worker.js'))
-        .then(registration => {
-          console.log('ServiceWorker registration successful with scope: ', registration.scope)
-        })
-        .catch(error => {
-          console.log('ServiceWorker registration failed: ', error)
-        })
-    })
-  }
+  // 德语版：仓库里没有 service-worker.js，注册只会失败并在控制台报错，所以不再注册
 
   console.json = function (v: any, space = 0) {
     const json = JSON.stringify(

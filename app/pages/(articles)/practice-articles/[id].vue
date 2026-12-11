@@ -215,12 +215,14 @@ const ARTICLE_TOUR: TourStepDef[] = [
   },
 ]
 
+// 从书籍页点「学习」进来时数据已经在 store 里，loading 不会变化，所以这里看“文章是否已就绪”
 watch(
-  () => loading,
-  val => {
-    if (val || !articleData.article?.sections?.length) return
+  () => !loading && (articleData.article?.sections?.length ?? 0) > 0,
+  ready => {
+    if (!ready || import.meta.server) return
     setTimeout(() => runTour(TOUR_KEYS.article, ARTICLE_TOUR), 800)
-  }
+  },
+  { immediate: true }
 )
 
 onMounted(() => {
@@ -228,6 +230,8 @@ onMounted(() => {
   document.addEventListener('visibilitychange', onvisibilitychange)
 
   console.log('onMounted')
+  // 德语版：窗口宽度小于 1440px 时列表面板是盖在练习区上的弹层，进入练习时先收起，免得挡住文章和新手教程
+  if (window.innerWidth < 1440) settingStore.showPanel = false
   if (store.sbook?.articles?.length) {
     articleData.list = cloneDeep(store.sbook.articles)
     getCurrentPractice()
