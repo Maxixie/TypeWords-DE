@@ -227,6 +227,8 @@ async function reloadRemotePracticeSession(): Promise<boolean> {
 }
 
 onMounted(async () => {
+  // 德语版：窗口宽度小于 1440px 时列表面板是盖在练习区上的弹层，进入练习时先收起，免得挡住单词和新手教程
+  if (window.innerWidth < 1440) settingStore.showPanel = false
   //如果是从单词学习主页过来的，就直接使用；否则等待加载
   if (runtimeStore.routeData) {
     await initData(null, true)
