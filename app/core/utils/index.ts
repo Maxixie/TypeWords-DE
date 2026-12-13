@@ -70,7 +70,7 @@ function normalizeStoredDict(val: any): Dict {
   return getDefaultDict(checkRiskKey(getDefaultDict(), next))
 }
 
-export async function checkAndUpgradeSaveDict(val: any) {
+export async function checkAndUpgradeSaveDict(val: any, strict = false) {
   // console.log(configStr)
   // console.log('s', new Blob([val]).size)
   // val = ''
@@ -84,6 +84,7 @@ export async function checkAndUpgradeSaveDict(val: any) {
         data = val
       }
       if (!data.version) {
+        if (strict) throw new Error('缺少词典版本号')
         let currentHash = '词典数据缺少版本号-自动备份'
         window?.umami?.track('error', currentHash)
         console.warn(currentHash)
@@ -92,6 +93,7 @@ export async function checkAndUpgradeSaveDict(val: any) {
       }
       let state: any = data.val
       if (typeof state !== 'object') {
+        if (strict) throw new Error('无效的词典数据')
         let currentHash1 = '词典数据格式无效-自动备份'
         console.warn(currentHash1)
         window?.umami?.track('error', currentHash1)
@@ -120,6 +122,7 @@ export async function checkAndUpgradeSaveDict(val: any) {
           }
           return defaultState
         } catch (upgradeError) {
+          if (strict) throw upgradeError
           let currentHash2 = '词典数据升级失败-自动备份'
           console.error(currentHash2, upgradeError)
           window?.umami?.track('error', currentHash2 + upgradeError)
@@ -128,6 +131,7 @@ export async function checkAndUpgradeSaveDict(val: any) {
         }
       }
     } catch (e) {
+      if (strict) throw e
       let currentHash3 = '词典数据解析异常-自动备份'
       console.error(currentHash3, e)
       window?.umami?.track('error', currentHash3 + e)
@@ -145,7 +149,7 @@ export async function parseJsonStr(val: any, cb: any): Promise<SaveData> {
   return result
 }
 
-export async function checkAndUpgradeSaveSetting(val: any) {
+export async function checkAndUpgradeSaveSetting(val: any, strict = false) {
   // console.log(configStr)
   // console.log('s', new Blob([val]).size)
   // val = ''
@@ -158,6 +162,7 @@ export async function checkAndUpgradeSaveSetting(val: any) {
       } else {
         data = val
       }
+      if (strict && (!data.version || !data.val || typeof data.val !== 'object')) throw new Error('无效的设置数据')
       if (!data.version) return defaultState
       let state: SettingState & { [key: string]: any } = data.val
       if (typeof state !== 'object') return defaultState
@@ -241,6 +246,7 @@ export async function checkAndUpgradeSaveSetting(val: any) {
       ;(defaultState as any).__updateLocalData = updateLocalData
       return defaultState
     } catch (e) {
+      if (strict) throw e
       let currentHash = '设置数据解析异常-自动备份'
       window?.umami?.track('error', currentHash + e)
       await saveHashSnapshot(currentHash, '')
@@ -790,6 +796,7 @@ export function shouldFetchRemote(
 }
 
 export function isEmpty(obj: any): boolean {
+  if (obj == null) return true
   if (typeof obj === 'object') {
     return Object.keys(obj).length === 0
   }
