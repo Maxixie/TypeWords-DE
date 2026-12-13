@@ -6,6 +6,7 @@ import {
   shouldFetchRemote,
 } from '../utils'
 import {
+  checkAndUpgradePracticeWordCache,
   getPracticeArticleCacheLocal,
   getPracticeArticleCacheLocalWithMeta,
   getPracticeWordCacheLocal,
@@ -21,7 +22,6 @@ import {
   APP_VERSION,
   BACKUP_INDEX_KEY,
   BACKUP_KEY,
-  DictId,
   LOCAL_FILE_KEY,
   SAVE_DICT_KEY,
   SAVE_SETTING_KEY,
@@ -30,10 +30,10 @@ import {
 import { type BaseState, getDefaultBaseState, getDefaultSettingState, useBaseStore, useSettingStore } from '../stores'
 import type { BackupData, SaveData, Snapshot } from '../types/types.ts'
 import { SyncDataType, CompareResult, DictType } from '../types/enum'
-import { Supabase } from '../utils/supabase'
-import { del, get, set } from 'idb-keyval'
-import type { SupabaseClient } from '@supabase/supabase-js'
-import { Toast } from '@/base'
+import { Supabase, SYNC_TABLE, type SyncClient } from '../utils/supabase'
+import { del, get, set, setMany } from 'idb-keyval'
+import { GRAMMAR_KEY, readGrammar } from '../utils/grammar'
+import { validateStoredData, type RestoreExtras } from '../utils/backup'
 
 type RemoteMetaRow = {
   type: SyncDataType
@@ -51,7 +51,7 @@ type LocalPersistMeta = {
 }
 
 type SaveLocalAndSyncOptions = {
-  client?: SupabaseClient | null
+  client?: SyncClient | null
   pullWhenRemoteNewer?: boolean
   pushWhenLocalNewer?: boolean
   canSyncRemote?: boolean
@@ -80,13 +80,15 @@ function getDataVersion(type: SyncDataType): number {
 }
 
 function getPersistKey(type: SyncDataType): string {
+  if (type === SyncDataType.practice_word) return PRACTICE_WORD_CACHE.key
+  if (type === SyncDataType.practice_article) return PRACTICE_ARTICLE_CACHE.key
   return type === SyncDataType.dict ? SAVE_DICT_KEY.key : SAVE_SETTING_KEY.key
 }
 
-function getSyncClient(client?: SupabaseClient | null): SupabaseClient | null {
+function getSyncClient(client?: SyncClient | null): SyncClient | null {
   if (client) return client
   if (!Supabase.check()) return null
-  return Supabase.getInstance() as SupabaseClient
+  return Supabase.getInstance()
 }
 
 async function getLocalPersistMeta(type: SyncDataType): Promise<LocalPersistMeta | null> {
@@ -142,11 +144,14 @@ function applyDictData(store: ReturnType<typeof useBaseStore>, data: unknown) {
   }
 }
 
-async function fetchServerMeta(types: SyncDataType[], client?: SupabaseClient | null): Promise<RemoteMetaRow[] | null> {
+async function fetchServerMeta(types: SyncDataType[], client?: SyncClient | null): Promise<RemoteMetaRow[] | null> {
   const sb = getSyncClient(client)
   if (!sb) return null
   try {
-    const { data, error } = await sb.from('typewords_data').select('type, updated_at, data_version').in('type', types)
+    const { data, error } = await sb.db.from(SYNC_TABLE)
+      .select('type, updated_at, data_version')
+      .eq('user_id', sb.config.userId)
+      .in('type', types)
     if (error) {
       console.log('sp-error', error)
       Supabase.setStatus('error', error?.message ?? String(error))
@@ -162,15 +167,16 @@ async function fetchServerMeta(types: SyncDataType[], client?: SupabaseClient | 
 
 async function fetchServerDatas(
   types: SyncDataType[],
-  client?: SupabaseClient | null
+  client?: SyncClient | null
 ): Promise<RemoteDataRow[] | null> {
   const sb = getSyncClient(client)
   if (!sb) return []
   console.log('Fetching server data list', types)
   try {
-    const { data, error } = await sb
-      .from('typewords_data')
+    const { data, error } = await sb.db
+      .from(SYNC_TABLE)
       .select('type, data, updated_at, data_version')
+      .eq('user_id', sb.config.userId)
       .in('type', types)
     if (error) {
       console.log('sp-error', error)
@@ -209,7 +215,7 @@ async function compareResultByType(
   return shouldFetchRemote(localMeta.updated_at, remoteMeta.updated_at, remoteMeta.data_version, currentVersion)
 }
 
-async function upsertServerDatas(rows: RemoteDataRow[], client?: SupabaseClient | null): Promise<boolean> {
+async function upsertServerDatas(rows: RemoteDataRow[], client?: SyncClient | null): Promise<boolean> {
   const sb = getSyncClient(client)
   if (!sb) return false
   try {
@@ -217,49 +223,49 @@ async function upsertServerDatas(rows: RemoteDataRow[], client?: SupabaseClient 
       'Upserting server data',
       rows.map(row => row.type)
     )
-    const { error } = await (sb as any).from('typewords_data').upsert(rows, { onConflict: 'type' })
-    if (error) {
-      Supabase.setStatus('error', error?.message ?? String(error))
-      return false
-    }
+    const payload = rows.map(row => ({ ...row, user_id: sb.config.userId }))
+    const { error } = await sb.db.from(SYNC_TABLE).upsert(payload, { onConflict: 'user_id,type' })
+    if (error) throw error
     return true
   } catch (e) {
+    if (client) throw e
     Supabase.setStatus('error', (e as Error)?.message ?? String(e))
     return false
   }
 }
 
-async function applyRemoteDataByType(
-  type: SyncDataType,
-  row: RemoteDataRow,
+// Validate and upgrade the entire selection before replacing any local data.
+async function applyRemoteRows(
+  rows: RemoteDataRow[],
   store: ReturnType<typeof useBaseStore>,
   settingStore: ReturnType<typeof useSettingStore>
 ): Promise<void> {
-  if (!row) return
-  const now = new Date().toISOString()
-  if (type === SyncDataType.setting) {
-    const normalized = await checkAndUpgradeSaveSetting({
-      val: row.data,
-      version: row.data_version,
-    })
-    normalized.load = true
-    normalized._ignoreWatch = true
-    settingStore.setState(normalized)
-    await persistLocalState(SyncDataType.setting, normalized, row.updated_at ?? now)
-    return
+  const values = new Map<SyncDataType, any>()
+  for (const { type, data, data_version } of rows) {
+    if (!ALL_SYNC_TYPES.includes(type) || values.has(type) || data_version == null || !Number.isInteger(data_version) ||
+        data_version < 1 || data_version > getDataVersion(type)) {
+      throw new Error('云端数据类型或版本不受支持，请检查更新')
+    }
+    validateStoredData(type, data)
+    const record = { val: data, version: data_version }
+    if (type === SyncDataType.setting) values.set(type, await checkAndUpgradeSaveSetting(record, true))
+    else if (type === SyncDataType.dict) values.set(type, await checkAndUpgradeSaveDict(record, true))
+    else values.set(type, data)
   }
-  if (type === SyncDataType.dict) {
-    const normalized = await checkAndUpgradeSaveDict({
-      val: row.data,
-      version: row.data_version,
-    })
-    normalized.load = true
-    normalized._ignoreWatch = true
-    applyDictData(store, normalized)
-    await persistLocalState(SyncDataType.dict, normalized, row.updated_at ?? now)
-    return
-  }
-  await persistLocalState(type, row.data, row.updated_at ?? now)
+
+  const settings = values.get(SyncDataType.setting)
+  const dict = values.get(SyncDataType.dict)
+  if (dict && getDictSyncBlockReason(dict)) throw new Error(DICT_SYNC_BLOCK_REASON)
+  const writes: [string, string][] = rows.map(({ type, data_version, updated_at }) => {
+    let val = values.get(type)
+    if (type === SyncDataType.practice_word) {
+      val = checkAndUpgradePracticeWordCache({ val, version: data_version }, settings ?? settingStore).val
+    }
+    return [getPersistKey(type), JSON.stringify({ val, version: getDataVersion(type), updated_at })]
+  })
+  await setMany(writes)
+  if (settings) settingStore.setState({ ...settings, load: true, _ignoreWatch: true })
+  if (dict) applyDictData(store, { ...dict, load: true, _ignoreWatch: true })
 }
 
 function getDictSyncBlockReason(state: BaseState): string | null {
@@ -318,6 +324,7 @@ export async function saveHashSnapshot(currentHash: string, previousHash: string
       createdAt,
     },
     data: {
+      grammar: await readGrammar(),
       dict: await get(SAVE_DICT_KEY.key),
       setting: await get(SAVE_SETTING_KEY.key),
       [PRACTICE_WORD_CACHE.key]: (await get(PRACTICE_WORD_CACHE.key)) ?? null,
@@ -356,7 +363,7 @@ export function useDataSyncPersistence() {
   const store = useBaseStore()
   const settingStore = useSettingStore()
 
-  async function pullIfRemoteNewer(type: SyncDataType, client?: SupabaseClient | null): Promise<RemoteDataRow | null> {
+  async function pullIfRemoteNewer(type: SyncDataType, client?: SyncClient | null): Promise<RemoteDataRow | null> {
     const remoteMetas = await fetchServerMeta([type], client)
     if (!remoteMetas) return null
     const remoteMetaMap = new Map(remoteMetas.map(item => [item.type, item]))
@@ -365,7 +372,7 @@ export function useDataSyncPersistence() {
     if (compareResult === CompareResult.RemoteNewer) {
       const remoteData = await fetchServerDatas([type], client)
       if (remoteData?.length) {
-        await applyRemoteDataByType(type, remoteData[0], store, settingStore)
+        await applyRemoteRows(remoteData, store, settingStore)
         return remoteData[0]
       }
     }
@@ -396,9 +403,8 @@ export function useDataSyncPersistence() {
 
       if (pull.length) {
         const rows = await fetchServerDatas(pull)
-        for (const item of rows) {
-          await applyRemoteDataByType(item.type, item, store, settingStore)
-        }
+        if (!rows || rows.length !== pull.length) throw new Error('云端数据不完整，已停止同步')
+        await applyRemoteRows(rows, store, settingStore)
       }
 
       if (push.length && options?.pushWhenLocalNewer !== false) {
@@ -439,7 +445,7 @@ export function useDataSyncPersistence() {
       if (compareResult === CompareResult.RemoteNewer && options?.pullWhenRemoteNewer !== false) {
         const remoteData = await fetchServerDatas([type], options?.client)
         if (remoteData?.length) {
-          await applyRemoteDataByType(type, remoteData[0], store, settingStore)
+          await applyRemoteRows(remoteData, store, settingStore)
         }
         //防止后端数据为空，本地强制上传了
         return
@@ -447,88 +453,75 @@ export function useDataSyncPersistence() {
       const data_version = getDataVersion(type)
       await upsertServerDatas([{ type, data, data_version, updated_at }], options?.client)
     } finally {
-      if (Supabase.getStatus()?.status !== 'error') {
+      if (Supabase.check() && Supabase.getStatus().status !== 'error') {
         Supabase.setStatus('success')
       }
     }
   }
 
-  async function getRemoteData(type: SyncDataType, client?: SupabaseClient | null): Promise<RemoteDataRow | null> {
+  async function getRemoteData(type: SyncDataType, client?: SyncClient | null): Promise<RemoteDataRow | null> {
     const rows = await fetchServerDatas([type], client)
     return rows?.[0] ?? null
   }
 
-  async function getRemoteMeta(type: SyncDataType, client?: SupabaseClient | null): Promise<RemoteMetaRow | null> {
+  async function getRemoteMeta(type: SyncDataType, client?: SyncClient | null): Promise<RemoteMetaRow | null> {
     const rows = await fetchServerMeta([type], client)
     return rows?.[0] ?? null
   }
 
-  async function forcePushLocalDataToRemote(data: BackupData['val'], client?: SupabaseClient | null): Promise<boolean> {
-    let syncResult = true
+  async function forcePushLocalDataToRemote(
+    data: BackupData['val'],
+    client?: SyncClient | null,
+    extras: RestoreExtras = {}
+  ): Promise<boolean> {
     const updated_at = new Date().toISOString()
-    const sb = getSyncClient(client)
-    if (sb) {
-      const rows: Array<{ type: SyncDataType; data: unknown; data_version: number; updated_at: string }> = [
-        { type: SyncDataType.dict, data: data.dict.val, data_version: SAVE_DICT_KEY.version, updated_at },
-        { type: SyncDataType.setting, data: data.setting.val, data_version: SAVE_SETTING_KEY.version, updated_at },
-        {
-          type: SyncDataType.practice_word,
-          //@ts-ignore
-          data: data?.[PRACTICE_WORD_CACHE.key]?.val ?? null,
-          data_version: PRACTICE_WORD_CACHE.version,
-          updated_at,
-        },
-        {
-          type: SyncDataType.practice_article,
-          //@ts-ignore
-          data: data?.[PRACTICE_ARTICLE_CACHE.key]?.val ?? null,
-          data_version: PRACTICE_ARTICLE_CACHE.version,
-          updated_at,
-        },
-      ]
-      try {
-        const { error } = await (sb as any).from('typewords_data').upsert(rows, { onConflict: 'type' })
-        if (error) {
-          syncResult = false
-          Supabase.setStatus('error', error?.message ?? String(error))
-        }
-      } catch (error) {
-        syncResult = false
-        Supabase.setStatus('error', error?.message ?? String(error))
-      }
-    } else {
-      syncResult = false
+    const records = [
+      { type: SyncDataType.dict, config: SAVE_DICT_KEY, val: data.dict.val },
+      { type: SyncDataType.setting, config: SAVE_SETTING_KEY, val: data.setting.val },
+      { type: SyncDataType.practice_word, config: PRACTICE_WORD_CACHE, val: data[PRACTICE_WORD_CACHE.key]?.val ?? null },
+      { type: SyncDataType.practice_article, config: PRACTICE_ARTICLE_CACHE, val: data[PRACTICE_ARTICLE_CACHE.key]?.val ?? null },
+    ]
+    // Keep audio, grammar and progress in the same IndexedDB transaction.
+    const writes: [string, unknown][] = records.map(({ config, val }) => [
+      config.key, JSON.stringify({ val, version: config.version, updated_at }),
+    ])
+    if (extras.audio !== undefined) writes.push([LOCAL_FILE_KEY, extras.audio])
+    if (extras.grammar !== undefined) writes.push([GRAMMAR_KEY, extras.grammar])
+    const blockReason = getDictSyncBlockReason(data.dict.val)
+    // A first login only uploads existing data. Keep local timestamps intact if authentication fails.
+    if (!client) await setMany(writes)
+    if (blockReason) {
+      if (client) throw new Error(blockReason)
+      if (Supabase.check()) Supabase.setStatus('error', blockReason)
+      return false
     }
-    await persistLocalState(SyncDataType.dict, data.dict.val, updated_at)
-    await persistLocalState(SyncDataType.setting, data.setting.val, updated_at)
-    //@ts-ignore
-    await persistLocalState(SyncDataType.practice_word, data?.[PRACTICE_WORD_CACHE.key]?.val ?? null, updated_at)
-    //@ts-ignore
-    await persistLocalState(SyncDataType.practice_article, data?.[PRACTICE_ARTICLE_CACHE.key]?.val ?? null, updated_at)
-    return syncResult
+    const rows = records.map(({ type, config, val }) => ({
+      type, data: val, data_version: config.version, updated_at,
+    }))
+    const pushed = await upsertServerDatas(rows, client)
+    if (client && pushed) await setMany(writes)
+    return pushed
   }
 
-  async function pullAllRemoteToLocal(client?: SupabaseClient | null): Promise<boolean> {
+  async function pullAllRemoteToLocal(client?: SyncClient | null): Promise<boolean> {
     const sb = getSyncClient(client)
     if (!sb) return false
     try {
-      const { data, error } = await (sb as any)
-        .from('typewords_data')
+      const { data, error } = await sb.db
+        .from(SYNC_TABLE)
         .select('type, data, updated_at, data_version')
+        .eq('user_id', sb.config.userId)
         .in('type', ALL_SYNC_TYPES)
-        .not('data_version', 'is', null)
-      if (error) {
-        Supabase.setStatus('error', error?.message ?? String(error))
-        return false
-      }
+      if (error) throw error
       const rows = (data ?? []) as RemoteDataRow[]
-      const map = new Map(rows.map(item => [item.type, item]))
-      for (const type of ALL_SYNC_TYPES) {
-        await applyRemoteDataByType(type, map.get(type) ?? null, store, settingStore)
+      if (!ALL_SYNC_TYPES.every(type => rows.some(row => row.type === type))) {
+        throw new Error('云端备份不完整，已保留本机学习记录')
       }
-      Supabase.setStatus('success')
+      await applyRemoteRows(rows, store, settingStore)
+      if (!client) Supabase.setStatus('success')
       return true
     } catch (error) {
+      if (client) throw error
       Supabase.setStatus('error', error?.message ?? String(error))
       return false
     }
@@ -594,9 +587,11 @@ export function useDataSyncPersistence() {
       // @deprecated 大版本5废弃
       [APP_VERSION.key]: null,
     }
+    const pushed = await forcePushLocalDataToRemote(data, null, { audio: [], grammar: { progress: {}, cards: {} } })
+    localStorage.removeItem(GRAMMAR_KEY)
     store.setState(d)
     settingStore.setState(d1)
-    return await forcePushLocalDataToRemote(data)
+    return pushed
   }
 
   return {
