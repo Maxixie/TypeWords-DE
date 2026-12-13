@@ -656,7 +656,7 @@
 	"hero_perk_dicts": "内蔵単語ライブラリ",
 	"hero_perk_offline": "データはローカルでオフライン保存",
 	"hero_perk_platforms": "Web + ミニプログラム + VsCode",
-	"mobile_not_optimized": "⚠️ サイトはキーボード入力向けに設計されており、スマホでの操作感は良くありません。スマホユーザーはページ内のミニプログラムQRコードをスキャンしてご利用することをお勧めします。",
+	"mobile_not_optimized": "⚠️ このサイトはキーボード入力向けに作られており、スマホでは使いにくいです。パソコンで開いてください。",
 	"mini_program": "WeChat ミニプログラム",
 	"mini_program_desc": "スマホユーザーはコードをスキャンして全機能を体験し、いつでもどこでも英語を学べます。",
 	"hero_cta_start": "今すぐ練習を開始",

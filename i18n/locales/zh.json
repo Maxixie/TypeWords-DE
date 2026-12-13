@@ -656,7 +656,7 @@
 	"hero_perk_dicts": "德语词库",
 	"hero_perk_offline": "数据本地离线",
 	"hero_perk_platforms": "Web · 离线可用",
-	"mobile_not_optimized": "⚠️ 网站专为键盘输入设计，手机体验不佳。手机用户建议扫描页面中的小程序二维码使用。",
+	"mobile_not_optimized": "⚠️ 网站专为键盘输入设计，手机上打字体验不佳，建议用电脑打开。",
 	"mini_program": "微信小程序",
 	"mini_program_desc": "",
 	"hero_cta_start": "立即开始练习",

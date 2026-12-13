@@ -156,8 +156,9 @@ const playDemoCorrect = usePlayCorrect()
 let mobileMenuOpen = $ref(false)
 
 useSeoMeta({
-  title: () => 'TypeWords',
-  ogUrl: Origin,
+  title: () => `${APP_NAME} — 德语单词与文章打字练习 | Deutsch tippen & lernen`,
+  ogTitle: () => `${APP_NAME} — Deutsch tippen & lernen`,
+  ogUrl: `${Origin}/`,
 })
 </script>
 
@@ -197,6 +198,29 @@ useSeoMeta({
         </nav>
         <!-- Actions -->
         <div class="ml-auto flex items-center gap-2 text-[var(--hw-text-2)]">
+          <!-- 回到 Maxixie 的小站 -->
+          <a
+            class="flex items-center justify-center w-8 h-8 rounded-lg text-[var(--hw-text-2)] no-underline hover:text-[var(--hw-text)] transition-colors duration-150"
+            href="https://maxixie.github.io/"
+            aria-label="回到 Maxixie 的小站"
+            title="回到 Maxixie 的小站"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M3 10.5 12 3l9 7.5" />
+              <path d="M5 9.5V21h14V9.5" />
+              <path d="M10 21v-6h4v6" />
+            </svg>
+          </a>
           <!-- GitHub -->
           <a
             class="flex center gap-1 text-[var(--hw-text-2)] no-underline"

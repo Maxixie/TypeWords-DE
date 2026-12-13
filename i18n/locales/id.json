@@ -656,7 +656,7 @@
 	"hero_perk_dicts": "Pustaka kata bawaan",
 	"hero_perk_offline": "Data disimpan lokal secara offline",
 	"hero_perk_platforms": "Web + Mini Program + VsCode",
-	"mobile_not_optimized": "⚠️ Situs dirancang untuk input keyboard; pengalaman mobile kurang baik. Pengguna mobile disarankan memindai kode QR mini-program di halaman.",
+	"mobile_not_optimized": "⚠️ Situs ini dirancang untuk input keyboard dan kurang nyaman di ponsel. Silakan buka di komputer.",
 	"mini_program": "Mini Program WeChat",
 	"mini_program_desc": "Pengguna mobile pindai kode untuk merasakan fitur lengkap dan belajar bahasa Inggris kapan saja di mana saja.",
 	"hero_cta_start": "Mulai berlatih sekarang",
