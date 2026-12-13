@@ -34,7 +34,8 @@ function getAllFiles(dir, fileList = []) {
   const files = fs.readdirSync(dir)
   for (const file of files) {
     const filePath = path.join(dir, file)
-    const stat = fs.statSync(filePath)
+    const stat = fs.lstatSync(filePath)
+    if (stat.isSymbolicLink()) throw new Error("部署目录中不能包含符号链接")
     if (stat.isDirectory()) {
       getAllFiles(filePath, fileList)
     } else {
@@ -44,75 +45,39 @@ function getAllFiles(dir, fileList = []) {
   return fileList
 }
 
-// 上传文件，显示进度，可跳过指定目录
-/**
- * 上传文件并清理远端多余文件
- * @param files 本地文件完整路径列表
- * @param localBase 本地基准路径
- * @param ignoreDirs 相对 localBase 的目录名数组，上传时跳过，删除远端时保留
- */
-async function uploadFilesWithClean(files, localBase = './dist', ignoreDirs = []) {
-  // 1️⃣ 过滤掉忽略的目录
-  const filteredFiles = files.filter(file => {
-    const relativePath = path.relative(localBase, file)
-    const topDir = relativePath.split(path.sep)[0]
-    return !ignoreDirs.includes(topDir)
-  })
-
-  // 2️⃣ 获取远端已有文件列表
-  console.log('📄 获取远端文件列表...')
-  let remoteFiles = []
-  let marker = ''
-  do {
-    const result = await client.list({
-      prefix: '',
-      'max-keys': 1000,
-      marker,
-    })
-
-    if (result.objects) {
-      remoteFiles.push(...result.objects.map(f => f.name))
-    }
-
-    marker = result.nextMarker || ''
-  } while (marker)
-
-  // 3️⃣ 上传文件
-  const total = filteredFiles.length
-  let count = 0
-  const uploadedFiles = []
-
-  for (const file of filteredFiles) {
-    const relativePath = path.relative(localBase, file)
-    const remotePath = relativePath.split(path.sep).join('/') // POSIX 路径
-    await client.put(remotePath, file)
-    uploadedFiles.push(remotePath)
-    count++
-    const percent = ((count / total) * 100).toFixed(1)
-    process.stdout.write(`\r📤 上传进度: ${count}/${total} (${percent}%) ${remotePath}       `)
+// Each deployment owns only the paths in its previous manifest, under its own prefix.
+async function uploadFilesWithClean(files, localBase, ignoreDirs) {
+  const prefix = process.env.OSS_PREFIX || 'typewords-de'
+  if (!/^[a-zA-Z0-9_-]+$/.test(prefix)) throw new Error('OSS_PREFIX 必须是单个目录名')
+  const manifestKey = prefix + '/.typewords-files.json'
+  const uploads = new Map()
+  for (const file of files) {
+    const name = path.relative(localBase, file).split(path.sep).join('/')
+    if (!ignoreDirs.includes(name.split('/')[0])) uploads.set(name, file)
   }
-  console.log('\n✅ 文件上传完成')
+  if (!uploads.has('index.html')) throw new Error('构建目录缺少 index.html，停止部署')
 
-  // 4️⃣ 删除远端多余文件（远端存在但本地未上传），同时保留 ignoreDirs
-  const toDelete = remoteFiles.filter(f => {
-    const topDir = f.split('/')[0]
-    return !uploadedFiles.includes(f) && !ignoreDirs.includes(topDir)
-  })
-
-  if (toDelete.length) {
-    console.log('🗑 删除远端多余文件:', toDelete)
-    // 分批删除，防止数量过多
-    const batchSize = 1000
-    for (let i = 0; i < toDelete.length; i += batchSize) {
-      const batch = toDelete.slice(i, i + batchSize)
-      await client.deleteMulti(batch)
-    }
-    console.log('✅ 多余文件删除完成')
-  } else {
-    console.log('ℹ️ 无需删除远端文件')
+  let previous = []
+  try {
+    const response = await client.get(manifestKey)
+    previous = JSON.parse(response.content.toString())
+  } catch (error) {
+    if (error.code !== 'NoSuchKey') throw error
   }
+  if (!Array.isArray(previous) || previous.some(name =>
+    typeof name !== 'string' || /[\\%\x00-\x1f]/.test(name) ||
+    name.split('/').some(part => !part || part === '.' || part === '..')
+  )) throw new Error('上一次部署的文件清单无效')
+
+  for (const [name, file] of uploads) await client.put(prefix + '/' + name, file)
+  const obsolete = previous
+    .filter(name => !uploads.has(name) && !ignoreDirs.includes(name.split('/')[0]))
+    .map(name => prefix + '/' + name)
+  for (let i = 0; i < obsolete.length; i += 1000) {
+    await client.deleteMulti(obsolete.slice(i, i + 1000))
+  }
+  await client.put(manifestKey, Buffer.from(JSON.stringify([...uploads.keys()])))
 }
-
 
 // 刷新 CDN
 async function refreshCDN(domain) {
@@ -129,10 +94,8 @@ async function refreshCDN(domain) {
 async function main() {
   const files = getAllFiles('./dist')
   console.log(`📁 共找到 ${files.length} 个文件，开始上传...`)
-  await uploadFilesWithClean(files, './dist', ['dicts', 'sound', 'libs','imgs'])
-  // await uploadFilesWithClean(files, './dist', ['sound','libs','imgs'])
-  await refreshCDN('2study.top')
-  await refreshCDN('typewords.cc')
+  await uploadFilesWithClean(files, './dist', [])
+  if (process.env.OSS_CDN_DOMAIN) await refreshCDN(process.env.OSS_CDN_DOMAIN)
 }
 
 main().catch(err => {
