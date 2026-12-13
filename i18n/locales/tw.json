@@ -656,7 +656,7 @@
 	"hero_perk_dicts": "內建詞庫",
 	"hero_perk_offline": "資料本地離線",
 	"hero_perk_platforms": "Web + 小程序 + VsCode",
-	"mobile_not_optimized": "⚠️ 網站專為鍵盤輸入設計，手機體驗不佳。手機用戶建議掃描頁面中的小程序 QR code 使用。",
+	"mobile_not_optimized": "⚠️ 網站專為鍵盤輸入設計，手機上打字體驗不佳，建議用電腦開啟。",
 	"mini_program": "微信小程序",
 	"mini_program_desc": "手機用戶掃碼體驗完整功能，隨時隨地學英文",
 	"hero_cta_start": "立即開始練習",

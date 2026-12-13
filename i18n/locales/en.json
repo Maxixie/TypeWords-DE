@@ -656,7 +656,7 @@
 	"hero_perk_dicts": "German word lists",
 	"hero_perk_offline": "Data stored locally offline",
 	"hero_perk_platforms": "Web · works offline",
-	"mobile_not_optimized": "⚠️ The site is designed for keyboard input; mobile experience is poor. Mobile users are advised to scan the mini-program QR code on the page to use it.",
+	"mobile_not_optimized": "⚠️ This site is designed for keyboard input and does not work well on phones. Please open it on a computer.",
 	"mini_program": "WeChat Mini Program",
 	"mini_program_desc": "",
 	"hero_cta_start": "Start Practicing Now",

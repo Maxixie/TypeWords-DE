@@ -656,7 +656,7 @@
 	"hero_perk_dicts": "Thư viện từ tích hợp",
 	"hero_perk_offline": "Dữ liệu lưu cục bộ ngoại tuyến",
 	"hero_perk_platforms": "Web + Mini Program + VsCode",
-	"mobile_not_optimized": "⚠️ Trang web được thiết kế cho nhập liệu bằng bàn phím; trải nghiệm trên điện thoại không tốt. Người dùng điện thoại nên quét mã QR mini-program trên trang để sử dụng.",
+	"mobile_not_optimized": "⚠️ Trang web này được thiết kế để gõ bằng bàn phím và không hoạt động tốt trên điện thoại. Hãy mở trên máy tính.",
 	"mini_program": "Mini Program WeChat",
 	"mini_program_desc": "Người dùng điện thoại quét mã để trải nghiệm đầy đủ tính năng và học tiếng Anh mọi lúc mọi nơi.",
 	"hero_cta_start": "Bắt đầu luyện tập ngay",

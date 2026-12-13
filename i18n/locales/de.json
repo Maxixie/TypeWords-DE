@@ -656,7 +656,7 @@
 	"hero_perk_dicts": "Eingebaute Wortbibliotheken",
 	"hero_perk_offline": "Daten lokal offline gespeichert",
 	"hero_perk_platforms": "Web + Mini-Programm + VsCode",
-	"mobile_not_optimized": "⚠️ Die Website ist für die Tastatureingabe konzipiert; das mobile Erlebnis ist schlecht. Mobilnutzer scannen am besten den QR-Code des Mini-Programms auf der Seite.",
+	"mobile_not_optimized": "⚠️ Diese Website ist für die Tastatureingabe gemacht und funktioniert auf dem Handy nur eingeschränkt. Öffne sie am besten am Computer.",
 	"mini_program": "WeChat Mini-Programm",
 	"mini_program_desc": "Mobile Nutzer scannen den Code, um alle Funktionen zu erleben und Englisch überall und jederzeit zu lernen.",
 	"hero_cta_start": "Jetzt mit dem Üben beginnen",

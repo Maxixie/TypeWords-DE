@@ -3,7 +3,9 @@ const route = useRoute()
 const runtimeConfig = useRuntimeConfig()
 const siteOrigin = String(runtimeConfig.public.origin || 'https://maxixie.github.io/TypeWords-DE').replace(/\/$/, '')
 
-const canonicalURL = $computed(() => new URL(route.path, `${siteOrigin}/`).toString())
+// route.path 以 "/" 开头，直接用 new URL(route.path, origin) 会丢掉 /TypeWords-DE 子路径，
+// 导致 canonical 指向 https://maxixie.github.io/。这里先去掉开头的 "/" 再拼接。
+const canonicalURL = $computed(() => new URL(route.path.replace(/^\/+/, ''), `${siteOrigin}/`).toString())
 
 const nonIndexableRoutePrefixes = [
   '/fsrs',
