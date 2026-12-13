@@ -180,22 +180,24 @@ export interface Snapshot {
     createdAt: number
   }
   data: {
+    grammar?: import('../utils/grammar').GrammarStore
     dict: string
     setting: string
-    [PRACTICE_WORD_CACHE.key]: string
-    [PRACTICE_ARTICLE_CACHE.key]: string
-    [APP_VERSION.key]: number
+    [PRACTICE_WORD_CACHE.key]: string | null
+    [PRACTICE_ARTICLE_CACHE.key]: string | null
+    [APP_VERSION.key]?: number
   }
 }
 
 export interface BackupData {
   version: number
+  grammar?: import('../utils/grammar').GrammarStore
   val: {
     dict: SaveData
     setting: SaveData
     [PRACTICE_WORD_CACHE.key]: SaveData
     [PRACTICE_ARTICLE_CACHE.key]: SaveData
-    [APP_VERSION.key]: number
+    [APP_VERSION.key]?: number
   }
 }
 
