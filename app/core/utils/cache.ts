@@ -5,14 +5,14 @@ import { get, set } from 'idb-keyval'
 
 type CacheConfig = { key: string; version: number }
 
-export const PRACTICE_WORD_CACHE: CacheConfig = {
-  key: 'PracticeSaveWord',
+export const PRACTICE_WORD_CACHE = {
+  key: 'PracticeSaveWord' as const,
   version: 2,
 }
 export const LEGACY_PRACTICE_WORD_CACHE_VERSION = 1
 export const PRACTICE_WORD_GROUP_SIZE = 7
-export const PRACTICE_ARTICLE_CACHE: CacheConfig = {
-  key: 'PracticeSaveArticle',
+export const PRACTICE_ARTICLE_CACHE = {
+  key: 'PracticeSaveArticle' as const,
   version: 1,
 }
 

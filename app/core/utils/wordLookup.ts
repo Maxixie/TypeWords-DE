@@ -1,8 +1,6 @@
 import { queryWord } from '../apis/words.ts'
 import type { Word } from '../types/types.ts'
 
-const lookupCache = new Map<string, Word | null>()
-
 export interface WordLookupResolution {
   query: string
   candidates: string[]
@@ -18,19 +16,10 @@ export function normalizeWordForLookup(raw: string): string[] {
   return query ? [query] : []
 }
 
-/** 平台无关的查词入口：严格按用户点击的原词查询一次，不做大小写或词形转换。 */
 export async function resolveWordLookup(rawWord: string): Promise<WordLookupResolution> {
-  const query = rawWord.trim()
-  const candidates = normalizeWordForLookup(rawWord)
-  if (!query) return { query: '', candidates, data: null }
-
-  if (lookupCache.has(query)) {
-    return { query, candidates, data: lookupCache.get(query) ?? null }
-  }
-
-  const res = await queryWord({ word: query })
-  const data = res.success && res.data ? res.data : null
-  lookupCache.set(query, data)
+  const query = stripWordPunctuation(rawWord.trim())
+  const candidates = normalizeWordForLookup(query)
+  const data = query ? (await queryWord({ word: query })).data : null
   return { query, candidates, data }
 }
 
@@ -82,21 +71,17 @@ export function isHighlightToken(token: string, highlightWord: string): boolean 
   })
 }
 
-/** 生成与 SentenceHightLightWord 相同的高亮 HTML */
-export function buildHighlightedHtml(
-  text: string,
-  highlightWord: string,
-  options: { highLight?: boolean; dictation?: boolean } = {}
-): string {
-  if (!text || !highlightWord) return text
-
-  const classNames = [
-    options.highLight !== false ? 'highlight-word' : '',
-    options.dictation ? 'word-shadow' : '',
-  ]
-    .filter(Boolean)
-    .join(' ')
-  const wrap = (match: string) => `<span class="${classNames}">${match}</span>`
-
-  return getWordRegexes(highlightWord).reduce((result, regex) => result.replace(regex, wrap), text)
+export function splitHighlights(text: string, word: string) {
+  const parts: { text: string; match: boolean }[] = []
+  const [pattern] = getWordRegexes(word)
+  if (!pattern) return [{ text, match: false }]
+  let cursor = 0
+  for (const match of text.matchAll(pattern)) {
+    const start = match.index!
+    if (start > cursor) parts.push({ text: text.slice(cursor, start), match: false })
+    parts.push({ text: match[0], match: true })
+    cursor = start + match[0].length
+  }
+  if (cursor < text.length) parts.push({ text: text.slice(cursor), match: false })
+  return parts
 }

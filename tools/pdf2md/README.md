@@ -9,7 +9,7 @@ cd ~/TypeWords-DE
 tools/pdf2md/pdf2md.sh ~/Downloads/Schritte-plus-Neu-A2.1.pdf
 ```
 
-- 第一次运行会自动在 `.venv-pdf/` 里安装 Docling，需要几分钟，以后就不用再装了。
+- 脚本会先检查本地 PDF 是否可读，再在 `.venv-pdf/` 中安装 Docling 2.156.0。版本匹配时复用本地环境。
 - 扫描版 PDF 也能用，Docling 会自动做文字识别（OCR）。
 - 结果保存在 `data/private/md/`。
 

@@ -54,7 +54,7 @@ export const SoundFileOptions = [
   { value: '笔记本键盘', label: '笔记本键盘' },
 ]
 export const APP_VERSION = {
-  key: 'type-words-app-version',
+  key: 'type-words-app-version' as const,
   version: 4,
 }
 export const SAVE_DICT_KEY = {
@@ -95,7 +95,6 @@ export const LIB_JS_URL = {
   SHEPHERD: `${ENV.LIBS_URL}/Shepherd.14.5.1.mjs.js`,
   SNAPDOM: `${ENV.LIBS_URL}/snapdom.min.js`,
   JSZIP: `${ENV.LIBS_URL}/jszip.min.js`,
-  XLSX: `${ENV.LIBS_URL}/xlsx.full.min.js`,
 }
 export const DefaultShortcutKeyMap = {
   [ShortcutKey.EditArticle]: 'Ctrl+E',

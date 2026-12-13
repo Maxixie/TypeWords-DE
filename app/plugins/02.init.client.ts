@@ -17,8 +17,6 @@ export default defineNuxtPlugin(async nuxtApp => {
     )
   })
 
-  // 德语版：仓库里没有 service-worker.js，注册只会失败并在控制台报错，所以不再注册
-
   console.json = function (v: any, space = 0) {
     const json = JSON.stringify(
       v,

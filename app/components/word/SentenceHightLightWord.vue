@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { buildHighlightedHtml } from '@/core/utils/wordLookup.ts'
+import { splitHighlights } from '@/core/utils/wordLookup.ts'
 
 interface IProps {
   text: string
@@ -16,16 +16,15 @@ const props = withDefaults(defineProps<IProps>(), {
   word: '',
 })
 
-const highlightedText = computed(() =>
-  buildHighlightedHtml(props.text, props.word, {
-    highLight: props.highLight,
-    dictation: props.dictation,
-  })
-)
+const parts = computed(() => splitHighlights(props.text, props.word))
 </script>
 
 <template>
-  <span v-html="highlightedText"></span>
+  <span><span
+    v-for="(part, index) in parts"
+    :key="index"
+    :class="{ 'highlight-word': part.match && highLight, 'word-shadow': part.match && dictation }"
+  >{{ part.text }}</span></span>
 </template>
 
 <style scoped lang="scss">

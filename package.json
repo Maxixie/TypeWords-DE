@@ -8,7 +8,7 @@
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "i18n:write": "gulp i18nWrite",
-    "test": ""
+    "test": "node --experimental-strip-types --test tests/*.test.mjs"
   },
   "dependencies": {
     "@floating-ui/dom": "^1.7.4",
@@ -97,6 +97,6 @@
     "vite-plugin-externals": "^0.6.2",
     "vue-macros": "^3.1.1",
     "vue-tsc": "^3.0.1",
-    "xlsx": "^0.18.5"
+    "xlsx": "https://raw.githubusercontent.com/sheetxl/vendor-xlsx/4ffbd44d59452385b09171776c7ed3ea31d4cda1/xlsx-0.20.3.tgz"
   }
 }

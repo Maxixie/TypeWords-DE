@@ -2,7 +2,6 @@
 import { watch } from 'vue'
 import { BaseButton, Dialog } from '@/base'
 import { useExport } from '@/core/hooks/export'
-import { IS_DEV } from '@/core/config/env.ts'
 import { Toast } from '~/base'
 
 const model = defineModel()
@@ -16,12 +15,14 @@ watch(model, visible => {
 })
 
 async function onBackup() {
-  backupTriggered = true
+  backupTriggered = false
   let disabled = localStorage.getItem('disable360')
   if (disabled) {
+    backupTriggered = true
     return Toast.success('已跳过导出')
   }
-  await exportData('已自动备份数据', 'TypeWords数据备份.zip')
+  const backup = await exportData('已自动备份数据', 'TypeWords数据备份.zip')
+  backupTriggered = Boolean(backup && model.value)
 }
 </script>
 

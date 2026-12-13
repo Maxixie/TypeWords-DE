@@ -12,10 +12,13 @@ import {
   DefaultShortcutKeyMap,
   DictId,
   LIB_JS_URL,
-  LOCAL_FILE_KEY,
+  EXPORT_DATA_KEY,
+  SAVE_DICT_KEY,
+  SAVE_SETTING_KEY,
   Origin,
 } from '@/core/config/env'
-import { get, set } from 'idb-keyval'
+import { get } from 'idb-keyval'
+import { readBackup, validateBackupData, validateGrammar, type AudioRecord, type ZipReader } from '@/core/utils/backup'
 import { useRuntimeStore } from '@/core/stores/runtime'
 import { useExport } from '@/core/hooks/export'
 import Log from '@/components/setting/Log.vue'
@@ -28,10 +31,9 @@ import SoundSetting from '@/components/setting/SoundSetting.vue'
 import { checkAndUpgradePracticeWordCache, PRACTICE_ARTICLE_CACHE, PRACTICE_WORD_CACHE } from '@/core/utils/cache'
 import { useDataSyncPersistence } from '@/core/composables/useDataSyncPersistence'
 import SettingItem from '@/components/setting/SettingItem.vue'
-import { Supabase } from '@/core/utils/supabase.ts'
+import { Supabase, SYNC_TABLE, connectSync, disconnectSync, type SyncClient } from '@/core/utils/supabase.ts'
 import BackupGateDialog from '@/components/dialog/BackupGateDialog.vue'
 
-import { createClient } from '@supabase/supabase-js'
 import { useRoute } from 'vue-router'
 import type { BackupData, Snapshot } from '@/core'
 
@@ -209,108 +211,57 @@ let configLoading = $ref(false)
 
 const { loading: exportLoading, exportData, getExportedData } = useExport()
 
-function upgradeImportedPracticeWordCache(data: BackupData['val']) {
-  data[PRACTICE_WORD_CACHE.key] = checkAndUpgradePracticeWordCache(data[PRACTICE_WORD_CACHE.key], data.setting.val)
-}
-
-async function importJson(str: string) {
-  importLoading = true
-  let obj: BackupData = {
-    version: -1,
-    val: {
-      setting: {},
-      dict: {},
-      [PRACTICE_WORD_CACHE.key]: null,
-      [PRACTICE_ARTICLE_CACHE.key]: null,
-      // @deprecated 大版本5废弃
-      [APP_VERSION.key]: null,
-    },
+async function restoreBackup(backup: BackupData, audio?: AudioRecord[]) {
+  const data = backup.val
+  if (!Number.isInteger(backup.version) || backup.version < 1) throw new Error('备份版本号无效')
+  validateBackupData(data)
+  if (backup.grammar !== undefined) validateGrammar(backup.grammar)
+  if (backup.version > EXPORT_DATA_KEY.version || data.dict.version > SAVE_DICT_KEY.version ||
+      data.setting.version > SAVE_SETTING_KEY.version) throw new Error('请先升级到较新的 TypeWords DE 再恢复此备份')
+  data.dict.val = await checkAndUpgradeSaveDict(data.dict, true)
+  data.setting.val = await checkAndUpgradeSaveSetting(data.setting, true)
+  if ((data[PRACTICE_ARTICLE_CACHE.key]?.version ?? 1) > PRACTICE_ARTICLE_CACHE.version) {
+    throw new Error('请先升级到较新的 TypeWords DE 再恢复文章练习')
   }
+  data[PRACTICE_WORD_CACHE.key] = checkAndUpgradePracticeWordCache(data[PRACTICE_WORD_CACHE.key], data.setting.val)
+  if (backup.version === 4 && !isEmpty(data[APP_VERSION.key])) {
+    data.setting.val.webAppVersion = data[APP_VERSION.key]
+  }
+
+  runtimeStore.globalLoading = true
   try {
-    debugger
-    obj = JSON.parse(str)
-    let data = obj.val
-    data.dict.val = await checkAndUpgradeSaveDict(data.dict)
-    data.setting.val = await checkAndUpgradeSaveSetting(data.setting)
-    upgradeImportedPracticeWordCache(data)
-    //老版本兼容逻辑
-    if (obj.version === 4) {
-      if (!isEmpty(data?.[APP_VERSION.key])) {
-        data.setting.val.webAppVersion = data?.[APP_VERSION.key]
-      }
-    }
-    //需在调同步方法前面，同步方法可能报错
-    let hasRemote = Supabase.check()
-    runtimeStore.globalLoading = true
-    const pushOk = await dataSyncPersistence.forcePushLocalDataToRemote(data)
-    runtimeStore.globalLoading = false
-    if (pushOk) {
-      Toast.success(t('import_success_overwrite_remote'))
-    } else {
-      Toast.success(hasRemote ? t('import_success_push_failed') : t('import_success'))
-    }
-    runtimeStore.isNew = APP_VERSION.version > Number(data.setting?.val?.webAppVersion ?? APP_VERSION.version)
+    const hasRemote = Supabase.check()
+    const pushed = await dataSyncPersistence.forcePushLocalDataToRemote(data, null, { audio, grammar: backup.grammar })
+    runtimeStore.isNew = APP_VERSION.version > Number(data.setting.val.webAppVersion ?? APP_VERSION.version)
     data.setting.val.load = true
+    data.setting.val._ignoreWatch = true
     settingStore.setState(data.setting.val)
     data.dict.val.load = true
+    data.dict.val._ignoreWatch = true
     store.setState(data.dict.val)
     showBackupGate = false
-  } catch (err) {
-    return Toast.error(t('import_failed'))
+    showHistoryDialog = false
+    if (pushed) Toast.success(t('import_success_overwrite_remote'))
+    else if (hasRemote) Toast.warning(t('import_success_push_failed'))
+    else Toast.success(t('import_success'))
   } finally {
-    importLoading = false
+    runtimeStore.globalLoading = false
   }
 }
 
 async function importData(e) {
+  const file: File | undefined = e.target.files?.[0]
+  if (!file || importLoading || restoreLoading) return
   importLoading = true
-  let file = e.target.files[0]
-  if (!file) return (importLoading = false)
-  if (file.name.endsWith('.json')) {
-    let reader = new FileReader()
-    reader.onload = function (v) {
-      let str: any = v.target.result
-      if (str) {
-        importJson(str)
-      }
-    }
-    reader.readAsText(file)
-  } else if (file.name.endsWith('.zip')) {
-    try {
-      const JSZip = await loadJsLib('JSZip', LIB_JS_URL.JSZIP)
-      const zip = await JSZip.loadAsync(file)
-
-      const dataFile = zip.file('data.json')
-      if (!dataFile) {
-        return Toast.error(t('missing_data_json'))
-      }
-
-      const mp3Folder = zip.folder('mp3')
-      if (mp3Folder) {
-        const records: { id: string; file: Blob }[] = []
-        for (const filename in zip.files) {
-          if (filename.startsWith('mp3/') && filename.endsWith('.mp3')) {
-            const entry = zip.file(filename)
-            if (!entry) continue
-            const blob = await entry.async('blob')
-            const id = filename.replace(/^mp3\//, '').replace(/\.mp3$/, '')
-            records.push({ id, file: blob })
-          }
-        }
-        await set(LOCAL_FILE_KEY, records)
-      }
-
-      const str = await dataFile.async('string')
-      await importJson(str)
-    } catch (e) {
-      Toast.error(e?.message || e || t('import_failed'))
-    } finally {
-      importLoading = false
-    }
-  } else {
-    Toast.error(t('unsupported_file_type'))
+  try {
+    const reader = /\.zip$/i.test(file.name) ? await loadJsLib('JSZip', LIB_JS_URL.JSZIP) : undefined
+    const { backup, audio } = await readBackup(file, reader as ZipReader | undefined)
+    await restoreBackup(backup, audio)
+  } catch (error) {
+    Toast.error(t('import_failed') + ' ' + (error as Error).message)
+  } finally {
+    importLoading = false
   }
-  importLoading = false
 }
 
 let showBackupGate = $ref(false)
@@ -361,39 +312,21 @@ function openSupabaseSaveGate() {
 }
 
 async function restoreHistoryData() {
-  if (!restoreTarget) return
-  if (restoreLoading) return
+  if (!restoreTarget || restoreLoading || importLoading) return
   restoreLoading = true
   try {
-    const { data: val }: Snapshot = await get(restoreTarget.key)
-    debugger
-    let data: BackupData['val'] = {
-      setting: JSON.parse(val.setting),
-      dict: JSON.parse(val.dict),
-      [PRACTICE_WORD_CACHE.key]: JSON.parse(val[PRACTICE_WORD_CACHE.key]),
-      [PRACTICE_ARTICLE_CACHE.key]: JSON.parse(val[PRACTICE_ARTICLE_CACHE.key]),
-    }
-    data.dict.val = await checkAndUpgradeSaveDict(data.dict)
-    data.setting.val = await checkAndUpgradeSaveSetting(data.setting)
-    upgradeImportedPracticeWordCache(data)
-
-    //需在调同步方法前面，同步方法可能报错
-    let hasRemote = Supabase.check()
-    runtimeStore.globalLoading = true
-    const pushOk = await dataSyncPersistence.forcePushLocalDataToRemote(data)
-    runtimeStore.globalLoading = false
-    if (pushOk) {
-      Toast.success(t('history_restore_success_overwrite_remote'))
-    } else {
-      Toast.success(hasRemote ? t('history_restore_success_push_failed') : t('restore_success_short'))
-    }
-    runtimeStore.isNew = APP_VERSION.version > Number(data.setting?.val?.webAppVersion ?? APP_VERSION.version)
-    data.setting.val.load = true
-    settingStore.setState(data.setting.val)
-    data.dict.val.load = true
-    store.setState(data.dict.val)
-    showBackupGate = false
-    showHistoryDialog = false
+    const { data }: Snapshot = await get(restoreTarget.key)
+    const parseRecord = (record: unknown) => typeof record === 'string' ? JSON.parse(record) : record
+    await restoreBackup({
+      version: EXPORT_DATA_KEY.version,
+      grammar: data.grammar,
+      val: {
+        setting: parseRecord(data.setting),
+        dict: parseRecord(data.dict),
+        [PRACTICE_WORD_CACHE.key]: parseRecord(data[PRACTICE_WORD_CACHE.key]),
+        [PRACTICE_ARTICLE_CACHE.key]: parseRecord(data[PRACTICE_ARTICLE_CACHE.key]),
+      },
+    })
   } catch (error) {
     Toast.error(t('restore_failed') + ((error as Error)?.message ?? String(error)))
   } finally {
@@ -401,14 +334,25 @@ async function restoreHistoryData() {
   }
 }
 
-let tempSbInstance = null
+let tempSbInstance: SyncClient | null = null
+
+function discardPendingLogin() {
+  const pending = tempSbInstance
+  tempSbInstance = null
+  void disconnectSync(pending).catch(console.warn)
+}
+
+watch(() => showSbFirstSyncChoiceDialog, open => {
+  if (!open && !sbSyncChoiceLoading) discardPendingLogin()
+})
 
 async function onSbFirstSyncChoice(action: 'push_local' | 'pull_remote') {
-  if (sbSyncChoiceLoading) return
+  if (sbSyncChoiceLoading || !tempSbInstance) return
   sbSyncChoiceLoading = true
   try {
     if (action === 'push_local') {
-      let localData = await getExportedData()
+      const localData = await getExportedData()
+      validateBackupData(localData.val)
       const ok = await dataSyncPersistence.forcePushLocalDataToRemote(localData.val, tempSbInstance)
       if (!ok) throw new Error(t('push_local_failed'))
       Toast.success(t('push_local_success'))
@@ -417,33 +361,24 @@ async function onSbFirstSyncChoice(action: 'push_local' | 'pull_remote') {
       if (!ok) throw new Error(t('pull_remote_failed'))
       Toast.success(t('pull_remote_success'))
     }
-    Supabase.setStatus('success')
+    Supabase.saveConfig(tempSbInstance)
+    tempSbInstance = null
     sbStatus = Supabase.getStatus()
-    Supabase.saveConfig(sbForm?.url, sbForm?.key)
     showSbFirstSyncChoiceDialog = false
   } catch (error) {
     const msg = (error as Error)?.message ?? String(error)
-    Supabase.setStatus('error', msg)
-    sbStatus = Supabase.getStatus()
+    discardPendingLogin()
+    showSbFirstSyncChoiceDialog = false
+    sbStatus = { status: 'error', statusMessage: msg }
     Toast.error(t('sync_error_with_msg') + msg)
   } finally {
     sbSyncChoiceLoading = false
   }
 }
 
-function transferOk() {
-  setTimeout(() => {
-    window.location.href = '/words'
-  }, 1500)
-}
-
 async function clearAllData() {
   await dataSyncPersistence.clear()
-  Supabase.removeConfig()
-  sbForm.url = ''
-  sbForm.key = ''
-  sbStatus = { status: 'idle', statusMessage: undefined }
-  Toast.success(t('clear_success'))
+  removeSbConfig()
 }
 
 let sbFormRef = $ref<FormType>()
@@ -451,16 +386,20 @@ const initialSbConfig = Supabase.getConfig()
 let sbForm = $ref({
   url: initialSbConfig?.url ?? '',
   key: initialSbConfig?.key ?? '',
+  email: '',
+  password: '',
 })
 let sbStatus = $ref(Supabase.getStatus())
 watch(
   () => tabIndex,
   () => {
-    if (tabIndex === 5) sbStatus = Supabase.getStatus()
+    if (tabIndex === 6) sbStatus = Supabase.getStatus()
   }
 )
 
 let sbFormRules = {
+  email: [{ required: true, message: '请输入登录邮箱', trigger: 'blur' }],
+  password: [{ required: true, message: '请输入登录密码', trigger: 'blur' }],
   url: [{ required: true, message: t('supabase_url_required'), trigger: 'blur' }],
   key: [{ required: true, message: t('supabase_key_required'), trigger: 'blur' }],
 }
@@ -486,73 +425,30 @@ async function doSaveSbConfig() {
   if (configLoading) return
   showBackupGate = false
   configLoading = true
-  tempSbInstance = createClient(sbForm?.url, sbForm?.key)
   try {
-    // 检测 typewords_data 表是否存在
-    const { data: existingData, error: checkError } = await tempSbInstance.from('typewords_data').select('type')
-    if (checkError) {
-      Supabase.setStatus('error', checkError?.message ?? t('table_not_exist'))
-      sbStatus = Supabase.getStatus()
-      Toast.error(t('table_not_exist'))
-    } else {
-      // 表已存在，检测是否需要插入默认数据
-      const rows = (existingData ?? []) as { type: string }[]
-      const existingTypes = rows.map(d => d.type)
-      const defaultData = [
-        { type: 'dict', data: {} },
-        { type: 'setting', data: {} },
-        { type: 'practice_word', data: {} },
-        { type: 'practice_article', data: {} },
-      ]
-      for (const item of defaultData) {
-        if (!existingTypes.includes(item.type)) {
-          await (tempSbInstance as any).from('typewords_data').insert(item)
-        }
-      }
-      const { data: hasVersionData, error: versionError } = await (tempSbInstance as any)
-        .from('typewords_data')
-        .select('type, data_version')
-        .in('type', ['dict', 'setting', 'practice_word', 'practice_article'])
-        .not('data_version', 'is', null)
-      if (versionError) {
-        throw new Error(versionError?.message ?? String(versionError))
-      }
-      const hasRemoteVersionData = Array.isArray(hasVersionData) && hasVersionData.length > 0
-
-      if (hasRemoteVersionData) {
-        showSbFirstSyncChoiceDialog = true
-      } else {
-        Supabase.setStatus('success')
-        sbStatus = Supabase.getStatus()
-        await onSbFirstSyncChoice('push_local')
-        Toast.success(t('save_success'))
-        Supabase.saveConfig(sbForm?.url, sbForm?.key)
-        transferOk()
-      }
-    }
+    tempSbInstance = await connectSync(sbForm.url.trim(), sbForm.key.trim(), sbForm.email.trim(), sbForm.password)
+    const { db, config } = tempSbInstance
+    const { data, error } = await db.from(SYNC_TABLE).select('type').eq('user_id', config.userId).limit(1)
+    if (error) throw error
+    if (data?.length) showSbFirstSyncChoiceDialog = true
+    else await onSbFirstSyncChoice('push_local')
   } catch (error) {
-    const msg = (error as Error)?.message ?? String(error)
-    Supabase.setStatus('error', msg)
-    sbStatus = Supabase.getStatus()
+    discardPendingLogin()
+    const msg = (error as Error).message
+    sbStatus = { status: 'error', statusMessage: msg }
     Toast.error(t('error_occurred') + msg)
   } finally {
+    sbForm.password = ''
     configLoading = false
   }
 }
 
 function removeSbConfig() {
-  sbFormRef?.validate(async valid => {
-    if (valid) {
-      Supabase.removeConfig()
-      sbForm.url = ''
-      sbForm.key = ''
-      sbStatus = { status: 'idle', statusMessage: undefined }
-      Toast.success(t('clear_success'))
-      setTimeout(() => {
-        location.href = '/words'
-      }, 1000)
-    }
-  })
+  discardPendingLogin()
+  Supabase.removeConfig()
+  sbForm = { url: '', key: '', email: '', password: '' }
+  sbStatus = Supabase.getStatus()
+  Toast.success(t('clear_success'))
 }
 
 function disable360() {
@@ -640,7 +536,7 @@ function disable360() {
             <div class="text-gray text-sm">💾 {{ $t('export_zip_hint') }}</div>
             <div class="line my-3"></div>
 
-            <!--            导入数据-->
+            <p class="mb-3 text-sm color-gray">ZIP 备份包含词库、文章、录音、语法成绩和错题复习进度。旧备份会保留当前语法进度。</p>
             <SettingItem :title="$t('import_data_title')">
               <BaseButton size="large" @click="openGate('import')" :loading="importLoading">{{
                 $t('import_data_restore')
@@ -667,7 +563,7 @@ function disable360() {
           </div>
 
           <div v-if="tabIndex === 6">
-            <p class="text-red font-bold">过时功能：由于经常同步失败，不再推荐继续使用，请等待官方同步功能</p>
+            <p>使用自己的 Supabase 项目和登录账号同步词库、设置和练习进度。语法错题和录音请通过 ZIP 备份迁移。</p>
             <!--          Supabase 设置  -->
             <SettingItem :title="$t('supabase_config')" :desc="$t('supabase_config_desc')">
               <div v-if="sbStatus.status !== 'idle'" class="mt-2 text-sm">
@@ -684,12 +580,10 @@ function disable360() {
                 {{ $t('supabase_website') }}
                 <a href="https://supabase.com/" target="_blank">https://supabase.com/</a>
               </div>
-              <div>
-                {{ $t('supabase_tutorial') }}
-                <a href="https://www.kdocs.cn/l/cduLx52XXXgw" target="_blank">https://www.kdocs.cn/l/cduLx52XXXgw</a>
-              </div>
-              <div>
-                {{ $t('supabase_intro', { appName: APP_NAME }) }}
+              <div class="mt-2">
+                首次启用请先在项目中运行
+                <a href="https://github.com/Maxixie/TypeWords-DE/blob/master/tools/supabase.sql" target="_blank" rel="noopener noreferrer">建表脚本</a>，
+                并在 Authentication 创建邮箱账号。旧版用户请先导出本地备份。
               </div>
             </div>
 
@@ -698,12 +592,18 @@ function disable360() {
                 <FormItem label="Url" prop="url">
                   <BaseInput v-model="sbForm.url" />
                 </FormItem>
-                <FormItem label="Key" prop="key">
-                  <BaseInput v-model="sbForm.key" />
+                <FormItem label="Publishable Key" prop="key">
+                  <BaseInput v-model="sbForm.key" placeholder="sb_publishable_… 或 anon" />
+                </FormItem>
+                <FormItem label="登录邮箱" prop="email">
+                  <BaseInput v-model="sbForm.email" type="email" />
+                </FormItem>
+                <FormItem label="登录密码" prop="password">
+                  <BaseInput v-model="sbForm.password" type="password" autocomplete="current-password" />
                 </FormItem>
               </Form>
               <div class="flex justify-end">
-                <BaseButton size="large" @click="removeSbConfig" :disabled="!canSyncToServe">{{
+                <BaseButton size="large" @click="removeSbConfig" :disabled="configLoading">{{
                   $t('delete_config')
                 }}</BaseButton>
                 <BaseButton
@@ -715,7 +615,7 @@ function disable360() {
                 >
               </div>
               <div
-                class="absolute top-0 left-0 w-full h-full bg-white opacity-80 cursor-not-allowed z-10 center rounded-md"
+                class="mt-2"
                 v-if="!canSyncToServe"
               >
                 <div class="text-red">{{ $t('custom_audio_sync_disabled') }}</div>

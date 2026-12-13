@@ -1,6 +1,7 @@
 // 德语版：语法模块的数据加载、进度保存和错题复习（遗忘曲线）
 import { createEmptyCard, FSRS, Rating, type Card } from 'ts-fsrs'
-import { resourceWrap } from '@/core/utils'
+import { get, update } from 'idb-keyval'
+import { withAppBaseURL } from './base-url.ts'
 
 export interface GrammarBlock {
   t: 'p' | 'tip' | 'table'
@@ -43,8 +44,11 @@ export interface GrammarBook {
 let bookPromise: Promise<GrammarBook> | null = null
 export function loadGrammarBook(): Promise<GrammarBook> {
   if (!bookPromise) {
-    bookPromise = fetch(resourceWrap('/grammar/a1.json'))
-      .then(r => r.json())
+    bookPromise = fetch(withAppBaseURL('/grammar/a1.json'))
+      .then(r => {
+        if (!r.ok) throw new Error('语法课程加载失败')
+        return r.json()
+      })
       .catch(e => {
         bookPromise = null
         throw e
@@ -67,79 +71,76 @@ export function lessonFromTitle(title?: string): number | null {
 }
 
 // ---------- 进度 ----------
-const KEY = 'de-grammar-v1'
+export const GRAMMAR_KEY = 'de-grammar-v1'
 export interface TopicProgress {
   done: boolean
   correct: number
   total: number
   at: number
 }
-interface GrammarStore {
+export interface GrammarStore {
   progress: Record<string, TopicProgress>
   cards: Record<string, Card>
 }
 
-function read(): GrammarStore {
-  try {
-    const raw = JSON.parse(localStorage.getItem(KEY) || '{}')
-    const cards: Record<string, Card> = {}
-    for (const [k, c] of Object.entries<any>(raw.cards ?? {})) {
-      cards[k] = { ...c, due: new Date(c.due), last_review: c.last_review ? new Date(c.last_review) : undefined }
-    }
-    return { progress: raw.progress ?? {}, cards }
-  } catch {
-    return { progress: {}, cards: {} }
-  }
-}
-function write(s: GrammarStore) {
-  localStorage.setItem(KEY, JSON.stringify(s))
+// Older versions wrote grammar only to localStorage. Read it until the first IndexedDB save.
+function readLegacyGrammar(): GrammarStore {
+  const raw = JSON.parse(localStorage.getItem(GRAMMAR_KEY) ?? '{}')
+  return { progress: raw.progress ?? {}, cards: raw.cards ?? {} }
 }
 
-export function getProgress(): Record<string, TopicProgress> {
-  return read().progress
+export async function readGrammar(): Promise<GrammarStore> {
+  return (await get<GrammarStore>(GRAMMAR_KEY)) ?? readLegacyGrammar()
+}
+
+export function nextStudyTopic(topics: GrammarTopic[], progress: GrammarStore['progress']) {
+  let latest = -1
+  for (const [i, topic] of topics.entries()) {
+    const record = progress[topic.id]
+    if (record?.done && (latest < 0 || record.at > progress[topics[latest].id].at)) latest = i
+  }
+  for (let offset = 1; offset <= topics.length; offset++) {
+    const candidate = topics[(latest + offset) % topics.length]
+    if (!progress[candidate.id]?.done) return candidate
+  }
 }
 
 export function saveTopicResult(topicId: string, correct: number, total: number) {
-  const s = read()
-  const old = s.progress[topicId]
-  // 保留最好成绩
-  if (!old || !old.done || correct / total >= old.correct / old.total) {
-    s.progress[topicId] = { done: true, correct, total, at: Date.now() }
-  } else {
-    s.progress[topicId] = { ...old, at: Date.now() }
-  }
-  write(s)
+  return update<GrammarStore>(GRAMMAR_KEY, (state = readLegacyGrammar()) => {
+    const old = state.progress[topicId]
+    const best = !old?.done || correct / total >= old.correct / old.total ? { done: true, correct, total } : old
+    state.progress[topicId] = { ...best, at: Date.now() }
+    return state
+  })
 }
 
 const fsrs = new FSRS({})
-/** 记录一道题的结果：一次做对 = Good，做错 = Again。只有做错过的题才进入复习。 */
+
 export function gradeExercise(exId: string, firstTryCorrect: boolean) {
-  const s = read()
-  const card = s.cards[exId]
-  if (!card && firstTryCorrect) return
-  const next = fsrs.next(card ?? createEmptyCard(new Date()), new Date(), firstTryCorrect ? Rating.Good : Rating.Again).card
-  s.cards[exId] = next
-  write(s)
+  return update<GrammarStore>(GRAMMAR_KEY, (state = readLegacyGrammar()) => {
+    const card = state.cards[exId]
+    if (!card && firstTryCorrect) return state
+    const now = new Date()
+    const previous = card
+      ? { ...card, due: new Date(card.due), last_review: card.last_review ? new Date(card.last_review) : undefined }
+      : createEmptyCard(now)
+    state.cards[exId] = fsrs.next(previous, now, firstTryCorrect ? Rating.Good : Rating.Again).card
+    return state
+  })
 }
 
-export function dueExerciseIds(now = Date.now()): string[] {
-  const s = read()
-  return Object.entries(s.cards)
+export function dueExerciseIds(cards: GrammarStore['cards'], now = Date.now()): string[] {
+  return Object.entries(cards)
     .filter(([, c]) => new Date(c.due).getTime() <= now)
     .sort((a, b) => new Date(a[1].due).getTime() - new Date(b[1].due).getTime())
     .map(([k]) => k)
-}
-export function allCardIds(): string[] {
-  return Object.keys(read().cards)
-}
-export function reviewCount(): number {
-  return Object.keys(read().cards).length
 }
 
 // ---------- 判题 ----------
 /** 只统一空格、引号和末尾标点；大小写和变音严格区分 */
 export function normalizeAnswer(s: string): string {
   return s
+    .normalize('NFC')
     .replace(/[‘’‚]/g, "'")
     .replace(/[“”„]/g, '"')
     .replace(/[–—]/g, '-')

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // 德语版：语法打字练习（跟打 / 填空 / 连词成句 / 中译德），大小写和变音严格区分
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
-import { BaseButton } from '@/base'
+import { BaseButton, Toast } from '@/base'
 import UmlautKeys from '@/components/german/UmlautKeys.vue'
 import { usePlayCorrect, useTTsPlayAudio } from '@/core/hooks/sound.ts'
 import { gradeExercise, isCorrect, isLooseMatch, type GrammarExercise } from '@/core/utils/grammar.ts'
@@ -89,21 +89,27 @@ function check(): boolean {
   return isCorrect(text.value, answers.value)
 }
 
+function recordAnswer(correct: boolean) {
+  gradeExercise(ex.value.id, correct).catch(() => Toast.error('语法复习记录保存失败，请检查浏览器存储空间'))
+}
+
 function submit() {
   if (!ex.value) return
   if (phase.value === 'right') return next()
   const value = userAnswer()
   if (!value.replace(/[\s|]/g, '')) return
   if (check()) {
-    if (firstTry) correctCount++
-    gradeExercise(ex.value.id, firstTry)
+    if (firstTry) {
+      correctCount++
+      recordAnswer(true)
+    }
     phase.value = 'right'
     playCorrect()
     playTts(ex.value.de)
     return
   }
   if (firstTry) {
-    gradeExercise(ex.value.id, false)
+    recordAnswer(false)
     wrongList.value.push(ex.value)
   }
   firstTry = false
