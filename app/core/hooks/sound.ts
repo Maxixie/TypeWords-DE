@@ -281,6 +281,13 @@ export function hasAiAudio(text: string) {
   return !!aiAudioIndex?.has(ttsTextHash(text))
 }
 
+/** 这段文字会不会用预先生成的 AI 语音播放（会的话就不需要提示用户去选浏览器声色） */
+export async function willUseAiVoice(text: string, aiVoiceSetting: boolean | undefined) {
+  if (aiVoiceSetting === false) return false
+  await loadAiAudioIndex()
+  return hasAiAudio(text)
+}
+
 export function stopAiAudio() {
   if (!aiAudio) return
   aiAudio.onended = null
@@ -295,6 +302,14 @@ export function useTTsPlayAudio() {
   function play(text: string, options: TTsPlayOptions = {}) {
     if (!text) return
     stopAiAudio()
+    // AI 语音索引还没加载完时先等一下，避免第一句话退回到浏览器 TTS
+    if (!aiAudioIndex && aiAudioIndexLoading && settingStore.aiVoice !== false) {
+      const generation = ++ttsPlaybackGeneration
+      void aiAudioIndexLoading.then(() => {
+        if (generation === ttsPlaybackGeneration) play(text, options)
+      })
+      return
+    }
     if (settingStore.aiVoice !== false && hasAiAudio(text) && typeof Audio !== 'undefined') {
       const generation = ++ttsPlaybackGeneration
       if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel()

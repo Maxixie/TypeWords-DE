@@ -25,7 +25,7 @@ import { WordPracticeType } from '@/core/types/enum.ts'
 import { computed } from 'vue'
 import { watch } from 'vue'
 import { useRouter } from 'vue-router'
-import { getBrowserKey, useTTsPlayAudio } from '@/core/hooks/sound.ts'
+import { getBrowserKey, useTTsPlayAudio, willUseAiVoice } from '@/core/hooks/sound.ts'
 
 const { t: $t } = useI18n()
 
@@ -79,26 +79,28 @@ function noticePlaySentence(index: number) {
   sentenceRefMap.get(index)?.play?.()
 }
 
+async function showTtsVoiceHint(text: string) {
+  if (ttsVoiceHintShown) return
+  // 德语版：有 AI 语音文件的句子不走浏览器 TTS，不需要提示
+  if (await willUseAiVoice(text, settingStore.aiVoice)) return
+  if (ttsVoiceHintShown) return
+  const hasVoice = settingStore.ttsVoiceMap?.some(v => v.key === getBrowserKey() && v.voice)
+  if (hasVoice) return
+  ttsVoiceHintShown = true
+  const ins = Toast.warning('例句默认使用浏览器内置 TTS 发音，若无声请前往「设置 → 音效设置 → TTS 声色」选择可用声色', {
+    duration: 10000,
+    action: {
+      text: '设置',
+      onClick: () => {
+        router.push('/setting?index=4')
+        ins.close()
+      },
+    },
+  })
+}
+
 function playTtsWithGuide(text: string, onEnd?: () => void) {
-  if (!ttsVoiceHintShown) {
-    const hasVoice = settingStore.ttsVoiceMap?.some(v => v.key === getBrowserKey() && v.voice)
-    if (!hasVoice) {
-      ttsVoiceHintShown = true
-      const ins = Toast.warning(
-        '例句默认使用浏览器内置 TTS 发音，若无声请前往「设置 → 音效设置 → TTS 声色」选择可用声色',
-        {
-          duration: 10000,
-          action: {
-            text: '设置',
-            onClick: () => {
-              router.push('/setting?index=4')
-              ins.close()
-            },
-          },
-        }
-      )
-    }
-  }
+  void showTtsVoiceHint(text)
   ttsPlayAudio(text, {
     onEnd,
     volume: settingStore.sentenceSoundVolume / 100,

@@ -16,6 +16,32 @@ const UMLAUT_BASE: Record<string, string> = {
   ẞ: 'S',
 }
 
+/**
+ * 外来词里的重音字母（如 das Café），德语键盘和中文键盘都没有这些键，
+ * 也没有对应的按钮，所以无论是否开启宽松模式，都允许直接打基本字母。
+ */
+const FOREIGN_ACCENT_BASE: Record<string, string> = {
+  é: 'e',
+  è: 'e',
+  ê: 'e',
+  ë: 'e',
+  à: 'a',
+  á: 'a',
+  â: 'a',
+  ç: 'c',
+  ñ: 'n',
+  í: 'i',
+  î: 'i',
+  ó: 'o',
+  ô: 'o',
+  ú: 'u',
+  û: 'u',
+  É: 'E',
+  È: 'E',
+  À: 'A',
+  Ç: 'C',
+}
+
 let looseUmlaut = false
 
 export function setLooseUmlaut(val: boolean) {
@@ -36,6 +62,8 @@ function sameChar(a: string, b: string, ignoreCase: boolean) {
 export function isGermanCharMatch(input: string, target: string | undefined, ignoreCase: boolean): boolean {
   if (target === undefined || target === null) return false
   if (sameChar(input, target, ignoreCase)) return true
+  const foreignBase = FOREIGN_ACCENT_BASE[target]
+  if (foreignBase && sameChar(input, foreignBase, ignoreCase)) return true
   if (looseUmlaut) {
     const base = UMLAUT_BASE[target]
     if (base && sameChar(input, base, ignoreCase)) return true
@@ -45,7 +73,12 @@ export function isGermanCharMatch(input: string, target: string | undefined, ign
 
 /** 如果输入匹配目标字符，则返回目标字符（例如输入 a 匹配 ä 时显示 ä），否则返回原输入 */
 export function resolveTypedChar(input: string, target: string | undefined, ignoreCase: boolean): string {
-  if (target && input !== target && UMLAUT_BASE[target] && isGermanCharMatch(input, target, ignoreCase)) {
+  if (
+    target &&
+    input !== target &&
+    (UMLAUT_BASE[target] || FOREIGN_ACCENT_BASE[target]) &&
+    isGermanCharMatch(input, target, ignoreCase)
+  ) {
     return target
   }
   return input

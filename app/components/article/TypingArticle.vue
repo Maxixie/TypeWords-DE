@@ -453,6 +453,11 @@ function onTyping(e: KeyboardEvent) {
       //   isTyping = false
       //   return onTyping(e)
       // }
+      // 德语版：标点被自动跳过（或换到下一句）后，用户习惯性按下的空格不算打错，直接忽略
+      if (e.code === 'Space' && stringIndex === 0 && !currentWord.word.startsWith(' ')) {
+        e.preventDefault()
+        return
+      }
       let key = currentWord.word[stringIndex]
       let letter = resolveTypedChar(e.key, key, settingStore.ignoreCase)
       // console.log('key', key,)
