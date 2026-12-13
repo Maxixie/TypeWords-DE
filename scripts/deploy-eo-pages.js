@@ -35,10 +35,12 @@ if (!EO_PAGES_TOKEN) {
 }
 
 const distPath = path.resolve(process.cwd(), dir)
-const cmd = `edgeone pages deploy "${distPath}" -n ${name} -t ${EO_PAGES_TOKEN}`
-
-const child = spawn(cmd, [], { shell: true, stdio: 'inherit' })
-child.on('close', (code) => {
-  process.exit(code ?? 0)
+const args = ['pages', 'deploy', distPath, '-n', name, '-t', EO_PAGES_TOKEN]
+const child = spawn('edgeone', args, { stdio: 'inherit' })
+child.on('error', () => {
+  console.error('无法启动 EdgeOne CLI，请检查安装和 PATH')
+  process.exitCode = 1
 })
-
+child.on('close', code => {
+  process.exitCode = code ?? 1
+})

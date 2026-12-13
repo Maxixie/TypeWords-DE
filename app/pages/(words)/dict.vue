@@ -411,43 +411,49 @@ function goImportPage() {
 async function exportXlsxData() {
   if (exportXlsxLoading) return
   exportXlsxLoading = true
-  const XLSX = await loadJsLib('XLSX', LIB_JS_URL.XLSX)
-  let list = runtimeStore.editDict.words
-  let filename = runtimeStore.editDict.name
-  let wb = XLSX.utils.book_new()
-  let sheetData = list.map(v => {
-    let t = word2Str(v)
-    return {
-      单词: t.word,
-      '音标①': t.phonetic0,
-      '音标②': t.phonetic1,
-      笔记: t.note,
-      翻译: t.trans,
-      例句: t.sentences,
-      短语: t.phrases,
-      近义词: t.synos,
-      同根词: t.relWords,
-      词源: t.etymology,
-    }
-  })
-  wb.Sheets['Sheet1'] = XLSX.utils.json_to_sheet(sheetData)
-  wb.SheetNames = ['Sheet1']
-  XLSX.writeFile(wb, `${filename}.xlsx`)
-  Toast.success(filename + ' 导出成功！')
-  exportXlsxLoading = false
+  try {
+    const XLSX = await import('xlsx')
+    let list = runtimeStore.editDict.words
+    let filename = runtimeStore.editDict.name
+    let wb = XLSX.utils.book_new()
+    let sheetData = list.map(v => {
+      let t = word2Str(v)
+      return {
+        单词: t.word,
+        '音标①': t.phonetic0,
+        '音标②': t.phonetic1,
+        笔记: t.note,
+        翻译: t.trans,
+        例句: t.sentences,
+        短语: t.phrases,
+        近义词: t.synos,
+        同根词: t.relWords,
+        词源: t.etymology,
+      }
+    })
+    wb.Sheets['Sheet1'] = XLSX.utils.json_to_sheet(sheetData)
+    wb.SheetNames = ['Sheet1']
+    XLSX.writeFile(wb, `${filename}.xlsx`)
+    Toast.success(filename + ' 导出成功！')
+  } catch {
+    Toast.error('Excel 导出失败，请重试')
+  } finally {
+    exportXlsxLoading = false
+  }
 }
 
 async function exportJsonData() {
   if (exportJsonLoading) return
   exportJsonLoading = true
-  let list = runtimeStore.editDict.words.map(w => {
-    delete w.custom
-    delete w.id
-    return w
-  })
-  const blob = new Blob([JSON.stringify(list, null, 2)], { type: 'application/json' })
-  saveAs(blob, `${runtimeStore.editDict.name}.json`)
-  exportJsonLoading = false
+  try {
+    const list = runtimeStore.editDict.words.map(({ custom, id, ...word }) => word)
+    const blob = new Blob([JSON.stringify(list, null, 2)], { type: 'application/json' })
+    saveAs(blob, runtimeStore.editDict.name + '.json')
+  } catch {
+    Toast.error('词库导出失败，请重试')
+  } finally {
+    exportJsonLoading = false
+  }
 }
 
 watch(

@@ -36,7 +36,8 @@ const dictionaryUrl = computed(() => {
   }
 })
 
-const isExternalLookup = computed(() => !wordLookupState.loading && wordLookupState.notFound)
+const showExternal = ref(false)
+const isExternalLookup = computed(() => !wordLookupState.loading && (wordLookupState.notFound || showExternal.value))
 const style = computed(() => ({
   left: isExternalLookup.value ? '50%' : `${wordLookupState.x}px`,
   top: isExternalLookup.value ? '50%' : `${wordLookupState.y}px`,
@@ -122,6 +123,7 @@ onUnmounted(() => {
 watch(
   () => [wordLookupState.visible, wordLookupState.loading, wordLookupState.queryWord],
   () => {
+    showExternal.value = false
     activeDictionary.value = 'youdao'
   }
 )
@@ -132,7 +134,7 @@ watch(
     wordLookupState.x,
     wordLookupState.y,
     wordLookupState.loading,
-    wordLookupState.notFound,
+    isExternalLookup.value,
   ],
   () => {
     if (!wordLookupState.visible) return
@@ -157,7 +159,7 @@ watch(
         <template v-if="wordLookupState.loading">
           <div class="text-sm color-gray py-2 pr-5">查询中...</div>
         </template>
-        <template v-else-if="wordLookupState.notFound">
+        <template v-else-if="isExternalLookup">
           <div class="flex items-center gap-2 flex-wrap pr-5">
             <span class="text-lg font-medium">{{ wordLookupState.queryWord }}</span>
             <VolumeIcon :simple="true" :cb="() => playWordAudio(wordLookupState.queryWord)" />
@@ -166,7 +168,8 @@ watch(
             </BaseIcon>
           </div>
           <div class="mt-1 mb-3 flex items-center gap-3 flex-wrap text-sm">
-            <span class="color-gray">暂未收录</span>
+            <button v-if="wordLookupState.data" class="text-link" @click="showExternal = false">返回词库</button>
+            <span v-else class="color-gray">词库未收录</span>
             <div role="tablist" aria-label="查词词典" class="dictionary-tabs ml-auto">
               <button
                 v-for="tab in dictionaryTabs"
@@ -222,6 +225,11 @@ watch(
             :show-full="true"
             :pos-space="false"
           />
+          <div v-if="wordLookupState.data.sentences?.[0]" class="mt-2 text-sm">
+            <div>{{ wordLookupState.data.sentences[0].c }}</div>
+            <div class="color-gray">{{ wordLookupState.data.sentences[0].cn }}</div>
+          </div>
+          <button class="text-link text-sm mt-2" @click="showExternal = true">查外部词典</button>
         </template>
       </div>
     </Transition>

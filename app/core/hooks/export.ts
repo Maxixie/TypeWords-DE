@@ -9,6 +9,8 @@ import {
   SAVE_SETTING_KEY,
 } from '../config/env'
 import { get } from 'idb-keyval'
+import { checkBackupSize, validateAudio, validateBackupData, validateGrammar } from '../utils/backup'
+import { readGrammar } from '../utils/grammar'
 import saveAs from 'file-saver'
 import dayjs from 'dayjs'
 import { Toast } from '@/base'
@@ -31,6 +33,7 @@ export function useExport() {
 
     let data: BackupData = {
       version: EXPORT_DATA_KEY.version,
+      grammar: await readGrammar(),
       val: {
         setting: {
           version: SAVE_SETTING_KEY.version,
@@ -84,9 +87,15 @@ export function useExport() {
   async function buildExportZip(): Promise<Blob> {
     const JSZip = await loadJsLib('JSZip', LIB_JS_URL.JSZIP)
     const zip = new JSZip()
-    zip.file('data.json', JSON.stringify(await getExportedData()))
-    const mp3 = zip.folder('mp3')
+    const backup = await getExportedData()
+    validateBackupData(backup.val)
+    validateGrammar(backup.grammar)
+    const json = JSON.stringify(backup)
     const allRecords = await get(LOCAL_FILE_KEY)
+    checkBackupSize(new Blob([json]).size, allRecords ?? [])
+    validateAudio(backup, allRecords ?? [])
+    zip.file('data.json', json)
+    const mp3 = zip.folder('mp3')
     for (const rec of allRecords ?? []) {
       mp3.file(rec.id + '.mp3', rec.file)
     }

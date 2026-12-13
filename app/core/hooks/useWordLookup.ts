@@ -18,22 +18,10 @@ function updatePosition(target: HTMLElement) {
   wordLookupState.y = rect.bottom + 8
 }
 
-async function fetchWordData(rawWord: string) {
-  const result = await resolveWordLookup(rawWord)
-  if (!result.query) {
-    wordLookupState.notFound = true
-    wordLookupState.loading = false
-    wordLookupState.data = null
-    return
-  }
-
-  wordLookupState.queryWord = result.query
-  wordLookupState.data = result.data
-  wordLookupState.notFound = !result.data
-  wordLookupState.loading = false
-}
+let requestId = 0
 
 export function closeWordLookup() {
+  requestId++
   wordLookupState.visible = false
 }
 
@@ -42,7 +30,9 @@ export async function lookupWord(e: MouseEvent, rawWord: string, playAudio?: (wo
   const target = e.currentTarget as HTMLElement | null
   if (!target) return
 
+  const current = ++requestId
   updatePosition(target)
+  wordLookupState.queryWord = rawWord
   wordLookupState.visible = true
   wordLookupState.loading = true
   wordLookupState.notFound = false
@@ -53,7 +43,12 @@ export async function lookupWord(e: MouseEvent, rawWord: string, playAudio?: (wo
     playAudio?.(stripped)
   }
 
-  await fetchWordData(rawWord)
+  const result = await resolveWordLookup(rawWord)
+  if (current !== requestId) return
+  wordLookupState.queryWord = result.query || rawWord
+  wordLookupState.data = result.data
+  wordLookupState.notFound = !result.data
+  wordLookupState.loading = false
   if (wordLookupState.visible && target.isConnected) {
     updatePosition(target)
   }
