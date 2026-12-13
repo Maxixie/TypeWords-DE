@@ -6,17 +6,16 @@
  */
 import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { BackIcon, BaseButton, BasePage } from '@/base'
+import { BackIcon, BaseButton, BasePage, Toast } from '@/base'
 import GrammarPractice from '@/components/grammar/GrammarPractice.vue'
 import { APP_NAME } from '@/core/config/env.ts'
 import { useTTsPlayAudio } from '@/core/hooks/sound.ts'
 import {
-  allCardIds,
   allTopics,
   dueExerciseIds,
-  getProgress,
+  nextStudyTopic,
+  readGrammar,
   loadGrammarBook,
-  reviewCount,
   saveTopicResult,
   type GrammarBook,
   type GrammarExercise,
@@ -33,17 +32,19 @@ const book = ref<GrammarBook | null>(null)
 const loadError = ref(false)
 const progress = ref<Record<string, TopicProgress>>({})
 const dueIds = ref<string[]>([])
-const reviewTotal = ref(0)
+const cardIds = ref<string[]>([])
+const reviewTotal = computed(() => cardIds.value.length)
 
-function refreshStats() {
-  progress.value = getProgress()
-  dueIds.value = dueExerciseIds()
-  reviewTotal.value = reviewCount()
+async function refreshStats() {
+  const state = await readGrammar()
+  progress.value = state.progress
+  dueIds.value = dueExerciseIds(state.cards)
+  cardIds.value = Object.keys(state.cards)
 }
 
 onMounted(async () => {
-  refreshStats()
   try {
+    await refreshStats()
     book.value = await loadGrammarBook()
   } catch {
     loadError.value = true
@@ -72,7 +73,7 @@ watch(
     result.value = null
     if (isReview.value && book.value) {
       const map = new Map(topics.value.flatMap(t => t.exercises.map(e => [e.id, e] as const)))
-      const ids = dueIds.value.length ? dueIds.value : allCardIds()
+      const ids = dueIds.value.length ? dueIds.value : cardIds.value
       practiceList.value = ids.map(id => map.get(id)).filter(Boolean) as GrammarExercise[]
       stage.value = 'practice'
     } else {
@@ -92,13 +93,18 @@ function startPractice(list?: GrammarExercise[]) {
   window.scrollTo?.(0, 0)
 }
 
-function onDone(r: { correct: number; total: number; wrong: GrammarExercise[] }) {
+async function onDone(r: { correct: number; total: number; wrong: GrammarExercise[] }) {
+  if (stage.value !== 'practice') return
   result.value = r
-  if (topic.value && !isReview.value && practiceList.value === topic.value.exercises) {
-    saveTopicResult(topic.value.id, r.correct, r.total)
-  }
-  refreshStats()
   stage.value = 'result'
+  try {
+    if (topic.value && !isReview.value && practiceList.value === topic.value.exercises) {
+      await saveTopicResult(topic.value.id, r.correct, r.total)
+    }
+    await refreshStats()
+  } catch {
+    Toast.error('成绩未能保存或读取，请检查浏览器存储空间')
+  }
 }
 
 function open(id: string) {
@@ -111,6 +117,7 @@ function percent(p?: TopicProgress) {
   return p ? Math.round((p.correct / p.total) * 100) : 0
 }
 
+const resumeTopic = computed(() => nextStudyTopic(topics.value, progress.value))
 const learnedCount = computed(() => topics.value.filter(t => progress.value[t.id]?.done).length)
 
 function isHeader(rows: string[][], i: number) {
@@ -125,8 +132,11 @@ function isHeader(rows: string[][], i: number) {
       <template v-if="!topicId && !isReview">
         <div class="flex items-center justify-between flex-wrap gap-3 mb-2">
           <div class="text-2xl font-bold">语法 · A1</div>
-          <div class="flex items-center gap-3">
+          <div class="flex items-center flex-wrap gap-3">
             <span class="text-sm color-gray">已学 {{ learnedCount }} / {{ topics.length }}</span>
+            <BaseButton v-if="resumeTopic" :title="resumeTopic.title" @click="open(resumeTopic.id)">
+              {{ learnedCount ? '继续学习' : '开始学习' }} · 第 {{ resumeTopic.lesson }} 课
+            </BaseButton>
             <BaseButton v-if="reviewTotal" @click="router.push({ path: '/grammar', query: { review: '1' } })">
               {{ dueIds.length ? `复习错题（${dueIds.length} 题到期）` : `错题本（${reviewTotal}）` }}
             </BaseButton>
