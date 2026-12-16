@@ -66,6 +66,8 @@ export default defineNuxtConfig({
     '/words': { ssr: false },
     '/articles': { ssr: false },
     '/grammar': { ssr: false },
+    '/listening': { ssr: false },
+    '/speaking': { ssr: false },
     '/setting': { ssr: false },
   },
   vite: {
@@ -159,6 +161,7 @@ export default defineNuxtConfig({
   },
   nitro: {
     prerender: {
+      routes: ['/listening', '/speaking'],
       ignore: appBaseURL === '/' ? [] : [withBaseURL('/manifest.json', appBaseURL)],
     },
     devProxy: {
