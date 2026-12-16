@@ -46,7 +46,7 @@ const { locales, setLocale } = useI18n()
 const route = useRoute()
 
 const showIcon = $computed(() => {
-  return ['/words', '/articles', '/grammar', '/setting', '/help', '/doc', '/feedback'].includes(route.path)
+  return ['/words', '/articles', '/grammar', '/listening', '/speaking', '/setting', '/help', '/doc', '/feedback'].includes(route.path)
 })
 
 onMounted(() => {
@@ -94,6 +94,14 @@ function onMouseLeave() {
           <IconFluentTextGrammarCheckmark20Regular />
           <span>{{ $t('grammar') }}</span>
         </NuxtLink>
+        <NuxtLink to="/listening" class="row">
+          <IconFluentHeadphones20Regular />
+          <span>{{ $t('listening') }}</span>
+        </NuxtLink>
+        <NuxtLink to="/speaking" class="row">
+          <IconFluentMic20Regular />
+          <span>{{ $t('speaking') }}</span>
+        </NuxtLink>
         <NuxtLink to="/feedback" class="row">
           <IconFluentCommentEdit20Regular />
           <span>{{ $t('feedback') }}</span>
@@ -122,33 +130,47 @@ function onMouseLeave() {
 
     <!-- 移动端顶部菜单栏 -->
     <div class="mobile-top-nav" :class="{ collapsed: settingStore.mobileNavCollapsed }">
-      <div class="nav-items">
-        <div class="nav-item" @click="router.push('/')" :class="{ active: route.path === '/' }">
+      <nav class="nav-items" :inert="settingStore.mobileNavCollapsed">
+        <NuxtLink to="/" class="nav-item">
           <IconFluentHome20Regular />
           <span>{{ $t('home_page') }}</span>
-        </div>
-        <div class="nav-item" @click="router.push('/words')" :class="{ active: route.path?.includes('/words') }">
+        </NuxtLink>
+        <NuxtLink to="/words" class="nav-item">
           <IconFluentTextUnderlineDouble20Regular />
           <span>{{ $t('words') }}</span>
-        </div>
-        <div class="nav-item" @click="router.push('/articles')" :class="{ active: route.path?.includes('/articles') }">
+        </NuxtLink>
+        <NuxtLink to="/articles" class="nav-item">
           <IconFluentBookLetter20Regular />
           <span>{{ $t('articles') }}</span>
-        </div>
-        <div class="nav-item" @click="router.push('/grammar')" :class="{ active: route.path?.includes('/grammar') }">
+        </NuxtLink>
+        <NuxtLink to="/grammar" class="nav-item">
           <IconFluentTextGrammarCheckmark20Regular />
           <span>{{ $t('grammar') }}</span>
-        </div>
-        <div class="nav-item" @click="router.push('/setting')" :class="{ active: route.path === '/setting' }">
+        </NuxtLink>
+        <NuxtLink to="/listening" class="nav-item">
+          <IconFluentHeadphones20Regular />
+          <span>{{ $t('listening') }}</span>
+        </NuxtLink>
+        <NuxtLink to="/speaking" class="nav-item">
+          <IconFluentMic20Regular />
+          <span>{{ $t('speaking') }}</span>
+        </NuxtLink>
+        <NuxtLink to="/setting" class="nav-item">
           <IconFluentSettings20Regular />
           <span>{{ $t('setting') }}</span>
           <div class="red-point" v-if="runtimeStore.isError"></div>
-        </div>
-      </div>
-      <div class="nav-toggle" @click="settingStore.mobileNavCollapsed = !settingStore.mobileNavCollapsed">
+        </NuxtLink>
+      </nav>
+      <button
+        type="button"
+        class="nav-toggle"
+        :aria-expanded="!settingStore.mobileNavCollapsed"
+        :aria-label="$t(settingStore.mobileNavCollapsed ? 'expand' : 'collapse')"
+        @click="settingStore.mobileNavCollapsed = !settingStore.mobileNavCollapsed"
+      >
         <IconFluentChevronDown20Filled v-if="!settingStore.mobileNavCollapsed" />
         <IconFluentChevronUp20Filled v-else />
-      </div>
+      </button>
     </div>
 
     <IeDialog />
@@ -170,7 +192,7 @@ function onMouseLeave() {
       <!--      <slot></slot>-->
       <router-view></router-view>
 
-      <div class="absolute right-4 top-4 flex z-1 gap-2" v-if="showIcon">
+      <div class="absolute right-4 top-4 flex z-1 gap-2 layout-controls" v-if="showIcon">
 
         <div class="relative group">
           <BaseIcon>
@@ -221,6 +243,11 @@ function onMouseLeave() {
   z-index: 2;
   overflow: hidden;
 
+  .top {
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
   &.hidden-span {
     span {
       opacity: 0;
@@ -257,19 +284,19 @@ function onMouseLeave() {
   transition: all 0.3s ease;
 
   .nav-items {
-    display: flex;
-    justify-content: space-around;
-    padding: 0.5rem 0;
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    padding: 0.25rem 0;
 
     .nav-item {
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 0.5rem;
+      padding: 0.25rem 0.1rem;
       cursor: pointer;
       transition: all 0.2s;
       min-height: 44px;
-      min-width: 44px;
+      min-width: 0;
       justify-content: center;
       position: relative;
 
@@ -283,9 +310,13 @@ function onMouseLeave() {
         font-size: 0.7rem;
         color: var(--color-main-text);
         text-align: center;
+        max-width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
       }
 
-      &.active {
+      &.router-link-active {
         svg,
         span {
           color: var(--color-select-bg);
@@ -356,6 +387,10 @@ function onMouseLeave() {
 
   .aside.space {
     display: none;
+  }
+
+  .layout-controls {
+    top: 4.65rem;
   }
 
   .main-content {

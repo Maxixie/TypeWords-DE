@@ -1,4 +1,6 @@
 {
+	"listening": "Nghe",
+	"speaking": "Nói",
 	"grammar": "Ngữ pháp",
 	"app_desc": "Học tiếng Anh từng phím một, mỗi lần gõ là một chút tiến bộ — công cụ mã nguồn mở để luyện tập từ vựng và bài viết",
 	"app_name": "TypeWords DE",
@@ -647,8 +649,8 @@
 	"article_volume": "Âm lượng bài viết",
 	"article_speed": "Tốc độ bài viết",
 	"effect_volume": "Âm lượng hiệu ứng",
-	"hero_tagline": "Gõ để nhớ từ, với ôn tập cách quãng khoa học",
-	"hero_desc": "Không còn học vẹt — gõ từ củng cố trí nhớ cơ bắp, thuật toán đường cong ghi nhớ tự động sắp xếp thời điểm ôn tập, và với 7 chế độ tiến triển, mỗi từ thực sự khắc sâu vào tâm trí bạn.",
+	"hero_tagline": "Gõ, nghe và nói tiếng Đức",
+	"hero_desc": "Học danh từ kèm mạo từ và luyện ngữ pháp theo ngữ cảnh. Luyện nghe chép chính tả và nói theo 56 bài đọc có âm thanh ở trình độ A1 hoặc dùng tệp âm thanh và video của bạn.",
 	"hero_pill_typing": "⌨️ Nhập bằng gõ phím, trí nhớ cơ bắp",
 	"hero_pill_fsrs": "🧠 Ôn tập cách quãng với thuật toán đường cong ghi nhớ",
 	"hero_pill_free": "🆓 Hoàn toàn miễn phí · Không cần đăng ký",

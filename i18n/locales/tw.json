@@ -1,4 +1,6 @@
 {
+	"listening": "聽力",
+	"speaking": "口說",
 	"grammar": "語法",
 	"app_desc": "學習英語，一次敲擊，一點進步，開源單詞與文章練習工具",
 	"app_name": "TypeWords DE",
@@ -647,8 +649,8 @@
 	"article_volume": "文章音量",
 	"article_speed": "文章倍速",
 	"effect_volume": "效果音量",
-	"hero_tagline": "打字記單字，科學間隔複習",
-	"hero_desc": "不再靠死記硬背——鍵入單字強化肌肉記憶，記憶曲線演算法自動安排複習時機，配合 7 種遞進模式，讓每個單字真正刻進腦子裡。",
+	"hero_tagline": "打字記單字，聽懂對話，開口說德語",
+	"hero_desc": "把名詞和 der、die、das 一起記，在短文中練習文法。用 56 篇 A1 有聲短文逐句聽寫、跟讀和錄音比對，也可以匯入自己的影音檔。",
 	"hero_pill_typing": "⌨️ 打字輸入，肌肉記憶",
 	"hero_pill_fsrs": "🧠 記憶曲線演算法間隔複習",
 	"hero_pill_free": "🆓 完全免費 · 無需註冊",

@@ -1,4 +1,6 @@
 {
+	"listening": "Menyimak",
+	"speaking": "Berbicara",
 	"grammar": "Tata bahasa",
 	"app_desc": "Pelajari bahasa Inggris satu ketukan satu kali, sedikit kemajuan setiap langkah — alat sumber terbuka untuk berlatih kata dan artikel",
 	"app_name": "TypeWords DE",
@@ -647,8 +649,8 @@
 	"article_volume": "Volume artikel",
 	"article_speed": "Kecepatan artikel",
 	"effect_volume": "Volume efek",
-	"hero_tagline": "Ketik untuk menghafal kata, dengan pengulangan terjarak ilmiah",
-	"hero_desc": "Tidak lagi menghafal menghafal — mengetik kata memperkuat ingatan otot, algoritma kurva memori secara otomatis menjadwalkan waktu peninjauan, dan dengan 7 mode bertahap, setiap kata benar-benar terukir di benak Anda.",
+	"hero_tagline": "Ketik, dengarkan, dan ucapkan dalam bahasa Jerman",
+	"hero_desc": "Pelajari kata benda beserta artikelnya dan latih tata bahasa dalam konteks. Berlatihlah dikte dan menirukan ucapan dengan 56 bacaan audio A1 atau berkas audio dan video Anda sendiri.",
 	"hero_pill_typing": "⌨️ Input pengetikan, ingatan otot",
 	"hero_pill_fsrs": "🧠 Peninjauan terjarak dengan algoritma kurva memori",
 	"hero_pill_free": "🆓 Sepenuhnya gratis · Tanpa pendaftaran",
