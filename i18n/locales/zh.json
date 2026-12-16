@@ -1,4 +1,6 @@
 {
+	"listening": "听力",
+	"speaking": "口语",
 	"grammar": "语法",
 	"app_desc": "学习德语，一次敲击，一点进步，开源德语单词与文章练习工具",
 	"app_name": "TypeWords DE",
@@ -647,8 +649,8 @@
 	"article_volume": "文章音量",
 	"article_speed": "文章倍速",
 	"effect_volume": "效果音量",
-	"hero_tagline": "打字记德语单词，科学间隔复习",
-	"hero_desc": "名词连同 der / die / das 一起打，变音字母 ä ö ü ß 轻松输入，记忆曲线算法自动安排复习，配合 7 种递进模式，让每个德语单词真正刻进脑子里。",
+	"hero_tagline": "打字记单词，听懂对话，开口说德语",
+	"hero_desc": "把名词和 der、die、das 一起记，在短文中练语法。用 56 篇 A1 配音短文逐句听写、跟读和录音对比，也可以导入自己的音视频。",
 	"hero_pill_typing": "⌨️ 打字输入，肌肉记忆",
 	"hero_pill_fsrs": "🧠 记忆曲线算法间隔复习",
 	"hero_pill_free": "🆓 完全免费 · 无需注册",

@@ -1,4 +1,6 @@
 {
+	"listening": "Listening",
+	"speaking": "Speaking",
 	"grammar": "Grammar",
 	"app_desc": "Learn German one keystroke at a time — an open-source tool for practicing German words and texts",
 	"app_name": "TypeWords DE",
@@ -647,8 +649,8 @@
 	"article_volume": "Article Volume",
 	"article_speed": "Article Playback Speed",
 	"effect_volume": "Effect Volume",
-	"hero_tagline": "Learn German words by typing, review with spaced repetition",
-	"hero_desc": "Type nouns together with der / die / das, enter ä ö ü ß easily, and let a memory-curve algorithm schedule your reviews across 7 progressive modes.",
+	"hero_tagline": "Type, listen and speak in German",
+	"hero_desc": "Learn nouns with der, die and das. Practise grammar in context, take dictation and record yourself repeating lines from 56 narrated A1 texts or your own audio and video.",
 	"hero_pill_typing": "⌨️ Typing input, muscle memory",
 	"hero_pill_fsrs": "🧠 Spaced review with memory curve algorithm",
 	"hero_pill_free": "🆓 Completely free · No registration needed",

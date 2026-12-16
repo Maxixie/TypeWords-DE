@@ -1,4 +1,6 @@
 {
+	"listening": "Hören",
+	"speaking": "Sprechen",
 	"grammar": "Grammatik",
 	"app_desc": "Lerne Englisch, eine Taste nach der anderen, mit jedem Anschlag ein kleines Stück voran — ein Open-Source-Werkzeug zum Üben von Wörtern und Texten",
 	"app_name": "TypeWords DE",
@@ -647,8 +649,8 @@
 	"article_volume": "Artikel-Lautstärke",
 	"article_speed": "Artikel-Geschwindigkeit",
 	"effect_volume": "Effekt-Lautstärke",
-	"hero_tagline": "Tippen zum Vokabellernen mit wissenschaftlicher verteilter Wiederholung",
-	"hero_desc": "Kein stures Auswendiglernen mehr — das Tippen von Wörtern stärkt das Muskelgedächtnis, der Algorithmus der Gedächtniskurve plant automatisch den Wiederholungszeitpunkt, und mit 7 fortschreitenden Modi prägt sich jedes Wort wirklich im Kopf ein.",
+	"hero_tagline": "Deutsch tippen, hören und sprechen",
+	"hero_desc": "Lerne Nomen mit der, die und das und übe Grammatik im Kontext. Nutze 56 vertonte A1-Texte für Diktate und zum Nachsprechen oder lade eigene Audio- und Videodateien.",
 	"hero_pill_typing": "⌨️ Tipp-Eingabe, Muskelgedächtnis",
 	"hero_pill_fsrs": "🧠 Verteiltes Wiederholen mit Gedächtniskurven-Algorithmus",
 	"hero_pill_free": "🆓 Völlig kostenlos · Keine Registrierung nötig",

@@ -1,4 +1,6 @@
 {
+	"listening": "Escucha",
+	"speaking": "Habla",
 	"grammar": "Gramática",
 	"app_desc": "Aprende inglés, una tecla a la vez, un pequeño avance cada vez: una herramienta de código abierto para practicar palabras y artículos",
 	"app_name": "TypeWords DE",
@@ -647,8 +649,8 @@
 	"article_volume": "Volumen de artículos",
 	"article_speed": "Velocidad de artículos",
 	"effect_volume": "Volumen de efectos",
-	"hero_tagline": "Escribe para memorizar palabras, con repaso espaciado científico",
-	"hero_desc": "Nada de memorización mecánica — escribir palabras refuerza la memoria muscular, el algoritmo de la curva de memoria programa automáticamente el momento de repaso, y con 7 modos progresivos, cada palabra se graba de verdad en tu mente.",
+	"hero_tagline": "Escribe, escucha y habla en alemán",
+	"hero_desc": "Aprende sustantivos con su artículo y practica gramática en contexto. Haz dictados y repite frases con 56 textos de nivel A1 con audio o con tus propios audios y vídeos.",
 	"hero_pill_typing": "⌨️ Entrada por tecleo, memoria muscular",
 	"hero_pill_fsrs": "🧠 Repaso espaciado con algoritmo de curva de memoria",
 	"hero_pill_free": "🆓 Totalmente gratis · Sin registro",

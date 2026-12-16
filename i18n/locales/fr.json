@@ -1,4 +1,6 @@
 {
+	"listening": "Écoute",
+	"speaking": "Oral",
 	"grammar": "Grammaire",
 	"app_desc": "Apprenez l'anglais, une touche à la fois, un petit progrès à chaque fois — un outil open source pour s'entraîner sur des mots et des articles",
 	"app_name": "TypeWords DE",
@@ -647,8 +649,8 @@
 	"article_volume": "Volume de l'article",
 	"article_speed": "Vitesse de l'article",
 	"effect_volume": "Volume des effets",
-	"hero_tagline": "Tapez pour mémoriser des mots, avec révision espacée scientifique",
-	"hero_desc": "Fini la mémorisation par cœur — taper les mots renforce la mémoire musculaire, l'algorithme de la courbe de mémoire planifie automatiquement le moment de révision, et avec 7 modes progressifs, chaque mot s'imprime vraiment dans votre esprit.",
+	"hero_tagline": "Écrire, écouter et parler en allemand",
+	"hero_desc": "Apprenez les noms avec leur article et révisez la grammaire en contexte. Entraînez-vous à la dictée et à la répétition avec 56 textes audio de niveau A1 ou vos propres fichiers audio et vidéo.",
 	"hero_pill_typing": "⌨️ Saisie au clavier, mémoire musculaire",
 	"hero_pill_fsrs": "🧠 Révision espacée avec algorithme de courbe de mémoire",
 	"hero_pill_free": "🆓 Totalement gratuit · Sans inscription",
