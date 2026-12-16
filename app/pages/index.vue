@@ -11,6 +11,15 @@ onMounted(() => {
 })
 
 const { t } = useI18n()
+const navLinks = [
+  { to: '/words', key: 'nav_words' },
+  { to: '/articles', key: 'nav_articles' },
+  { to: '/grammar', key: 'grammar' },
+  { to: '/listening', key: 'listening' },
+  { to: '/speaking', key: 'speaking' },
+  { to: '/doc', key: 'nav_resources' },
+  { to: '/help', key: 'nav_help' },
+]
 
 const typingWords = ['die Straße', 'das Mädchen', 'der Schlüssel', 'übermorgen', 'gemütlich', 'die Zukunft']
 let typingCursor = $ref(true)
@@ -157,6 +166,8 @@ let mobileMenuOpen = $ref(false)
 
 useSeoMeta({
   title: () => `${APP_NAME} — 德语单词与文章打字练习 | Deutsch tippen & lernen`,
+  description: () => t('hero_desc'),
+  ogDescription: () => t('hero_desc'),
   ogTitle: () => `${APP_NAME} — Deutsch tippen & lernen`,
   ogUrl: `${Origin}/`,
 })
@@ -165,7 +176,7 @@ useSeoMeta({
 <template>
   <div class="hw min-h-screen overflow-x-hidden font-sans" id="wrapper">
     <!-- NAV -->
-    <header class="sticky top-0 z-100 backdrop-blur-md border-b border-[var(--hw-border)] bg-[var(--hw-bg-nav)]">
+    <header @keydown.esc="mobileMenuOpen = false" class="sticky top-0 z-100 backdrop-blur-md border-b border-[var(--hw-border)] bg-[var(--hw-bg-nav)]">
       <div class="max-w-[1200px] mx-auto px-4 sm:px-8 h-15 flex items-center gap-8">
         <!-- Logo -->
         <div
@@ -173,28 +184,16 @@ useSeoMeta({
         >
           {{ APP_NAME }}
         </div>
-        <!-- Desktop nav links -->
-        <nav class="hidden md:flex gap-7">
+        <nav id="module-nav" class="module-nav" :class="{ 'is-open': mobileMenuOpen }">
           <NuxtLink
-            to="/words"
+            v-for="link in navLinks"
+            :key="link.to"
+            :to="link.to"
             class="font-medium text-[var(--hw-text-2)] no-underline hover:text-[var(--hw-text)] transition-colors duration-150"
-            >{{ $t('nav_words') }}</NuxtLink
+            @click="mobileMenuOpen = false"
           >
-          <NuxtLink
-            to="/articles"
-            class="font-medium text-[var(--hw-text-2)] no-underline hover:text-[var(--hw-text)] transition-colors duration-150"
-            >{{ $t('nav_articles') }}</NuxtLink
-          >
-          <NuxtLink
-            to="/doc"
-            class="font-medium text-[var(--hw-text-2)] no-underline hover:text-[var(--hw-text)] transition-colors duration-150"
-            >{{ $t('nav_resources') }}</NuxtLink
-          >
-          <NuxtLink
-            to="/help"
-            class="font-medium text-[var(--hw-text-2)] no-underline hover:text-[var(--hw-text)] transition-colors duration-150"
-            >{{ $t('nav_help') }}</NuxtLink
-          >
+            {{ $t(link.key) }}
+          </NuxtLink>
         </nav>
         <!-- Actions -->
         <div class="ml-auto flex items-center gap-2 text-[var(--hw-text-2)]">
@@ -234,10 +233,14 @@ useSeoMeta({
           </a>
           <!-- Mobile menu button -->
           <button
-            class="flex md:hidden items-center justify-center w-8 h-8 rounded-lg bg-transparent text-[var(--hw-text-2)] cursor-pointer"
+            type="button"
+            aria-controls="module-nav"
+            :aria-label="$t(mobileMenuOpen ? 'collapse' : 'expand')"
+            :aria-expanded="mobileMenuOpen"
+            class="flex lg:hidden items-center justify-center w-8 h-8 rounded-lg bg-transparent text-[var(--hw-text-2)] cursor-pointer"
             @click="mobileMenuOpen = !mobileMenuOpen"
           >
-            <span class="text-[1.2rem] leading-none">☰</span>
+            <span class="text-[1.2rem] leading-none">{{ mobileMenuOpen ? '×' : '☰' }}</span>
           </button>
         </div>
       </div>
@@ -327,21 +330,12 @@ useSeoMeta({
               </div>
             </div>
 
-            <!-- 手机端不支持提示 Banner -->
-            <div class="block sm:hidden mb-3">
-              <div
-                class="flex items-center gap-3 bg-[rgba(234,179,8,.08)] border border-[rgba(234,179,8,.35)] text-[#92400e] rounded-xl px-4 py-3 leading-[1.6] text-left"
-              >
-                <span class="text-[.84rem]">{{ $t('mobile_not_optimized') }}</span>
-              </div>
-            </div>
-
             <!-- CTA buttons -->
             <div
-              class="flex gap-3 justify-center lg:justify-start flex-col sm:flex-row items-stretch sm:items-center flex-wrap"
+              class="flex gap-3 justify-center lg:justify-start items-center flex-wrap"
             >
               <button
-                class="inline-flex items-center justify-center gap-2 px-7 h-12 rounded-xl font-semibold text-[.97rem] text-white bg-gradient-to-r from-[#7c3aed] to-[#2563eb] border-none shadow-[0_4px_20px_rgba(124,58,237,.32)] cursor-pointer hover:-translate-y-0.5 hover:shadow-[0_6px_28px_rgba(124,58,237,.42)] transition-all duration-200 sm:w-auto"
+                class="inline-flex items-center justify-center gap-2 px-7 h-12 rounded-xl font-semibold text-[.97rem] w-full text-white bg-gradient-to-r from-[#7c3aed] to-[#2563eb] border-none shadow-[0_4px_20px_rgba(124,58,237,.32)] cursor-pointer hover:-translate-y-0.5 hover:shadow-[0_6px_28px_rgba(124,58,237,.42)] transition-all duration-200 sm:w-auto"
                 @click="navigateTo('/words')"
               >
                 <svg
@@ -358,18 +352,14 @@ useSeoMeta({
                 </svg>
                 {{ $t('hero_cta_start') }}
               </button>
-              <a
-                class="inline-flex items-center justify-center gap-2 px-7 h-12 rounded-xl font-semibold text-[.97rem] text-[var(--hw-text)] bg-transparent border border-solid border-[var(--hw-border)] no-underline hover:bg-[rgba(124,58,237,.06)] hover:border-[#7c3aed] hover:text-[#7c3aed] transition-all duration-200 sm:w-auto"
-                :href="GITHUB"
-                target="_blank"
-              >
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" class="shrink-0">
-                  <path
-                    d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.579.688.481C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"
-                  />
-                </svg>
-                {{ $t('hero_cta_github') }}
-              </a>
+              <NuxtLink to="/listening" class="practice-link">
+                <IconFluentHeadphones20Regular />
+                {{ $t('listening') }}
+              </NuxtLink>
+              <NuxtLink to="/speaking" class="practice-link">
+                <IconFluentMic20Regular />
+                {{ $t('speaking') }}
+              </NuxtLink>
             </div>
 
             <!-- 网站地址 -->
@@ -547,6 +537,65 @@ useSeoMeta({
   --hw-shadow-lg: 0 12px 48px rgba(0, 0, 0, 0.11);
   background: var(--hw-bg);
   color: var(--hw-text);
+}
+
+.module-nav {
+  display: flex;
+  gap: clamp(0.9rem, 1.8vw, 1.75rem);
+  font-size: 1rem;
+}
+
+.practice-link {
+  @apply inline-flex justify-center items-center gap-2 h-12 px-5 rounded-xl font-semibold border border-solid;
+  background: var(--hw-bg-card);
+  color: var(--hw-text);
+  border-color: var(--hw-border);
+  font-size: 0.97rem;
+}
+
+.practice-link svg,
+.practice-link:hover {
+  color: #7c3aed;
+}
+
+.practice-link:hover {
+  border-color: #7c3aed;
+}
+
+@media (max-width: 1023px) {
+  .module-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--hw-bg-card);
+    box-shadow: var(--hw-shadow-md);
+    padding: 0.6rem 1rem;
+  }
+
+  .module-nav.is-open {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    gap: 0.25rem;
+  }
+
+  .module-nav a {
+    padding: 0.8rem;
+    text-align: center;
+    border-radius: 0.5rem;
+  }
+
+  .module-nav a:hover {
+    background: var(--hw-bg);
+  }
+}
+
+@media (max-width: 639px) {
+  .practice-link {
+    flex: 1 1 0;
+    padding: 0 0.5rem;
+  }
 }
 
 @font-face {
